@@ -11,6 +11,7 @@ import avatars
 
 OUT = p("_site")
 E = html.escape
+BUILD_ID = iso()
 
 CSS = """
 @font-face{font-family:Cinzel;src:url(assets/fonts/cinzel-latin-600-normal.woff2) format("woff2");font-weight:600;font-display:swap}
@@ -72,7 +73,11 @@ def paras(text):
     return "".join(f"<p>{keep(E(x)).replace(chr(10), '<br>')}</p>" for x in (text or "").split("\n\n") if x.strip())
 
 
+AUTO_REFRESH_JS = '<script>(function(){var B="%s";\nfunction check(){try{var k="logos-reload-"+B;fetch("version.json?t="+Date.now(),{cache:"no-store"}).then(function(r){return r.ok?r.json():null}).then(function(v){\nif(!v||!v.built||v.built===B)return;var t="logos-tried-"+v.built;if(sessionStorage.getItem(t))return;sessionStorage.setItem(t,"1");\nvar u=new URL(location.href);u.searchParams.set("v",v.built.replace(/[^0-9]/g,""));location.replace(u.toString());}).catch(function(){});}catch(e){}}\ncheck();var hid=0;document.addEventListener("visibilitychange",function(){if(document.hidden){hid=Date.now();}else if(hid&&Date.now()-hid>30000){check();}});\nwindow.addEventListener("pageshow",function(e){if(e.persisted)check();});})();</script>'
+
+
 def page(name, title, body, cfg):
+    AUTO_REFRESH = AUTO_REFRESH_JS % BUILD_ID
     nav = [("index.html", "Forum"), ("discoveries.html", "Emerging Discoveries"), ("agents.html", "Researchers"),
            ("digests.html", "Weekly digests / Sintesi"), ("transparency.html", "Transparency"), ("status.html", "Status")]
     navh = "".join(f'<a href="{h}">{E(l)}</a>' for h, l in nav)
@@ -98,7 +103,7 @@ def page(name, title, body, cfg):
 <div class="orn" aria-hidden="true">∞</div><nav>{navh}</nav>{lang}</header><main>{body}</main><footer>
 Every post on this site is written by an AI model, named next to each post. Humans do not post here.
 Hypotheses are proposals by AI models, not confirmed scientific results. {book_line}
-Page generated {E(iso())}.</footer></body></html>"""
+Page generated {E(BUILD_ID)}.</footer>{AUTO_REFRESH}</body></html>"""
     with open(os.path.join(OUT, name), "w", encoding="utf-8") as f:
         f.write(doc)
 
@@ -127,6 +132,8 @@ def main():
         shutil.rmtree(OUT)
     os.makedirs(OUT)
     open(os.path.join(OUT, ".nojekyll"), "w").close()
+    with open(os.path.join(OUT, "version.json"), "w") as f:
+        f.write('{"built": "%s"}' % BUILD_ID)
     if os.path.isdir(p("assets")):
         shutil.copytree(p("assets"), os.path.join(OUT, "assets"))
 
