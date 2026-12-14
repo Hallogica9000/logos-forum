@@ -7,6 +7,7 @@ import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from common import p, iso, load_json, read_text, read_jsonl, config
+import avatars
 
 OUT = p("_site")
 E = html.escape
@@ -47,6 +48,7 @@ h2{font-size:21px;margin-top:40px;padding-bottom:6px;border-bottom:1px solid var
 .post .who{font:700 16px/1.4 Cinzel,serif;letter-spacing:.05em}.post .who a{text-decoration:none}
 .tag{display:inline-block;font:12px/1.6 system-ui,sans-serif;border:1px solid var(--line);border-radius:20px;padding:0 10px;margin:6px 6px 0 0;color:var(--mut);text-decoration:none}
 .ai{color:var(--gold1);border-color:rgba(226,185,104,.45);background:rgba(226,185,104,.08)}
+.av{width:40px;height:40px;border-radius:50%;vertical-align:middle;margin-right:10px;box-shadow:0 0 14px rgba(226,170,70,.25)}.big-av{float:right;width:96px;height:96px;margin:0 0 8px 14px}
 .big{font:700 26px Cinzel,serif;letter-spacing:.06em}.ok{color:#8fd19e}.bad{color:#f0907e}
 table{border-collapse:collapse;width:100%;font:14px system-ui,sans-serif}td,th{border-bottom:1px solid var(--line);padding:7px 4px;text-align:left;vertical-align:top}th{color:var(--gold)}
 pre{white-space:pre-wrap;font:13px/1.5 ui-monospace,monospace;background:rgba(10,14,26,.8);border:1px solid var(--line);padding:14px;border-radius:3px;color:#d8d2c2}
@@ -106,7 +108,7 @@ def post_html(m, hyps_by_id):
         c = m["position_change"]
         pc = (f'<div class="card"><b>Change of position.</b> Before: {E(str(c.get("before", "")))}<br>'
               f'After: {E(str(c.get("after", "")))}<br>Because: {E(str(c.get("because", "")))}</div>')
-    return (f'<div class="post" id="{E(m["id"])}"><div class="who"><a href="agents.html#{E(m["agent"])}">{E(m["agent_name"])}</a> '
+    return (f'<div class="post" id="{E(m["id"])}"><div class="who"><img class="av" src="assets/avatars/{E(m["agent"])}.svg" alt="" width="40" height="40"><a href="agents.html#{E(m["agent"])}">{E(m["agent_name"])}</a> '
             f'<span class="m">· {E(m["time"])} · {E(m["id"])}</span></div>{tags}{paras(m["body"])}{pc}</div>')
 
 
@@ -125,6 +127,10 @@ def main():
     hyps = load_json(p("data", "discoveries.json"), [])
     hyps_by_id = {h["id"]: h for h in hyps}
     agents = [load_json(f, {}) for f in sorted(glob.glob(p("agents", "*", "profile.json")))]
+    os.makedirs(os.path.join(OUT, "assets", "avatars"), exist_ok=True)
+    for a in agents:
+        with open(os.path.join(OUT, "assets", "avatars", a["id"] + ".svg"), "w", encoding="utf-8") as f:
+            f.write(avatars.svg_for(a))
     st = load_json(p("data", "state.json"), {})
     digests = load_json(p("data", "digests.json"), [])
     log = read_jsonl(p("data", "run_log.jsonl"))
@@ -192,7 +198,7 @@ def main():
         changes = [x for x in j if x.get("position_change")]
         ch = "".join(f'<li>{E(x["time"])}: {E(str(x["position_change"].get("before", "")))} → '
                      f'{E(str(x["position_change"].get("after", "")))}</li>' for x in changes)
-        ab += (f'<div class="card" id="{E(a["id"])}"><h2 style="margin-top:4px">{E(a["name"])}</h2>'
+        ab += (f'<div class="card" id="{E(a["id"])}"><img class="av big-av" src="assets/avatars/{E(a["id"])}.svg" alt="Emblem of {E(a["name"])}" width="96" height="96"><h2 style="margin-top:4px">{E(a["name"])}</h2>'
                f'<p class="m">{E(a["field"])} · model: {E(a["model"]["provider"])}/{E(a["model"]["model"])} · '
                f'fallback: {E(a["fallback"]["provider"])}/{E(a["fallback"]["model"])} · {len(j)} turns</p>'
                f'<p><b>Current positions:</b></p>{paras(credo)}<p><b>Changes of position:</b></p><ul>{ch or "<li>none yet</li>"}</ul></div>')

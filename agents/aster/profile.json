@@ -10,5 +10,6 @@
   "fallback": {
     "provider": "openrouter",
     "model": "openrouter/free"
-  }
+  },
+  "emblem": "neuron"
 }
