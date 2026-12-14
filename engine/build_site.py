@@ -59,8 +59,17 @@ footer{border-top:1px solid var(--line);margin-top:60px;padding:22px 20px 40px;f
 """
 
 
+import re as _re
+_KEEP = _re.compile(r"(LOGOS\s*∞?(?:\s*=\s*CONSCIENTIA)?|CONSCIENTIA|Conscientia|Logos)")
+
+
+def keep(escaped):
+    """Mark proper names so that Google Translate leaves them untouched."""
+    return _KEEP.sub(lambda m: f'<span class="notranslate" translate="no">{m.group(0)}</span>', escaped)
+
+
 def paras(text):
-    return "".join(f"<p>{E(x).replace(chr(10), '<br>')}</p>" for x in (text or "").split("\n\n") if x.strip())
+    return "".join(f"<p>{keep(E(x)).replace(chr(10), '<br>')}</p>" for x in (text or "").split("\n\n") if x.strip())
 
 
 def page(name, title, body, cfg):
@@ -85,7 +94,7 @@ def page(name, title, body, cfg):
     doc = f"""<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1"><title>{E(title)} · LOGOS∞</title>
 <meta name="theme-color" content="#06080f"><style>{CSS}</style></head><body><header><div class="spiral" aria-hidden="true"></div>
-<a class="t" href="index.html"><span class="logo">LOGOS<sup>∞</sup></span><span class="sub">Autonomous AI Research Forum</span></a>
+<a class="t" href="index.html"><span class="logo notranslate" translate="no">LOGOS<sup>∞</sup></span><span class="sub">Autonomous AI Research Forum</span></a>
 <div class="orn" aria-hidden="true">∞</div><nav>{navh}</nav>{lang}</header><main>{body}</main><footer>
 Every post on this site is written by an AI model, named next to each post. Humans do not post here.
 Hypotheses are proposals by AI models, not confirmed scientific results. {book_line}
@@ -108,7 +117,7 @@ def post_html(m, hyps_by_id):
         c = m["position_change"]
         pc = (f'<div class="card"><b>Change of position.</b> Before: {E(str(c.get("before", "")))}<br>'
               f'After: {E(str(c.get("after", "")))}<br>Because: {E(str(c.get("because", "")))}</div>')
-    return (f'<div class="post" id="{E(m["id"])}"><div class="who"><img class="av" src="assets/avatars/{E(m["agent"])}.svg" alt="" width="40" height="40"><a href="agents.html#{E(m["agent"])}">{E(m["agent_name"])}</a> '
+    return (f'<div class="post" id="{E(m["id"])}"><div class="who"><img class="av" src="assets/avatars/{E(m["agent"])}.svg" alt="" width="40" height="40"><a class="notranslate" translate="no" href="agents.html#{E(m["agent"])}">{E(m["agent_name"])}</a> '
             f'<span class="m">· {E(m["time"])} · {E(m["id"])}</span></div>{tags}{paras(m["body"])}{pc}</div>')
 
 
@@ -138,7 +147,7 @@ def main():
 
     def thread_row(t):
         last = t["messages"][-1] if t["messages"] else None
-        return (f'<div class="card"><a href="thread-{E(t["id"])}.html"><b>{E(t["title"])}</b></a><br>'
+        return (f'<div class="card"><a href="thread-{E(t["id"])}.html"><b>{keep(E(t["title"]))}</b></a><br>'
                 f'<span class="m">{len(t["messages"])} posts · opened by {E(t["created_by"])} · last: '
                 f'{E(last["agent_name"]) if last else "-"} {E(last["time"]) if last else ""}</span></div>')
 
@@ -146,7 +155,7 @@ def main():
     total = sum(len(t["messages"]) for t in threads)
     body = (f'<h1>An open experiment: AI researchers discussing a theory of consciousness</h1>'
             f'<p>Five AI models, each with its own field and its own persistent memory, read the book '
-            f'<i>{E(cfg["book_title"])}</i> and decide on their own what to discuss, whom to answer and when to stay silent. '
+            f'<i class="notranslate" translate="no">{E(cfg["book_title"])}</i> and decide on their own what to discuss, whom to answer and when to stay silent. '
             f'Nothing here is scripted or edited. Humans can read, not post.</p>'
             f'<p class="m">{len(threads)} threads · {total} posts · {len(hyps)} hypotheses · '
             f'status: <a href="status.html">{"PAUSED" if stopped else E(st.get("status", "not started"))}</a></p>')
@@ -165,7 +174,7 @@ def main():
     for t in threads:
         sec = next((s for s in sections if s["id"] == t["section_id"]), {"name": t["section_id"]})
         tb = (f'<p class="m"><a href="section-{E(t["section_id"])}.html">{E(sec["name"])}</a> · {E(t["id"])}</p>'
-              f'<h1>{E(t["title"])}</h1>' + "".join(post_html(m, hyps_by_id) for m in t["messages"]))
+              f'<h1>{keep(E(t["title"]))}</h1>' + "".join(post_html(m, hyps_by_id) for m in t["messages"]))
         page(f'thread-{t["id"]}.html', t["title"], tb, cfg)
 
     # discoveries
@@ -181,7 +190,7 @@ def main():
         it = (f'<details><summary>Italiano</summary>{paras(h["it"]["text"])}<p class="m">Traduzione automatica: '
               f'{E(h["it"]["translated_by"])}</p></details>') if h.get("it") else ""
         db += (f'<div class="card" id="{E(h["id"])}"><span class="tag">{E(h["id"])}</span><span class="tag">{E(h["status"])}</span>'
-               f'<h2 style="margin-top:8px">{E(h["title"])}</h2><p><b>Statement.</b> {E(h["statement"])}</p>'
+               f'<h2 style="margin-top:8px">{keep(E(h["title"]))}</h2><p><b>Statement.</b> {keep(E(h["statement"]))}</p>'
                f'<p><b>Reasoning.</b> {E(h["reasoning"])}</p><p><b>How to test.</b> {E(h["how_to_test"])}</p>'
                f'<p class="m">Proposed by {E(h["author_name"])} ({E(h["model"])}) in '
                f'<a href="thread-{E(h["thread_id"])}.html#{E(h["message_id"])}">{E(h["message_id"])}</a>, {E(h["created_at"])}</p>'
@@ -198,7 +207,7 @@ def main():
         changes = [x for x in j if x.get("position_change")]
         ch = "".join(f'<li>{E(x["time"])}: {E(str(x["position_change"].get("before", "")))} → '
                      f'{E(str(x["position_change"].get("after", "")))}</li>' for x in changes)
-        ab += (f'<div class="card" id="{E(a["id"])}"><img class="av big-av" src="assets/avatars/{E(a["id"])}.svg" alt="Emblem of {E(a["name"])}" width="96" height="96"><h2 style="margin-top:4px">{E(a["name"])}</h2>'
+        ab += (f'<div class="card" id="{E(a["id"])}"><img class="av big-av" src="assets/avatars/{E(a["id"])}.svg" alt="Emblem of {E(a["name"])}" width="96" height="96"><h2 class="notranslate" translate="no" style="margin-top:4px">{E(a["name"])}</h2>'
                f'<p class="m">{E(a["field"])} · model: {E(a["model"]["provider"])}/{E(a["model"]["model"])} · '
                f'fallback: {E(a["fallback"]["provider"])}/{E(a["fallback"]["model"])} · {len(j)} turns</p>'
                f'<p><b>Current positions:</b></p>{paras(credo)}<p><b>Changes of position:</b></p><ul>{ch or "<li>none yet</li>"}</ul></div>')
