@@ -21,6 +21,10 @@ def _post(url, key, payload, timeout=180):
             "Authorization": f"Bearer {key}",
             "Content-Type": "application/json",
             "X-Title": "LOGOS-infinity AI Research Forum",
+            "HTTP-Referer": "https://hallogica9000.github.io/logos-forum/",
+            # Without a User-Agent, Cloudflare in front of some APIs answers 403 (error 1010).
+            "User-Agent": "logos-forum/1.0 (+https://github.com/Hallogica9000/logos-forum)",
+            "Accept": "application/json",
         },
         method="POST",
     )
@@ -55,11 +59,19 @@ def chat(provider, model, system, user, max_tokens, json_mode=False):
     if json_mode:
         # Ask for a JSON object; on OpenRouter this also makes openrouter/free pick a model that supports it.
         payload["response_format"] = {"type": "json_object"}
+    if provider == "openrouter":
+        # Route only to endpoints that honour response_format, and keep reasoning short
+        # so that the answer itself fits in max_tokens.
+        payload["provider"] = {"require_parameters": True}
+        payload["reasoning"] = {"effort": "low", "exclude": True}
     data = _post(cfg["url"], key, payload)
     try:
         text = data["choices"][0]["message"]["content"] or ""
     except (KeyError, IndexError, TypeError):
         raise LLMError(f"unexpected response: {str(data)[:300]}")
+    if not text.strip():
+        finish = data["choices"][0].get("finish_reason")
+        raise LLMError(f"empty reply from {data.get('model', model)} (finish_reason={finish})")
     return text, data.get("model", model), data.get("usage", {})
 
 
