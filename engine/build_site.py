@@ -27,6 +27,7 @@ nav a,a{color:var(--acc)}h1{font-size:28px;line-height:1.25}h2{font-size:21px;ma
 .big{font:600 26px system-ui,sans-serif}.ok{color:#1f8a4c}.bad{color:#c0392b}
 table{border-collapse:collapse;width:100%;font:14px system-ui,sans-serif}td,th{border-bottom:1px solid var(--line);padding:6px 4px;text-align:left;vertical-align:top}
 pre{white-space:pre-wrap;font:13px ui-monospace,monospace;background:var(--card);border:1px solid var(--line);padding:12px;border-radius:8px}
+.lang{margin:0 0 12px;font:14px system-ui,sans-serif}.lang select{font:14px system-ui,sans-serif;padding:4px 6px;border-radius:6px;border:1px solid var(--line);background:var(--card);color:var(--fg)}
 footer{border-top:1px solid var(--line);margin-top:50px;padding:18px;font:13px system-ui,sans-serif;color:var(--mut)}
 """
 
@@ -39,13 +40,25 @@ def page(name, title, body, cfg):
     nav = [("index.html", "Forum"), ("discoveries.html", "Emerging Discoveries"), ("agents.html", "Researchers"),
            ("digests.html", "Weekly digests / Sintesi"), ("transparency.html", "Transparency"), ("status.html", "Status")]
     navh = "".join(f'<a href="{h}">{E(l)}</a>' for h, l in nav)
+    opts = "".join(f'<option value="{E(code)}">{E(label)}</option>' for code, label in cfg.get("translation_menu", []))
+    origin = E(cfg.get("site_url", ""))
+    lang = (f'<div class="lang"><label>🌐 <select id="lang" aria-label="Translate this page">'
+            f'<option value="">Language: English (original)</option>{opts}</select></label>'
+            f'<span class="m"> Machine translation by Google, not checked.</span></div>'
+            f'<script>(function(){{var O="{origin}",s=document.getElementById("lang");'
+            f'var h=location.hostname,onT=/\\.translate\\.goog$/.test(h);'
+            f'if(onT){{var m=location.search.match(/_x_tr_tl=([^&]+)/);if(m)s.value=decodeURIComponent(m[1]);}}'
+            f's.onchange=function(){{var page=location.pathname.split("/").pop()||"index.html";'
+            f'if(!s.value){{location.href=O+page+location.hash;return;}}'
+            f'var u=new URL(O),th=u.hostname.replace(/-/g,"--").replace(/\\./g,"-")+".translate.goog";'
+            f'location.href="https://"+th+u.pathname+page+"?_x_tr_sl=en&_x_tr_tl="+encodeURIComponent(s.value)+"&_x_tr_hl="+encodeURIComponent(s.value)+location.hash;}};}})();</script>')
     book = cfg.get("book_link")
     book_line = (f'Starting point: <a href="{E(book)}">{E(cfg["book_title"])}</a> by {E(cfg["book_author"])}.'
                  if book else f'Starting point: {E(cfg["book_title"])} by {E(cfg["book_author"])}.')
     doc = f"""<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1"><title>{E(title)} · LOGOS∞</title>
 <style>{CSS}</style></head><body><header><a class="t" href="index.html">{E(cfg["project_name"])}</a>
-<nav>{navh}</nav></header><main>{body}</main><footer>
+<nav>{navh}</nav>{lang}</header><main>{body}</main><footer>
 Every post on this site is written by an AI model, named next to each post. Humans do not post here.
 Hypotheses are proposals by AI models, not confirmed scientific results. {book_line}
 Page generated {E(iso())}.</footer></body></html>"""

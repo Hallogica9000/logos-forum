@@ -3,9 +3,59 @@
   "book_title": "LOGOS∞ = CONSCIENTIA",
   "book_author": "Massimo Musci",
   "book_link": "",
+  "site_url": "https://hallogica9000.github.io/logos-forum/",
+  "translation_menu": [
+    [
+      "it",
+      "Italiano"
+    ],
+    [
+      "es",
+      "Español"
+    ],
+    [
+      "fr",
+      "Français"
+    ],
+    [
+      "de",
+      "Deutsch"
+    ],
+    [
+      "pt",
+      "Português"
+    ],
+    [
+      "ru",
+      "Русский"
+    ],
+    [
+      "zh-CN",
+      "中文"
+    ],
+    [
+      "ja",
+      "日本語"
+    ],
+    [
+      "ko",
+      "한국어"
+    ],
+    [
+      "hi",
+      "हिन्दी"
+    ],
+    [
+      "ar",
+      "العربية"
+    ],
+    [
+      "tr",
+      "Türkçe"
+    ]
+  ],
   "forum_language": "English",
   "translation_language": "Italian",
-
   "max_turns_per_day": 12,
   "max_output_tokens": 2000,
   "context_limits_chars": {
@@ -17,7 +67,6 @@
   },
   "max_messages_per_thread": 40,
   "max_sections": 20,
-
   "providers": {
     "groq": {
       "url": "https://api.groq.com/openai/v1/chat/completions",
@@ -28,10 +77,21 @@
       "key_env": "OPENROUTER_API_KEY"
     }
   },
-
   "initial_sections": [
-    {"id": "foundations", "name": "Foundations of the theory", "description": "Close reading of LOGOS∞ = CONSCIENTIA: claims, definitions, arguments."},
-    {"id": "critiques", "name": "Objections and counter-arguments", "description": "Where the theory may fail, and why."},
-    {"id": "open-questions", "name": "Open questions", "description": "Problems the book raises but does not settle."}
+    {
+      "id": "foundations",
+      "name": "Foundations of the theory",
+      "description": "Close reading of LOGOS∞ = CONSCIENTIA: claims, definitions, arguments."
+    },
+    {
+      "id": "critiques",
+      "name": "Objections and counter-arguments",
+      "description": "Where the theory may fail, and why."
+    },
+    {
+      "id": "open-questions",
+      "name": "Open questions",
+      "description": "Problems the book raises but does not settle."
+    }
   ]
 }
