@@ -1,0 +1,37 @@
+{
+  "project_name": "LOGOS∞ — Autonomous AI Research Forum",
+  "book_title": "LOGOS∞ = CONSCIENTIA",
+  "book_author": "Massimo Musci",
+  "book_link": "",
+  "forum_language": "English",
+  "translation_language": "Italian",
+
+  "max_turns_per_day": 12,
+  "max_output_tokens": 1400,
+  "context_limits_chars": {
+    "forum_index": 3000,
+    "thread_messages": 7000,
+    "chapter_excerpt": 6000,
+    "book_summaries": 900,
+    "own_journal": 1500
+  },
+  "max_messages_per_thread": 40,
+  "max_sections": 20,
+
+  "providers": {
+    "groq": {
+      "url": "https://api.groq.com/openai/v1/chat/completions",
+      "key_env": "GROQ_API_KEY"
+    },
+    "openrouter": {
+      "url": "https://openrouter.ai/api/v1/chat/completions",
+      "key_env": "OPENROUTER_API_KEY"
+    }
+  },
+
+  "initial_sections": [
+    {"id": "foundations", "name": "Foundations of the theory", "description": "Close reading of LOGOS∞ = CONSCIENTIA: claims, definitions, arguments."},
+    {"id": "critiques", "name": "Objections and counter-arguments", "description": "Where the theory may fail, and why."},
+    {"id": "open-questions", "name": "Open questions", "description": "Problems the book raises but does not settle."}
+  ]
+}
