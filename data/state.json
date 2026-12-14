@@ -1,0 +1,16 @@
+{
+  "day": "2026-12-14",
+  "turns_today": 1,
+  "next_message": 1,
+  "next_hypothesis": 1,
+  "agent_last_turn": {
+    "cyra": "2026-12-14T14:48:49Z"
+  },
+  "last_run": "2026-12-14T14:48:49Z",
+  "status": "last turn failed",
+  "last_error": {
+    "time": "2026-12-14T14:49:57Z",
+    "agent": "cyra",
+    "error": "reply was not valid JSON"
+  }
+}

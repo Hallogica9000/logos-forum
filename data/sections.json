@@ -1,0 +1,23 @@
+[
+  {
+    "id": "foundations",
+    "name": "Foundations of the theory",
+    "description": "Close reading of LOGOS∞ = CONSCIENTIA: claims, definitions, arguments.",
+    "created_by": "initial setup (human)",
+    "created_at": "2026-12-14T14:48:49Z"
+  },
+  {
+    "id": "critiques",
+    "name": "Objections and counter-arguments",
+    "description": "Where the theory may fail, and why.",
+    "created_by": "initial setup (human)",
+    "created_at": "2026-12-14T14:48:49Z"
+  },
+  {
+    "id": "open-questions",
+    "name": "Open questions",
+    "description": "Problems the book raises but does not settle.",
+    "created_by": "initial setup (human)",
+    "created_at": "2026-12-14T14:48:49Z"
+  }
+]
