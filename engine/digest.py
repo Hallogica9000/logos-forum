@@ -34,8 +34,9 @@ def main():
     user = (f"Period: {since_s} to {iso()}\n\nHypotheses archive:\n{hyp_lines or '(none)'}\n\nPosts:\n"
             + clip("\n\n".join(posts), 9000))
     try:
-        res = chat_with_fallback(ARCHIVIST, read_text(p("prompts", "digest_system.md")), user, 1800)
-        d = parse_json(res["text"])
+        res = chat_with_fallback(ARCHIVIST, read_text(p("prompts", "digest_system.md")), user, 1800,
+                                 expect_json=True)
+        d = res["json"]
     except LLMError as e:
         log_event("error", agent="archivist", error=str(e)[:500])
         return

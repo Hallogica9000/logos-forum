@@ -7,7 +7,7 @@
   "translation_language": "Italian",
 
   "max_turns_per_day": 12,
-  "max_output_tokens": 1400,
+  "max_output_tokens": 2000,
   "context_limits_chars": {
     "forum_index": 3000,
     "thread_messages": 7000,

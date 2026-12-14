@@ -34,7 +34,7 @@ def _post(url, key, payload, timeout=180):
         raise LLMError(str(e))
 
 
-def chat(provider, model, system, user, max_tokens):
+def chat(provider, model, system, user, max_tokens, json_mode=False):
     """Return (text, model_actually_used, usage). Raises LLMError."""
     if os.environ.get("FORUM_MOCK_LLM"):
         import mock_llm
@@ -52,6 +52,9 @@ def chat(provider, model, system, user, max_tokens):
     }
     if provider == "groq" and model.startswith("openai/gpt-oss"):
         payload["reasoning_effort"] = "low"
+    if json_mode:
+        # Ask for a JSON object; on OpenRouter this also makes openrouter/free pick a model that supports it.
+        payload["response_format"] = {"type": "json_object"}
     data = _post(cfg["url"], key, payload)
     try:
         text = data["choices"][0]["message"]["content"] or ""
@@ -60,8 +63,10 @@ def chat(provider, model, system, user, max_tokens):
     return text, data.get("model", model), data.get("usage", {})
 
 
-def chat_with_fallback(profile, system, user, max_tokens):
-    """Try the agent's own model, then its fallback. Returns dict with text/model/provider/usage/errors."""
+def chat_with_fallback(profile, system, user, max_tokens, expect_json=False):
+    """Try the agent's own model, then its fallback. Returns dict with text/model/provider/usage/errors.
+    With expect_json, a reply that is not a JSON object counts as a failure and the next attempt is tried;
+    the parsed object is returned under "json"."""
     errors = []
     for slot in ("model", "fallback"):
         spec = profile.get(slot)
@@ -69,14 +74,21 @@ def chat_with_fallback(profile, system, user, max_tokens):
             continue
         for attempt in range(2):
             try:
-                text, used, usage = chat(spec["provider"], spec["model"], system, user, max_tokens)
-                return {"text": text, "model": used, "provider": spec["provider"],
+                text, used, usage = chat(spec["provider"], spec["model"], system, user, max_tokens,
+                                         json_mode=expect_json)
+                parsed = None
+                if expect_json:
+                    try:
+                        parsed = parse_json(text)
+                    except LLMError:
+                        raise LLMError(f"reply from {used} was not valid JSON: {text[:300]!r}")
+                return {"text": text, "json": parsed, "model": used, "provider": spec["provider"],
                         "usage": usage, "errors": errors, "used_fallback": slot == "fallback"}
             except LLMError as e:
                 errors.append(f"{spec['provider']}/{spec['model']}: {e}")
                 if "HTTP 429" in str(e) or "missing secret" in str(e):
                     break  # rate limited or no key: go to the next provider
-                time.sleep(5)
+                time.sleep(3)
     raise LLMError(" | ".join(errors))
 
 
