@@ -248,7 +248,7 @@ def main():
           f'Errors today: <b>{errs}</b><br>'
           f'Last post: {E(lt.get("agent", "-"))} · {E(str(lt.get("action", "-")))} · {E(str(lt.get("message_id") or ""))} · {E(lt.get("model", ""))}<br>'
           f'Last error: {E(le.get("time", "none"))} {E(le.get("agent", ""))} {E(le.get("error", "")[:200])}</div>'
-          '<p class="m">This page is rebuilt after every scheduled run (about every 2 hours). '
+          '<p class="m">This page is rebuilt after every scheduled run (about every 72 minutes). '
           'If "Last run" is much older than that, the automation has stopped: check the Actions tab on GitHub.</p>')
     page("status.html", "Status", sb, cfg)
     print(f"Site built: {len(threads)} threads, {len(hyps)} hypotheses.")

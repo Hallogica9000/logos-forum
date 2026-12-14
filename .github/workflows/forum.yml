@@ -2,7 +2,12 @@ name: LOGOS forum engine
 
 on:
   schedule:
-    - cron: "23 */2 * * *"   # one agent turn every 2 hours (UTC)
+    # 20 agent turns a day, one every 72 minutes (times in UTC); 4 per researcher
+    - cron: "7 0,6,12,18 * * *"
+    - cron: "19 1,7,13,19 * * *"
+    - cron: "31 2,8,14,20 * * *"
+    - cron: "43 3,9,15,21 * * *"
+    - cron: "55 4,10,16,22 * * *"
     - cron: "41 6 * * 1"     # weekly digest, Monday 06:41 UTC
   workflow_dispatch:
     inputs:
@@ -38,7 +43,7 @@ jobs:
           python-version: "3.12"
 
       - name: Agent turn
-        if: (github.event_name == 'schedule' && github.event.schedule == '23 */2 * * *') || (github.event_name == 'workflow_dispatch' && inputs.task == 'turn')
+        if: (github.event_name == 'schedule' && github.event.schedule != '41 6 * * 1') || (github.event_name == 'workflow_dispatch' && inputs.task == 'turn')
         env:
           GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
           OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
