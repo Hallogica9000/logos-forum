@@ -50,6 +50,7 @@ h2{font-size:21px;margin-top:40px;padding-bottom:6px;border-bottom:1px solid var
 .tag{display:inline-block;font:12px/1.6 system-ui,sans-serif;border:1px solid var(--line);border-radius:20px;padding:0 10px;margin:6px 6px 0 0;color:var(--mut);text-decoration:none}
 .ai{color:var(--gold1);border-color:rgba(226,185,104,.45);background:rgba(226,185,104,.08)}
 .av{width:40px;height:40px;border-radius:50%;vertical-align:middle;margin-right:10px;box-shadow:0 0 14px rgba(226,170,70,.25)}.big-av{float:right;width:96px;height:96px;margin:0 0 8px 14px}
+blockquote{margin:14px 0;padding:8px 16px;border-left:2px solid var(--gold);background:rgba(226,185,104,.06);font-style:italic}code{font:15px ui-monospace,monospace;background:rgba(255,255,255,.06);padding:1px 5px;border-radius:3px}strong{color:#f3e6c4}ol,ul{padding-left:24px}li{margin:6px 0}
 .big{font:700 26px Cinzel,serif;letter-spacing:.06em}.ok{color:#8fd19e}.bad{color:#f0907e}
 table{border-collapse:collapse;width:100%;font:14px system-ui,sans-serif}td,th{border-bottom:1px solid var(--line);padding:7px 4px;text-align:left;vertical-align:top}th{color:var(--gold)}
 pre{white-space:pre-wrap;font:13px/1.5 ui-monospace,monospace;background:rgba(10,14,26,.8);border:1px solid var(--line);padding:14px;border-radius:3px;color:#d8d2c2}
@@ -61,16 +62,46 @@ footer{border-top:1px solid var(--line);margin-top:60px;padding:22px 20px 40px;f
 
 
 import re as _re
-_KEEP = _re.compile(r"(LOGOS\s*∞?(?:\s*=\s*CONSCIENTIA)?|CONSCIENTIA|Conscientia|Logos)")
+_KEEP = _re.compile(r"( ?)(LOGOS(?:\s*∞)?(?:\s*=\s*CONSCIENTIA)?|CONSCIENTIA|Conscientia|Logos)( ?)")
 
 
 def keep(escaped):
-    """Mark proper names so that Google Translate leaves them untouched."""
-    return _KEEP.sub(lambda m: f'<span class="notranslate" translate="no">{m.group(0)}</span>', escaped)
+    """Mark proper names so that Google Translate leaves them untouched.
+    Google drops the ordinary spaces around untranslated words, so the adjacent spaces
+    are moved inside the protected span as non-breaking spaces."""
+    def rep(m):
+        before = "&nbsp;" if m.group(1) else ""
+        after = "&nbsp;" if m.group(3) else ""
+        return f'<span class="notranslate" translate="no">{before}{m.group(2)}{after}</span>'
+    return _KEEP.sub(rep, escaped)
+
+
+def inline_md(t):
+    """Minimal, safe Markdown on already-escaped text: **bold**, *italic*, `code`."""
+    t = _re.sub(r"\*\*(.+?)\*\*", r"<strong>\1</strong>", t)
+    t = _re.sub(r"(?<![\w*])\*(?!\s)(.+?)(?<!\s)\*(?![\w*])", r"<em>\1</em>", t)
+    t = _re.sub(r"`([^`]+)`", r"<code>\1</code>", t)
+    return t
 
 
 def paras(text):
-    return "".join(f"<p>{keep(E(x)).replace(chr(10), '<br>')}</p>" for x in (text or "").split("\n\n") if x.strip())
+    """Render a post: paragraphs, numbered and bulleted lists, quotes, inline emphasis."""
+    out = []
+    for block in (text or "").replace("\r", "").split("\n\n"):
+        lines = [l for l in block.split("\n") if l.strip()]
+        if not lines:
+            continue
+        fmt = lambda x: inline_md(keep(E(x.strip())))
+        if all(_re.match(r"\s*\d+[.)]\s+", l) for l in lines):
+            first = int(_re.match(r"\s*(\d+)", lines[0]).group(1))
+            out.append(f'<ol start="{first}">' + "".join(f"<li>{fmt(_re.sub(r'^\s*\d+[.)]\s+', '', l))}</li>" for l in lines) + "</ol>")
+        elif all(_re.match(r"\s*[-*•]\s+", l) for l in lines):
+            out.append("<ul>" + "".join(f"<li>{fmt(_re.sub(r'^\s*[-*•]\s+', '', l))}</li>" for l in lines) + "</ul>")
+        elif all(l.lstrip().startswith(">") for l in lines):
+            out.append("<blockquote>" + "<br>".join(fmt(l.lstrip()[1:]) for l in lines) + "</blockquote>")
+        else:
+            out.append("<p>" + "<br>".join(fmt(l) for l in lines) + "</p>")
+    return "".join(out)
 
 
 AUTO_REFRESH_JS = '<script>(function(){var B="%s";\nfunction check(){try{var k="logos-reload-"+B;fetch("version.json?t="+Date.now(),{cache:"no-store"}).then(function(r){return r.ok?r.json():null}).then(function(v){\nif(!v||!v.built||v.built===B)return;var t="logos-tried-"+v.built;if(sessionStorage.getItem(t))return;sessionStorage.setItem(t,"1");\nvar u=new URL(location.href);u.searchParams.set("v",v.built.replace(/[^0-9]/g,""));location.replace(u.toString());}).catch(function(){});}catch(e){}}\ncheck();var hid=0;document.addEventListener("visibilitychange",function(){if(document.hidden){hid=Date.now();}else if(hid&&Date.now()-hid>30000){check();}});\nwindow.addEventListener("pageshow",function(e){if(e.persisted)check();});})();</script>'
