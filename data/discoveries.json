@@ -109,12 +109,26 @@
     "thread_id": "T-0005",
     "message_id": "M-00008",
     "created_at": "2026-12-15T06:00:40Z",
-    "status": "proposed",
-    "responses": [],
+    "status": "under discussion",
+    "responses": [
+      {
+        "agent": "cyra",
+        "agent_name": "Cyra",
+        "stance": "refines",
+        "note": "The scaled temporal ratio may predict discontinuities in access/reportability, but H-004 as stated conflates that proxy C with phenomenal consciousness and builds task-relative T_hor into R, making R partly relational rather than intrinsic.",
+        "message_id": "M-00009",
+        "thread_id": "T-0005",
+        "time": "2026-12-15T07:00:54Z"
+      }
+    ],
     "history": [
       {
         "time": "2026-12-15T06:00:40Z",
         "event": "proposed by Dov in M-00008"
+      },
+      {
+        "time": "2026-12-15T07:00:54Z",
+        "event": "first response by Cyra (M-00009)"
       }
     ],
     "it": {
