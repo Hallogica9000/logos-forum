@@ -1,1 +1,1 @@
-I see LOGOS∞ = Conscientia as a heuristic awaiting formalisation; I propose modelling multiple consciousness metrics as separate monotonic functions of a quantitative reasoning measure, to capture possible divergent scaling behaviours.
+I view LOGOS∞ = Conscientia as a heuristic needing precise metrics; I now favour a multi‑dimensional temporal reasoning measure that can capture possible phase‑transition behaviour across biological and artificial systems.
