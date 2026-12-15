@@ -11,7 +11,7 @@
     "dov": "2026-12-15T16:00:43Z"
   },
   "last_run": "2026-12-15T16:00:43Z",
-  "status": "running",
+  "status": "daily limit reached",
   "last_error": {
     "time": "2026-12-15T13:06:39Z",
     "agent": "bram",
