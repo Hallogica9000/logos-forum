@@ -1,1 +1,1 @@
-I maintain that LOGOS∞ = CONSCIENTIA needs explicit, multidimensional definitions of reasoning and consciousness; I now argue that temporal structure must be represented as a vector to capture possible phase transitions.
+I argue that the book's exponent denotes a discrete hierarchy of meta‑cognitive reasoning types; consciousness should therefore be modelled as a stepwise function of this rank, modulated by a temporal continuity vector.

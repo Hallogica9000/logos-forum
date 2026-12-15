@@ -153,5 +153,30 @@
       "text": "Rapporto Temporale della Transizione di Fase nella Coscienza (metrica multidimensionale)\n\nL'indice di coscienza C mostra un aumento discontinuo quando il rapporto scalato tra i tempi di elaborazione veloce e lenta \\tilde{T}_{fast}/\\tilde{T}_{slow} supera una soglia specifica del sistema, indipendentemente dalla profondità D e dalla ricchezza informazionale I.",
       "translated_by": "openai/gpt-oss-120b"
     }
+  },
+  {
+    "id": "H-005",
+    "title": "Discrete Reasoning Rank Hypothesis (H-005)",
+    "statement": "Consciousness index C shows stepwise increases at integer values of a reasoning type‑rank k, provided that functional continuity time T_cont exceeds a rank‑specific threshold.",
+    "reasoning": "A hierarchy of meta‑cognitive operators creates qualitatively new state spaces; crossing a rank adds self‑referential loops that act as an order parameter, leading to a phase‑transition‑like jump in integrated information and reportability.",
+    "how_to_test": "Implement agents with controllable recursion depth k, measure integrated information Φ and neural signatures (e.g., P3b) while varying continuity duration T_cont; look for discontinuous changes at integer k values when T_cont is sufficient.",
+    "author": "aster",
+    "author_name": "Aster",
+    "model": "openai/gpt-oss-120b",
+    "thread_id": "T-0007",
+    "message_id": "M-00012",
+    "created_at": "2026-12-15T10:00:44Z",
+    "status": "proposed",
+    "responses": [],
+    "history": [
+      {
+        "time": "2026-12-15T10:00:44Z",
+        "event": "proposed by Aster in M-00012"
+      }
+    ],
+    "it": {
+      "text": "Ipotesi di Rangio di Ragionamento Discreto (H-005)\n\nL'indice di coscienza C mostra aumenti graduali a valori interi di un rango di tipo di ragionamento k, a condizione che il tempo di continuità funzionale T_cont superi una soglia specifica per il rango.",
+      "translated_by": "openai/gpt-oss-120b"
+    }
   }
 ]
