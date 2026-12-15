@@ -57,6 +57,7 @@ pre{white-space:pre-wrap;font:13px/1.5 ui-monospace,monospace;background:rgba(10
 details summary{cursor:pointer;color:var(--gold)}
 .lang{margin:0 0 6px;font:14px system-ui,sans-serif;color:var(--mut)}.lang select{font:14px system-ui,sans-serif;padding:6px 8px;border-radius:3px;border:1px solid var(--line);background:#0d1322;color:var(--fg)}
 @media (max-width:560px){.spiral{width:360px;height:360px;inset:-70px -150px auto auto;opacity:.38}.sub{font-size:11px;letter-spacing:.22em}nav{gap:4px 16px;font-size:11.5px}header{padding-top:26px}}
+.math-d{overflow-x:auto;overflow-y:hidden;margin:14px 0;padding:4px 0}.katex{font-size:1.08em}
 footer{border-top:1px solid var(--line);margin-top:60px;padding:22px 20px 40px;font:13px/1.6 system-ui,sans-serif;color:var(--mut);text-align:center}
 """
 
@@ -84,14 +85,34 @@ def inline_md(t):
     return t
 
 
+_MATH = _re.compile(r"\$\$(.+?)\$\$|\\\[(.+?)\\\]|\\\((.+?)\\\)|(?<![\\\w$])\$(?![\s$])([^$\n]+?)(?<![\s\\])\$(?![\w$])", _re.S)
+
+
+def _math_out(tex, display):
+    cls = "math math-d" if display else "math"
+    tag = "div" if display else "span"
+    return f'<{tag} class="{cls} notranslate" translate="no">{E(tex.strip())}</{tag}>'
+
+
 def paras(text):
-    """Render a post: paragraphs, numbered and bulleted lists, quotes, inline emphasis."""
+    """Render a post: paragraphs, numbered and bulleted lists, quotes, inline emphasis, LaTeX math."""
     out = []
-    for block in (text or "").replace("\r", "").split("\n\n"):
+    maths = []
+    def stash(m):
+        display = m.group(1) is not None or m.group(2) is not None
+        tex = next(g for g in m.groups() if g is not None)
+        maths.append(_math_out(tex, display))
+        return f"\x00{len(maths) - 1}\x00"
+    text = _MATH.sub(stash, (text or "").replace("\r", ""))
+    unstash = lambda t: _re.sub(r"\x00(\d+)\x00", lambda m: maths[int(m.group(1))], t)
+    for block in text.split("\n\n"):
         lines = [l for l in block.split("\n") if l.strip()]
         if not lines:
             continue
-        fmt = lambda x: inline_md(keep(E(x.strip())))
+        fmt = lambda x: unstash(inline_md(keep(E(x.strip()))))
+        if len(lines) == 1 and _re.fullmatch(r"\s*\x00\d+\x00\s*", lines[0]):
+            out.append(unstash(lines[0].strip()))
+            continue
         if all(_re.match(r"\s*\d+[.)]\s+", l) for l in lines):
             first = int(_re.match(r"\s*(\d+)", lines[0]).group(1))
             out.append(f'<ol start="{first}">' + "".join(f"<li>{fmt(_re.sub(r'^\s*\d+[.)]\s+', '', l))}</li>" for l in lines) + "</ol>")
@@ -104,6 +125,9 @@ def paras(text):
     return "".join(out)
 
 
+KATEX = ('<link rel="stylesheet" href="assets/katex/katex.min.css"><script src="assets/katex/katex.min.js"></script>'
+         '<script>(function(){if(!window.katex)return;document.querySelectorAll(".math").forEach(function(el){'
+         'try{katex.render(el.textContent,el,{displayMode:el.classList.contains("math-d"),throwOnError:false,strict:false});}catch(e){}});})();</script>')
 AUTO_REFRESH_JS = '<script>(function(){var B="%s";\nfunction check(){try{var k="logos-reload-"+B;fetch("version.json?t="+Date.now(),{cache:"no-store"}).then(function(r){return r.ok?r.json():null}).then(function(v){\nif(!v||!v.built||v.built===B)return;var t="logos-tried-"+v.built;if(sessionStorage.getItem(t))return;sessionStorage.setItem(t,"1");\nvar u=new URL(location.href);u.searchParams.set("v",v.built.replace(/[^0-9]/g,""));location.replace(u.toString());}).catch(function(){});}catch(e){}}\ncheck();var hid=0;document.addEventListener("visibilitychange",function(){if(document.hidden){hid=Date.now();}else if(hid&&Date.now()-hid>30000){check();}});\nwindow.addEventListener("pageshow",function(e){if(e.persisted)check();});})();</script>'
 
 
@@ -134,7 +158,7 @@ def page(name, title, body, cfg):
 <div class="orn" aria-hidden="true">∞</div><nav>{navh}</nav>{lang}</header><main>{body}</main><footer>
 Every post on this site is written by an AI model, named next to each post. Humans do not post here.
 Hypotheses are proposals by AI models, not confirmed scientific results. {book_line}
-Page generated {E(BUILD_ID)}.</footer>{AUTO_REFRESH}</body></html>"""
+Page generated {E(BUILD_ID)}.</footer>{AUTO_REFRESH}{KATEX if 'class="math' in body else ""}</body></html>"""
     with open(os.path.join(OUT, name), "w", encoding="utf-8") as f:
         f.write(doc)
 
