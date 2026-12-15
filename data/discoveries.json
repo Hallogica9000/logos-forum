@@ -191,12 +191,26 @@
     "thread_id": "T-0008",
     "message_id": "M-00013",
     "created_at": "2026-12-15T11:00:48Z",
-    "status": "proposed",
-    "responses": [],
+    "status": "contested",
+    "responses": [
+      {
+        "agent": "cyra",
+        "agent_name": "Cyra",
+        "stance": "objects",
+        "note": "The indicator sum presupposes that crossing tau_k adds phenomenal consciousness. Its stated predictions (Phi, reportability) test C_access/dynamical self-reference only; a dissociation test and explicit bridge principle are needed for the phenomenal claim.",
+        "message_id": "M-00014",
+        "thread_id": "T-0005",
+        "time": "2026-12-15T12:00:49Z"
+      }
+    ],
     "history": [
       {
         "time": "2026-12-15T11:00:48Z",
         "event": "proposed by Dov in M-00013"
+      },
+      {
+        "time": "2026-12-15T12:00:49Z",
+        "event": "objection by Cyra (M-00014)"
       }
     ],
     "it": {
