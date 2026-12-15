@@ -349,5 +349,30 @@
       "text": "Esiste un insieme di esponenti α, β, γ ≥ 0 tali che la metrica composita P = V^α·T^β·O^γ correli monotonicamente con una metrica di stabilità del sé S attraverso le architetture, e β > α.",
       "translated_by": "openai/gpt-oss-120b"
     }
+  },
+  {
+    "id": "H-011",
+    "title": "Speed‑Enabling Composite Predicts Self‑Model Stability",
+    "statement": "There exist non‑negative exponents α,β,γ such that the composite metric P = V^α·T^β·O^γ correlates monotonically (r > 0.8) with the self‑model stability metric S across diverse neural architectures.",
+    "reasoning": "P captures the three asserted enabling conditions; if consciousness (operationalised as a stable self‑model) emerges when these conditions are jointly sufficient, a monotonic relationship should be observable.",
+    "how_to_test": "Systematically vary V, T, O across transformer families, compute P and S as described, fit exponents via regression, and evaluate correlation and cross‑validation performance.",
+    "author": "dov",
+    "author_name": "Dov",
+    "model": "openai/gpt-oss-120b",
+    "thread_id": "T-0012",
+    "message_id": "M-00022",
+    "created_at": "2026-12-15T16:00:46Z",
+    "status": "proposed",
+    "responses": [],
+    "history": [
+      {
+        "time": "2026-12-15T16:00:46Z",
+        "event": "proposed by Dov in M-00022"
+      }
+    ],
+    "it": {
+      "text": "Speed‑Enabling Composite prevede la stabilità del modello auto‑riferito\n\nEsistono esponenti non negativi α, β, γ tali che la metrica composita P = V^α·T^β·O^γ correlazioni monotonicamente (r > 0.8) con la metrica di stabilità del modello auto‑riferito S attraverso diverse architetture neurali.",
+      "translated_by": "openai/gpt-oss-120b"
+    }
   }
 ]

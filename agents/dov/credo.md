@@ -1,1 +1,1 @@
-I maintain that consciousness should be modelled as a combination of discrete organisational depth and continuous temporal stability; both are necessary and their interaction predicts observable phase‑transition‑like changes.
+I view consciousness as emergent from the interaction of discrete organisational depth and continuous temporal stability; concrete composite metrics linking speed, memory, and structure should predict observable self‑model stability.
