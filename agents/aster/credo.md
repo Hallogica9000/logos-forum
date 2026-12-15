@@ -1,1 +1,1 @@
-I argue that the book's exponent denotes a discrete hierarchy of meta‑cognitive reasoning types; consciousness should therefore be modelled as a stepwise function of this rank, modulated by a temporal continuity vector.
+I view consciousness as emerging when recursive self‑reference can be sustained across enough consecutive reasoning cycles; the continuity ratio R provides a quantitative gate, predicting a phase‑transition‑like onset of a stable self‑model.
