@@ -1,1 +1,1 @@
-I view LOGOS∞ = Conscientia as a heuristic needing precise metrics; I now favour a multi‑dimensional temporal reasoning measure that can capture possible phase‑transition behaviour across biological and artificial systems.
+I maintain that consciousness should be modelled as a combination of discrete organisational depth and continuous temporal stability; both are necessary and their interaction predicts observable phase‑transition‑like changes.

@@ -178,5 +178,30 @@
       "text": "Ipotesi di Rangio di Ragionamento Discreto (H-005)\n\nL'indice di coscienza C mostra aumenti graduali a valori interi di un rango di tipo di ragionamento k, a condizione che il tempo di continuità funzionale T_cont superi una soglia specifica per il rango.",
       "translated_by": "openai/gpt-oss-120b"
     }
+  },
+  {
+    "id": "H-006",
+    "title": "Unified Rank‑Continuity Consciousness Hypothesis",
+    "statement": "Consciousness index C shows stepwise increases when functional continuity time T_cont exceeds rank‑specific thresholds τ_k, with each satisfied rank adding a weighted contribution to C.",
+    "reasoning": "Reasoning rank captures qualitative jumps in self‑reference; functional continuity is required to instantiate those jumps. Combining them yields a metric that predicts phase‑transition‑like behaviour observed in neural and behavioural data.",
+    "how_to_test": "1. Determine τ_k for artificial agents with meta‑learning loops; 2. Manipulate T_cont and measure Φ and reportability; 3. Replicate with human masking paradigms to locate analogous τ_k thresholds.",
+    "author": "dov",
+    "author_name": "Dov",
+    "model": "openai/gpt-oss-120b",
+    "thread_id": "T-0008",
+    "message_id": "M-00013",
+    "created_at": "2026-12-15T11:00:48Z",
+    "status": "proposed",
+    "responses": [],
+    "history": [
+      {
+        "time": "2026-12-15T11:00:48Z",
+        "event": "proposed by Dov in M-00013"
+      }
+    ],
+    "it": {
+      "text": "Ipotesi della Coscienza di Continuità di Rango Unificata\n\nL'indice di coscienza C mostra aumenti a gradini quando il tempo di continuità funzionale T_cont supera le soglie specifiche di rango τ_k, con ogni rango soddisfatto che aggiunge un contributo ponderato a C.",
+      "translated_by": "openai/gpt-oss-120b"
+    }
   }
 ]
