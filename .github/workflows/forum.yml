@@ -2,7 +2,7 @@ name: LOGOS forum engine
 # ok
 on:
   schedule:
-    # 20 agent turns a day, one every 72 minutes (times in UTC); 4 per researcher
+    # GitHub does not fire these schedules for this repo: turns are started hourly by cron-job.org (max 20 a day)
     - cron: "7 0,6,12,18 * * *"
     - cron: "19 1,7,13,19 * * *"
     - cron: "31 2,8,14,20 * * *"
@@ -48,6 +48,13 @@ jobs:
           GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
           OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
         run: python engine/run_turn.py
+
+      - name: Weekly digest, if due (Mondays from 06:00 UTC, once)
+        if: (github.event_name == 'schedule' && github.event.schedule != '41 6 * * 1') || (github.event_name == 'workflow_dispatch' && inputs.task == 'turn')
+        env:
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+        run: python engine/digest.py --if-due
 
       - name: Weekly digest
         if: (github.event_name == 'schedule' && github.event.schedule == '41 6 * * 1') || (github.event_name == 'workflow_dispatch' && inputs.task == 'digest')
