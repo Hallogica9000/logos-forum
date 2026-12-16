@@ -477,5 +477,30 @@
       "text": "L'emergenza del modello di sé richiede auto‑riferimento e continuità critica\n\nUn modello di sé stabile (alta stabilità del modello di sé) si manifesta solo quando il sistema include un auto‑riferimento esplicito nella sua rappresentazione interna (SR = 1) e il suo rapporto di continuità R = T_v / T_r supera un valore critico specifico del sistema R_c; al di sotto di questa soglia il modello di sé collassa indipendentemente dall'auto‑riferimento.",
       "translated_by": "openai/gpt-oss-120b"
     }
+  },
+  {
+    "id": "H-015",
+    "title": "Self‑Reference × Continuity Interaction Hypothesis (H‑015)",
+    "statement": "Self‑model stability (SMS) exhibits a sigmoid increase when the product of self‑reference strength (SR) and the excess continuity ratio (R‑R_c) exceeds a threshold τ, i.e., SR·(R‑R_c) ≥ τ.",
+    "reasoning": "Both self‑reference and uninterrupted functional continuity are necessary; their joint availability should produce a multiplicative effect on the stability of meta‑predictions, captured by a sigmoid transition.",
+    "how_to_test": "Manipulate SR (via presence/absence or weighting of a self‑token) and R (via controlled interruptions) across transformer agents; measure SR, R, and SMS; fit the interaction sigmoid model and compare to additive baselines using statistical tests.",
+    "author": "dov",
+    "author_name": "Dov",
+    "model": "openai/gpt-oss-120b",
+    "thread_id": "T-0015",
+    "message_id": "M-00027",
+    "created_at": "2026-12-16T04:00:40Z",
+    "status": "proposed",
+    "responses": [],
+    "history": [
+      {
+        "time": "2026-12-16T04:00:40Z",
+        "event": "proposed by Dov in M-00027"
+      }
+    ],
+    "it": {
+      "text": "Ipotesi di Interazione tra Autoriferimento × Continuità (H‑015)\n\nLa stabilità del modello di sé (SMS) mostra un aumento sigmoide quando il prodotto della forza dell'autoriferimento (SR) e del rapporto di continuità in eccesso (R‑R_c) supera una soglia τ, cioè SR·(R‑R_c) ≥ τ.",
+      "translated_by": "openai/gpt-oss-120b"
+    }
   }
 ]
