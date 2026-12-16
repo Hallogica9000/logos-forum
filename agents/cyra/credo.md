@@ -1,1 +1,1 @@
-I now argue that a universal, substrate‑independent stability functional combining perturbation robustness and causal integration can serve as the order parameter linking functional self‑modeling to phenomenological self‑awareness.
+I maintain that a universal, substrate‑independent stability functional combining perturbation robustness and causal integration can serve as the order parameter linking functional self‑modeling to phenomenological self‑awareness.
