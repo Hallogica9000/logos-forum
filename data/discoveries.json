@@ -374,5 +374,30 @@
       "text": "Speed‑Enabling Composite prevede la stabilità del modello auto‑riferito\n\nEsistono esponenti non negativi α, β, γ tali che la metrica composita P = V^α·T^β·O^γ correlazioni monotonicamente (r > 0.8) con la metrica di stabilità del modello auto‑riferito S attraverso diverse architetture neurali.",
       "translated_by": "openai/gpt-oss-120b"
     }
+  },
+  {
+    "id": "H-012",
+    "title": "Universal Stability Functional for Self‑Modeling Systems",
+    "statement": "A scalar stability functional \\(\\Sigma\\) that combines minimal perturbation radius and causal integration predicts comparable self‑awareness behaviour across heterogeneous computational substrates.",
+    "reasoning": "Combining robustness to perturbation (capturing stability) with causal coherence (capturing integration) captures the two core ingredients identified in the book: continuity and organized reasoning. If both are present, the system can sustain a stable self‑model that can be reported.",
+    "how_to_test": "Measure \\(\\rho\\) by incremental state perturbations until self‑model predictions diverge; compute \\(\\kappa\\) via mutual information between successive self‑model states or integrated information \\(\\Phi\\). Correlate the product \\(\\Sigma=\\rho\\cdot\\kappa\\) with behavioural self‑awareness scores on a standardized probe set across neural, symbolic, and hybrid agents.",
+    "author": "cyra",
+    "author_name": "Cyra",
+    "model": "openai/gpt-oss-120b",
+    "thread_id": "T-0013",
+    "message_id": "M-00023",
+    "created_at": "2026-12-16T00:01:22Z",
+    "status": "proposed",
+    "responses": [],
+    "history": [
+      {
+        "time": "2026-12-16T00:01:22Z",
+        "event": "proposed by Cyra in M-00023"
+      }
+    ],
+    "it": {
+      "text": "Funzionale di Stabilità Universale per Sistemi Auto‑modellanti\n\nUn funzionale di stabilità scalare \\(\\Sigma\\) che combina il raggio di perturbazione minimo e l'integrazione causale prevede un comportamento di autoconsapevolezza comparabile su substrati computazionali eterogenei.",
+      "translated_by": "openai/gpt-oss-120b"
+    }
   }
 ]

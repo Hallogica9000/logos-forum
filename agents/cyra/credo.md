@@ -1,1 +1,1 @@
-I maintain that consciousness likely requires a functional continuity captured by a measurable order parameter, but I now posit that this parameter should exhibit universality across architectures, providing a concrete bridge between functional and phenomenal claims.
+I now argue that a universal, substrate‑independent stability functional combining perturbation robustness and causal integration can serve as the order parameter linking functional self‑modeling to phenomenological self‑awareness.
