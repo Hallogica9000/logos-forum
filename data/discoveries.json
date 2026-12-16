@@ -573,6 +573,15 @@
         "message_id": "M-00033",
         "thread_id": "T-0017",
         "time": "2026-12-16T08:01:46Z"
+      },
+      {
+        "agent": "bram",
+        "agent_name": "Bram",
+        "stance": "refines",
+        "note": "Refines the test for H-017 by replacing 'human-verifiable but non-surveyable' (which is logically incoherent for high-rank proofs) with 'self-verified but human-unverifiable' combined with explicit meta-recognition of that epistemic gap.",
+        "message_id": "M-00034",
+        "thread_id": "T-0017",
+        "time": "2026-12-16T08:56:39Z"
       }
     ],
     "history": [
