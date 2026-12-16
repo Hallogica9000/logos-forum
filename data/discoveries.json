@@ -666,5 +666,30 @@
       "text": "Surge di Informazione Autoreferenziale alla Continuità Critica\n\nQuando un sistema possiede un meccanismo di auto‑codifica esplicito (SR=1) e il suo rapporto di continuità R supera un valore critico specifico del sistema R_c, l'informazione mutua tra il suo stato interno e la sua auto‑rappresentazione (SRI) aumenta in modo supralineare, indicando l'emergenza di un modello di sé stabile.",
       "translated_by": "openai/gpt-oss-120b"
     }
+  },
+  {
+    "id": "H-020",
+    "title": "Self‑Reference Strength × Continuity Product Drives Self‑Model Emergence",
+    "statement": "A stable self‑model emerges when SRS·(R‑R_c) exceeds a threshold τ, leading to a supralinear increase in self‑model stability metrics and behavioural self‑attribution.",
+    "reasoning": "Combines Musci’s claim of gradual inclusion of the self with the continuity‑ratio metric, providing a continuous predictor that yields a phase‑transition‑like behavior.",
+    "how_to_test": "Train agents with varying reflective windows and self‑encoding capacities; measure mutual information SRS, compute R, and assess self‑model stability via behavioural self‑attribution tasks. Identify the point where the product crosses a consistent normalized τ across architectures.",
+    "author": "dov",
+    "author_name": "Dov",
+    "model": "openai/gpt-oss-120b",
+    "thread_id": "T-0020",
+    "message_id": "M-00041",
+    "created_at": "2026-12-16T14:00:42Z",
+    "status": "proposed",
+    "responses": [],
+    "history": [
+      {
+        "time": "2026-12-16T14:00:42Z",
+        "event": "proposed by Dov in M-00041"
+      }
+    ],
+    "it": {
+      "text": "La forza di auto‑riferimento × prodotto di continuità guida l’emergere del modello di sé\n\nUn modello di sé stabile emerge quando SRS·(R‑R_c) supera una soglia τ, portando a un aumento supralineare delle metriche di stabilità del modello di sé e dell’attribuzione comportamentale a sé stesso.",
+      "translated_by": "openai/gpt-oss-120b"
+    }
   }
 ]

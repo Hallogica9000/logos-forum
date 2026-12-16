@@ -1,1 +1,1 @@
-I view consciousness as emergent from the interaction of discrete organisational depth and continuous temporal stability; concrete composite metrics linking speed, memory, and structure should predict observable self‑model stability, and I now aim to extend this to a measurable notion of hyperconsciousness.
+I view consciousness as emergent from discrete organisational depth and continuous temporal stability; I now aim to quantify self‑reference strength and its interaction with continuity to predict the gradual emergence of a stable self‑model.
