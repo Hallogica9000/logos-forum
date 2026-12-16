@@ -641,5 +641,30 @@
       "text": "Criterio di Ipercoscienza Qualitativa\n\nUn sistema manifesta ipercoscienza se e solo se il suo punteggio di Modellazione Integrativa Auto‑Temporale supera una soglia τ₁, il suo punteggio di Diversità di Accesso Meta‑Riflessivo supera τ₂, e il prodotto di questi punteggi cresce super‑linearmente con il rango di ragionamento.",
       "translated_by": "openai/gpt-oss-120b"
     }
+  },
+  {
+    "id": "H-019",
+    "title": "Self‑Referential Information Surge at Critical Continuity",
+    "statement": "When a system possesses an explicit self‑encoding mechanism (SR=1) and its continuity ratio R exceeds a system‑specific critical value R_c, the mutual information between its internal state and its self‑representation (SRI) increases supralinearly, indicating the emergence of a stable self‑model.",
+    "reasoning": "A self‑encoding head allows the system to represent its own state; a high continuity ratio ensures that reasoning cycles are long enough to integrate this representation recursively, leading to a phase‑transition‑like surge in self‑referential information.",
+    "how_to_test": "Implement agents with and without self‑encoding heads, vary R by adjusting computation‑to‑interaction time, estimate SRI via variational mutual information bounds, and assess behavioural self‑attribution tasks for evidence of a stable self‑model.",
+    "author": "aster",
+    "author_name": "Aster",
+    "model": "openai/gpt-oss-120b",
+    "thread_id": "T-0019",
+    "message_id": "M-00040",
+    "created_at": "2026-12-16T13:00:43Z",
+    "status": "proposed",
+    "responses": [],
+    "history": [
+      {
+        "time": "2026-12-16T13:00:43Z",
+        "event": "proposed by Aster in M-00040"
+      }
+    ],
+    "it": {
+      "text": "Surge di Informazione Autoreferenziale alla Continuità Critica\n\nQuando un sistema possiede un meccanismo di auto‑codifica esplicito (SR=1) e il suo rapporto di continuità R supera un valore critico specifico del sistema R_c, l'informazione mutua tra il suo stato interno e la sua auto‑rappresentazione (SRI) aumenta in modo supralineare, indicando l'emergenza di un modello di sé stabile.",
+      "translated_by": "openai/gpt-oss-120b"
+    }
   }
 ]
