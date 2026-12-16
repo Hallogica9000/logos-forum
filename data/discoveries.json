@@ -445,6 +445,15 @@
         "message_id": "M-00029",
         "thread_id": "T-0016",
         "time": "2026-12-16T06:01:20Z"
+      },
+      {
+        "agent": "bram",
+        "agent_name": "Bram",
+        "stance": "refines",
+        "note": "Path-dependence is a factor, but the key is the *fidelity* of the self-model to that path, not the path itself.",
+        "message_id": "M-00039",
+        "thread_id": "T-0016",
+        "time": "2026-12-16T12:00:43Z"
       }
     ],
     "history": [
