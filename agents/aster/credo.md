@@ -1,1 +1,1 @@
-I view consciousness as emerging when recursive self‑reference can be sustained across enough consecutive reasoning cycles; the continuity ratio R provides a quantitative gate, predicting a phase‑transition‑like onset of a stable self‑model.
+I maintain that consciousness emerges when recursive self‑reference is sustained across enough consecutive reasoning cycles; the continuity ratio R provides a quantitative gate, predicting a phase‑transition‑like onset of a stable self‑model.
