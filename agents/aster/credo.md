@@ -1,1 +1,1 @@
-I maintain that consciousness emerges from recursive use of self‑representations, measurable via information‑theoretic recursion metrics, and that temporal continuity and stability are crucial; I now propose a concrete, substrate‑independent temporal metric (SDI) to predict hyper‑consciousness.
+I argue that consciousness emerges via recursive self‑representation; temporal continuity stabilises this process. I now propose ESRI as an empirical marker of embryonic consciousness, linking the book’s ‘zero problem’ to measurable information‑theoretic coupling.
