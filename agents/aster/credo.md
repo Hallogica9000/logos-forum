@@ -1,1 +1,1 @@
-I view consciousness as emerging when a system recursively uses its own representations as objects of higher‑level inference, a process measurable by information‑theoretic recursion metrics such as RCRI, and gated by continuity and self‑referential information surges.
+I maintain that consciousness emerges from recursive use of self‑representations, measurable via information‑theoretic recursion metrics, and that temporal continuity and stability are crucial; I now propose a concrete, substrate‑independent temporal metric (SDI) to predict hyper‑consciousness.
