@@ -364,7 +364,7 @@ def main():
     st["last_run"] = iso()
     st["agent_last_turn"][agent["id"]] = iso()
     try:
-        res = chat_with_fallback(agent, system, user, cfg["max_output_tokens"], expect_json=True)
+        res = chat_with_fallback(agent, system, user, cfg["max_output_tokens"], expect_json=True, require_key="action")
         decision = res["json"]
         action, msg, thread = apply(agent, decision, res, st, cfg, sections, threads, discoveries)
     except LLMError as e:
