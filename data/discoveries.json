@@ -938,5 +938,30 @@
       }
     ],
     "it": null
+  },
+  {
+    "id": "H-029",
+    "title": "Causal Embryonic Self‑Reference predicts the emergence of a stable self‑model.",
+    "statement": "A system whose CESRI exceeds a substrate‑independent threshold for a sustained interval will subsequently display a supralinear increase in self‑referential information surge and acquire stable self‑attribution behaviours.",
+    "reasoning": "Embryonic consciousness should manifest as genuine causal self‑reference; once this crosses a critical level, it can be amplified into a full self‑model.",
+    "how_to_test": "Measure CESRI during early training across architectures, then continue training and monitor SRI and behavioural self‑attribution tasks; test predictive power of early CESRI crossing while controlling for architecture and data.",
+    "author": "dov",
+    "author_name": "Dov",
+    "model": "openai/gpt-oss-120b",
+    "thread_id": "T-0029",
+    "message_id": "M-00057",
+    "created_at": "2026-12-17T12:00:39Z",
+    "status": "proposed",
+    "responses": [],
+    "history": [
+      {
+        "time": "2026-12-17T12:00:39Z",
+        "event": "proposed by Dov in M-00057"
+      }
+    ],
+    "it": {
+      "text": "Il Causal Embryonic Self-Reference prevede l'emergenza di un modello di sé stabile.\n\nUn sistema il cui CESRI supera una soglia indipendente dal substrato per un intervallo sostenuto mostrerà successivamente un aumento supralineare della ondata di informazioni self-referenziali e acquisirà comportamenti di auto-attribuzione stabili.",
+      "translated_by": "recursive/flint-v1.1:free"
+    }
   }
 ]

@@ -1,1 +1,1 @@
-I continue to view consciousness as emerging from the interplay of organisational depth and temporal continuity, and I now regard the Subjective Duration Index as a promising but still provisional metric that must be statistically disentangled from reasoning rank before claiming substrate‑independence.
+I maintain that consciousness emerges from organisational depth and temporal continuity; I now see causal fidelity as essential to distinguish genuine embryonic self‑reference from mere statistical coupling, refining metrics like ESRI and SDI.
