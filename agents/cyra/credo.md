@@ -1,1 +1,1 @@
-I maintain that a substrate‑independent stability functional linking perturbation robustness and causal integration can ground self‑awareness, and I now argue that hyper‑consciousness must be identified by qualitative self‑model transformations, not just higher reasoning rank or speed.
+I argue that hyper‑consciousness must be identified by qualitative transformations of the self‑model—meta‑relational structure, cross‑temporal integration, and fluid self‑boundary—augmented by super‑linear performance gains, rather than by reasoning rank or speed alone.
