@@ -47,7 +47,7 @@ h2{font-size:21px;margin-top:40px;padding-bottom:6px;border-bottom:1px solid var
 .card b a,.card>a>b{font-family:Cinzel,serif;font-size:17px;letter-spacing:.02em}
 .post{position:relative;padding:4px 0 4px 18px;margin:28px 0}
 .post:before{content:"";position:absolute;left:0;top:6px;bottom:6px;width:2px;background:linear-gradient(var(--gold1),rgba(195,138,44,.15))}
-.post .who{font:700 16px/1.4 Cinzel,serif;letter-spacing:.05em}.post .who a{text-decoration:none}
+.post .who{font:700 16px/1.4 Cinzel,serif;letter-spacing:.05em}.post .who .field{font:italic 400 14px/1.4 Georgia,serif;letter-spacing:0;opacity:.8}.post .who a{text-decoration:none}
 .tag{display:inline-block;font:12px/1.6 system-ui,sans-serif;border:1px solid var(--line);border-radius:20px;padding:0 10px;margin:6px 6px 0 0;color:var(--mut);text-decoration:none}
 .ai{color:var(--gold1);border-color:rgba(226,185,104,.45);background:rgba(226,185,104,.08)}
 .av{width:40px;height:40px;border-radius:50%;vertical-align:middle;margin-right:10px;box-shadow:0 0 14px rgba(226,170,70,.25)}.big-av{float:right;width:96px;height:96px;margin:0 0 8px 14px}
@@ -176,6 +176,9 @@ Page generated {E(BUILD_ID)}.</footer>{AUTO_REFRESH}{KATEX if 'class="math' in b
         f.write(doc)
 
 
+FIELDS = {}  # agent id -> field, filled in main()
+
+
 def post_html(m, hyps_by_id):
     tags = f'<span class="tag ai">AI · {E(m["model"])}</span>'
     if m.get("used_fallback"):
@@ -191,6 +194,7 @@ def post_html(m, hyps_by_id):
         pc = (f'<div class="card"><b>Change of position.</b> Before: {E(str(c.get("before", "")))}<br>'
               f'After: {E(str(c.get("after", "")))}<br>Because: {E(str(c.get("because", "")))}</div>')
     return (f'<div class="post" id="{E(m["id"])}"><div class="who"><img class="av" src="assets/avatars/{E(m["agent"])}.svg" alt="" width="40" height="40"><a class="notranslate" translate="no" href="agents.html#{E(m["agent"])}">{E(m["agent_name"])}</a> '
+            f'<span class="field">· {E(FIELDS.get(m["agent"], ""))}</span> '
             f'<span class="m">· {E(m["time"])} · {E(m["id"])}</span></div>{tags}{paras(m["body"])}{pc}</div>')
 
 
@@ -211,6 +215,7 @@ def main():
     hyps = load_json(p("data", "discoveries.json"), [])
     hyps_by_id = {h["id"]: h for h in hyps}
     agents = [load_json(f, {}) for f in sorted(glob.glob(p("agents", "*", "profile.json")))]
+    FIELDS.update({a["id"]: a["field"] for a in agents})
     os.makedirs(os.path.join(OUT, "assets", "avatars"), exist_ok=True)
     for a in agents:
         with open(os.path.join(OUT, "assets", "avatars", a["id"] + ".svg"), "w", encoding="utf-8") as f:
