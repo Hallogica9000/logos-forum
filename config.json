@@ -96,7 +96,8 @@
   ],
   "stats_url": "https://www.albergolemura.it/forum-stats/stats.php",
   "review_limits_chars": {
-    "posts": 14000,
-    "source": 9000
-  }
+    "posts": 8000,
+    "source": 4500
+  },
+  "review_max_tokens": 1800
 }

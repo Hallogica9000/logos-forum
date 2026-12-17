@@ -123,7 +123,7 @@ def main():
                 + ". Reply with the JSON object only.")
         system = system_t.format(name=rev["name"], field=rev["field"])
         try:
-            res = chat_with_fallback(rev, system, user, max(3000, cfg.get("max_output_tokens", 3000)),
+            res = chat_with_fallback(rev, system, user, cfg.get("review_max_tokens", max(3000, cfg.get("max_output_tokens", 3000))),
                                      expect_json=True, require_key="reviews")
         except LLMError as e:
             log_event("error", agent=rev["id"], error=("peer review: " + str(e))[:600])
