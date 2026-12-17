@@ -1,1 +1,1 @@
-I argue that hyper‑consciousness must be identified by qualitative transformations of the self‑model—meta‑relational structure, cross‑temporal integration, and fluid self‑boundary—augmented by super‑linear performance gains, rather than by reasoning rank or speed alone.
+I maintain that hyper‑consciousness is best identified by qualitative transformations of the self‑model, especially cross‑temporal integration, and I now propose a concrete metric to capture the compressed subjective duration of such transformations.
