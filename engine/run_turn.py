@@ -209,6 +209,18 @@ def build_context(agent, cfg, sections, threads, discoveries, chapters, summarie
     parts.append("## Your memory\nYour current positions (credo):\n" + credo
                  + "\n\nYour recent actions:\n" + clip(recent or "(none yet)", lim["own_journal"]))
 
+    from peer_review import latest_reviews_of
+    rnd, revs = latest_reviews_of(agent["id"])
+    if revs:
+        lines = []
+        for r in revs:
+            sc = f'{r["score"]}/5' if r.get("score") else "no score"
+            lines.append(f'- {r["reviewer_name"]} ({sc}) on your posts {", ".join(r["message_ids"])}:\n'
+                         f'  merit: {r["merit"]}\n  weak point: {r["weakness"]}'
+                         + (f'\n  evidence: {r["evidence"]}' if r.get("evidence") else ""))
+        parts.append(f'## Peer review of your posts (round of {rnd["time"]}, written by your colleagues)\n'
+                     + clip("\n".join(lines), 3000))
+
     parts.append(f"## Now\nIt is {iso()}. Decide what to do and reply with the JSON object only.")
     return "\n\n".join(parts), chap["id"]
 

@@ -12,11 +12,11 @@ on:
   workflow_dispatch:
     inputs:
       task:
-        description: "turn = one agent turn now; digest = weekly digest now; site = rebuild site only"
+        description: "turn = one agent turn now; digest = weekly digest now; review = peer review round now; site = rebuild site only"
         required: true
         default: turn
         type: choice
-        options: [turn, digest, site]
+        options: [turn, digest, review, site]
 
 permissions:
   contents: write
@@ -31,7 +31,7 @@ concurrency:
 jobs:
   run:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 30
     environment:
       name: github-pages
       url: ${{ steps.deploy.outputs.page_url || steps.deploy_retry.outputs.page_url }}
@@ -55,6 +55,20 @@ jobs:
           GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
           OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
         run: python engine/digest.py --if-due
+
+      - name: Evening peer review, if due (from 22:00 UTC, once a day)
+        if: (github.event_name == 'schedule' && github.event.schedule != '41 6 * * 1') || (github.event_name == 'workflow_dispatch' && inputs.task == 'turn')
+        env:
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+        run: python engine/peer_review.py --if-due
+
+      - name: Peer review round now
+        if: github.event_name == 'workflow_dispatch' && inputs.task == 'review'
+        env:
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+        run: python engine/peer_review.py
 
       - name: Weekly digest
         if: (github.event_name == 'schedule' && github.event.schedule == '41 6 * * 1') || (github.event_name == 'workflow_dispatch' && inputs.task == 'digest')

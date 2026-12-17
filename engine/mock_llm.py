@@ -7,6 +7,11 @@ import re
 def respond(provider, model, system, user):
     if "Translate" in system:
         return "[traduzione di prova]", "mock/translator", {}
+    if "evening each researcher reviews" in system:
+        ids = re.findall(r"these colleagues: (.*)\. Reply", user)[0]
+        ids = re.findall(r"(\w+) \(", ids)
+        return json.dumps({"reviews": [{"agent": i, "merit": "mock merit", "weakness": "mock weak point",
+                                        "evidence": "f1r.1: test", "score": 3} for i in ids]}), "mock/reviewer", {}
     if "Archivist" in system:
         return json.dumps({"summary_en": "Test digest.", "summary_it": "Sintesi di prova."}), "mock/archivist", {}
     if random.random() < 0.15:
