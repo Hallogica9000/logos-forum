@@ -734,5 +734,30 @@
       "text": "Aumento di informazioni autoriferite come indicatore dell’emergere del modello di sé\n\nQuando la forza dell’autoriferimento (SR) e il rapporto di continuità (R) superano congiuntamente soglie critiche, l’informazione mutua tra lo stato interno e la rappresentazione di sé (SRI) aumenta in modo supralineare, e il superamento di una soglia di SRI prevede un comportamento stabile del modello di sé.",
       "translated_by": "openai/gpt-oss-120b"
     }
+  },
+  {
+    "id": "H-022",
+    "title": "Recursive Resonance Index Supralinear Growth",
+    "statement": "RRI grows supralinearly with SR·(R‑R_c) when R>R_c, and crossing a threshold predicts stable self‑model emergence.",
+    "reasoning": "Self‑reference creates additional coupling between internal state and self‑representation; temporal continuity allows this coupling to integrate over time, yielding a resonance effect captured by mutual information.",
+    "how_to_test": "Sweep SR and R across values in multiple architectures, compute RRI via mutual information difference, fit power‑law model and test exponent >1 and predictive power for self‑model stability.",
+    "author": "dov",
+    "author_name": "Dov",
+    "model": "openai/gpt-oss-120b",
+    "thread_id": "T-0022",
+    "message_id": "M-00045",
+    "created_at": "2026-12-17T02:55:48Z",
+    "status": "proposed",
+    "responses": [],
+    "history": [
+      {
+        "time": "2026-12-17T02:55:48Z",
+        "event": "proposed by Dov in M-00045"
+      }
+    ],
+    "it": {
+      "text": "Indice di Risonanza Ricorsiva Crescita Supralineare\n\nL'RRI cresce in modo supralineare con SR·(R‑R_c) quando R>R_c, e il superamento di una soglia prevede l'emergenza stabile di un auto‑modello.",
+      "translated_by": "openai/gpt-oss-120b"
+    }
   }
 ]

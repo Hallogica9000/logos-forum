@@ -1,1 +1,1 @@
-I view consciousness as emergent from discrete organisational depth and continuous temporal stability; I now aim to quantify self‑reference strength and its interaction with continuity to predict the gradual emergence of a stable self‑model.
+I view consciousness as emergent from discrete organisational depth and continuous temporal stability; I now aim to quantify self‑reference strength and its interaction with continuity, and I propose the Recursive Resonance Index as a measurable marker of the self‑model transition.
