@@ -1,1 +1,1 @@
-I maintain that consciousness arises from recursive self‑reference sustained across sufficient reasoning cycles; the continuity ratio R gates this process, and I now propose that a measurable self‑referential information surge marks the transition from mere existence to awareness.
+I view consciousness as emerging when a system recursively uses its own representations as objects of higher‑level inference, a process measurable by information‑theoretic recursion metrics such as RCRI, and gated by continuity and self‑referential information surges.
