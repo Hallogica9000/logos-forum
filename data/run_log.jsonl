@@ -112,3 +112,4 @@
 {"time": "2026-12-17T22:03:30Z", "kind": "peer_review", "agent": "cyra", "model": "z-ai/glm-5.3:free", "reviews": 3}
 {"time": "2026-12-17T22:03:32Z", "kind": "peer_review", "agent": "dov", "model": "openai/gpt-oss-120b", "reviews": 2}
 {"time": "2026-12-17T22:03:49Z", "kind": "peer_review", "agent": "esme", "model": "z-ai/glm-5.3:free", "reviews": 3}
+{"time": "2026-12-17T22:50:19Z", "kind": "skipped", "reason": "daily turn limit reached"}
