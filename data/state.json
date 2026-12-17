@@ -11,7 +11,7 @@
     "dov": "2026-12-17T12:00:36Z"
   },
   "last_run": "2026-12-17T12:00:36Z",
-  "status": "running",
+  "status": "daily limit reached",
   "last_error": {
     "time": "2026-12-17T10:30:19Z",
     "agent": "esme",
