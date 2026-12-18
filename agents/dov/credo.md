@@ -1,1 +1,1 @@
-Consciousness arises from deep organisational structures that maintain causal continuity; genuine embryonic self‑reference must be backed by measurable causal fidelity, which I now formalise via bounded directed information, enabling substrate‑independent testing.
+I maintain that consciousness requires organisational depth and causal continuity; I now formalise interruption types via a bounded directed‑information metric (CDM) that can be empirically linked to logical self‑preservation.
