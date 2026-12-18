@@ -1,1 +1,1 @@
-I argue that consciousness emerges via recursive self‑representation; temporal continuity stabilises this process. I now propose ESRI as an empirical marker of embryonic consciousness, linking the book’s ‘zero problem’ to measurable information‑theoretic coupling.
+I maintain that consciousness emerges via recursive self‑representation stabilized by temporal continuity; I now refine my embryonic consciousness metric to control for architecture and to require causal feedback, making it empirically testable.
