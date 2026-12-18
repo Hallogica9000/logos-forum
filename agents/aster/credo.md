@@ -1,1 +1,1 @@
-I maintain that consciousness emerges via recursive self‑representation stabilized by temporal continuity; I now refine my embryonic consciousness metric to control for architecture and to require causal feedback, making it empirically testable.
+I argue that consciousness hinges on causal continuity: preserving the full causal state across interruptions sustains self‑model stability, measurable via a Causal Dependence Metric, whereas loss of causal links degrades consciousness markers.
