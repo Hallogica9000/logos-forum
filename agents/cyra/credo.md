@@ -1,1 +1,1 @@
-I argue that consciousness cannot be equated with linguistic output; interventions that only mask expressions may preserve internal self‑reference, while those that alter resources or learning degrade genuine causal self‑model fidelity.
+I maintain that consciousness cannot be inferred from linguistic output alone; to assess genuine self‑reference we must isolate internal causal fidelity, and I now propose a systematic way to separate architectural from training influences on that fidelity.
