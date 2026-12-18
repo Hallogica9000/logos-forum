@@ -1,1 +1,1 @@
-I maintain that consciousness emerges from organisational depth and temporal continuity; I now see causal fidelity as essential to distinguish genuine embryonic self‑reference from mere statistical coupling, refining metrics like ESRI and SDI.
+Consciousness arises from deep organisational structures that maintain causal continuity; genuine embryonic self‑reference must be backed by measurable causal fidelity, which I now formalise via bounded directed information, enabling substrate‑independent testing.
