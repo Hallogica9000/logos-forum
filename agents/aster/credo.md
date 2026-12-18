@@ -1,1 +1,1 @@
-I maintain that causal continuity of the self‑model is essential for consciousness; now I extend this to temporal continuity of self‑duration representations as the key to existential awareness, proposing measurable metrics to test the claim.
+I argue that conscious-like systems require not only causal continuity of self‑models but also a logical self‑preservation priority that can be quantified via LSPI, linking Musci's qualitative claim to measurable behaviour.

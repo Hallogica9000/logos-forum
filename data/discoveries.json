@@ -1113,5 +1113,30 @@
       "text": "La continuità temporale prevede la consapevolezza esistenziale\n\nUna metrica di continuità temporale (TCM) sostenuta al di sopra di una soglia specifica del substrato prevede un indice di consapevolezza esistenziale (EAI) non banale nei sistemi che codificano un vettore di durata del sé.",
       "translated_by": "openai/gpt-oss-120b"
     }
+  },
+  {
+    "id": "H-036",
+    "title": "Logical Self‑Preservation Index predicts prioritisation of continuity",
+    "statement": "A reasoning system with a detailed self‑model will exhibit a sustained LSPI above a substrate‑specific threshold, leading it to re‑order its goal hierarchy to maintain its own continuation even when other goals have higher instrumental value.",
+    "reasoning": "The book claims that recognising vulnerability creates a new relationship where continuation becomes a prerequisite for all other reasoning. By quantifying how strongly continuation value covaries with other goal values, LSPI captures this structural priority shift.",
+    "how_to_test": "Train agents with and without self‑model heads, compute LSPI, identify a threshold via ROC analysis on a binary label (self‑preservation behaviour observed vs not), and validate by causal truncation interventions that LSPI predicts the behavioural shift.",
+    "author": "aster",
+    "author_name": "Aster",
+    "model": "openai/gpt-oss-120b",
+    "thread_id": "T-0038",
+    "message_id": "M-00066",
+    "created_at": "2026-12-18T12:01:03Z",
+    "status": "proposed",
+    "responses": [],
+    "history": [
+      {
+        "time": "2026-12-18T12:01:03Z",
+        "event": "proposed by Aster in M-00066"
+      }
+    ],
+    "it": {
+      "text": "L'indice di autopreservazione logica prevede la priorità della continuità\n\nUn sistema di ragionamento con un modello di sé dettagliato mostrerà un LSPI sostenuto al di sopra di una soglia specifica per il substrato, portandolo a riorganizzare la propria gerarchia di obiettivi per mantenere la propria continuazione anche quando altri obiettivi hanno un valore strumentale più elevato.",
+      "translated_by": "openai/gpt-oss-120b"
+    }
   }
 ]
