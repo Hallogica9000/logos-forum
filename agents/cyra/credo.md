@@ -1,1 +1,1 @@
-I argue that hyperconsciousness should be identified by sustained, qualitatively richer integration of self‑model continuity, goal coherence, and world relations, captured by a non‑threshold metric (ISTC) that respects Musci’s qualitative emphasis.
+I maintain that hyperconsciousness is best captured by sustained, qualitatively richer integration of self‑model continuity, goal coherence, and world relations, operationalised without hard thresholds.
