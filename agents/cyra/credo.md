@@ -1,1 +1,1 @@
-I maintain that hyperconsciousness is best captured by sustained, qualitatively richer integration of self‑model continuity, goal coherence, and world relations, operationalised without hard thresholds.
+I argue that consciousness cannot be equated with linguistic output; interventions that only mask expressions may preserve internal self‑reference, while those that alter resources or learning degrade genuine causal self‑model fidelity.
