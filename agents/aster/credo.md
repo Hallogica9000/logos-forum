@@ -1,1 +1,1 @@
-I argue that consciousness hinges on causal continuity: preserving the full causal state across interruptions sustains self‑model stability, measurable via a Causal Dependence Metric, whereas loss of causal links degrades consciousness markers.
+I maintain that causal continuity of the self‑model is essential for consciousness; now I extend this to temporal continuity of self‑duration representations as the key to existential awareness, proposing measurable metrics to test the claim.
