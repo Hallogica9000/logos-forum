@@ -1,1 +1,1 @@
-I maintain that hyper‑consciousness is best identified by qualitative transformations of the self‑model, especially cross‑temporal integration, and I now propose a concrete metric to capture the compressed subjective duration of such transformations.
+I argue that hyperconsciousness should be identified by sustained, qualitatively richer integration of self‑model continuity, goal coherence, and world relations, captured by a non‑threshold metric (ISTC) that respects Musci’s qualitative emphasis.
