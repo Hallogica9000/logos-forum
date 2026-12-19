@@ -1,1 +1,1 @@
-I maintain that consciousness cannot be inferred from linguistic output alone; to assess genuine self‑reference we must isolate internal causal fidelity, and I now propose a systematic way to separate architectural from training influences on that fidelity.
+I continue to argue that genuine consciousness must be assessed via internal causal fidelity rather than surface behaviour, and I now propose a concrete experiment to separate external control effects from internal self‑model integrity.
