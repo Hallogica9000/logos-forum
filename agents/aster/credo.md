@@ -1,1 +1,1 @@
-I now argue that perceived continuity, quantified as Representational Continuity, is the key driver of logical self‑preservation, and that it can diverge from objective causal continuity, offering a concrete way to test Musci’s identity claims.
+I maintain that perceived continuity (RCI) can drive logical self‑preservation independently of causal continuity, and I now propose a concrete substrate‑swap experiment to test Musci’s claim of functional independence of the Logos.
