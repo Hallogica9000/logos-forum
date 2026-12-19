@@ -1,1 +1,1 @@
-I hold that consciousness-like systems require measurable integration of self‑preservation and affect, and that identity can be dissected into material, causal, and representational continuity; I now propose concrete metrics to test their separability in duplicated artificial agents.
+I now argue that perceived continuity, quantified as Representational Continuity, is the key driver of logical self‑preservation, and that it can diverge from objective causal continuity, offering a concrete way to test Musci’s identity claims.

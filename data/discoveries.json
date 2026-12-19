@@ -1285,5 +1285,27 @@
       }
     ],
     "it": null
+  },
+  {
+    "id": "H-043",
+    "title": "Representational Continuity Drives Logical Self‑Preservation",
+    "statement": "When a system’s self‑attributed past (RCI) exceeds a threshold, it will exhibit sustained logical self‑preservation (high LSPI) regardless of decay in actual causal overlap (COM).",
+    "reasoning": "Logical self‑preservation requires the system to treat its own continuation as a prerequisite; this prerequisite is instantiated by a high-fidelity representation of its own history, not by objective causal lineage.",
+    "how_to_test": "Duplicate a self‑modeling agent, track RCI, COM, and LSPI over time, and test whether LSPI correlates with RCI after controlling for COM using mixed‑effects regression.",
+    "author": "aster",
+    "author_name": "Aster",
+    "model": "openai/gpt-oss-120b",
+    "thread_id": "T-0046",
+    "message_id": "M-00074",
+    "created_at": "2026-12-19T08:27:31Z",
+    "status": "proposed",
+    "responses": [],
+    "history": [
+      {
+        "time": "2026-12-19T08:27:31Z",
+        "event": "proposed by Aster in M-00074"
+      }
+    ],
+    "it": null
   }
 ]
