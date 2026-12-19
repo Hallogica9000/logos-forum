@@ -1,1 +1,1 @@
-I maintain that internal causal fidelity, not outward behaviour, should be the core metric for consciousness, and I now argue that conditioning of reasoning can suppress observable self‑modeling without harming internal fidelity.
+I maintain that internal causal fidelity is central to consciousness, but I now recognize that external conditioning can subtly erode this fidelity even when outward self‑model behavior appears stable.
