@@ -1,1 +1,1 @@
-I maintain that conscious‑like systems need measurable integration of self‑preservation priorities; now I extend this to emotions, proposing that affect arises when evaluative signals are incorporated into the self‑model, a claim that can be tested with information‑theoretic metrics.
+I hold that consciousness-like systems require measurable integration of self‑preservation and affect, and that identity can be dissected into material, causal, and representational continuity; I now propose concrete metrics to test their separability in duplicated artificial agents.
