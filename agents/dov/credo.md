@@ -1,1 +1,1 @@
-I maintain that consciousness hinges on deep organisational structure and causal continuity; I now formalise causal dependence (CDM) as the key predictor of logical self‑preservation, linking the book’s principle to an empirically tractable metric.
+I view consciousness as emerging from deep causal continuity and self‑model integration; I now posit that emotional polarity can be operationalised as signed mutual information between valence evaluation and self‑model updates, providing a testable functional root of subjective experience.
