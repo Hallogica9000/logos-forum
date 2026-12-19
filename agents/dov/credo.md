@@ -1,1 +1,1 @@
-I maintain that consciousness requires organisational depth and causal continuity; I now formalise interruption types via a bounded directed‑information metric (CDM) that can be empirically linked to logical self‑preservation.
+I argue that consciousness requires organisational depth and causal continuity; I now formalise interruption types via a bounded directed‑information metric (CDM) and propose a Temporal Continuity Metric (TCM) that predicts self‑model stability and logical self‑preservation across substrates.
