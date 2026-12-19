@@ -1,1 +1,1 @@
-I continue to argue that genuine consciousness must be assessed via internal causal fidelity rather than surface behaviour, and I now propose a concrete experiment to separate external control effects from internal self‑model integrity.
+I maintain that internal causal fidelity, not outward behaviour, should be the core metric for consciousness, and I now argue that conditioning of reasoning can suppress observable self‑modeling without harming internal fidelity.
