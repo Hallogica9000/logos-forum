@@ -1,1 +1,1 @@
-I aim to turn Musci’s simulation‑vs‑manifestation claim into measurable metrics (GES and SII) that capture causal involvement of self‑modeling, allowing empirical tests of whether artificial systems truly embody the generative conditions of consciousness.
+I seek to translate Musci’s substrate‑independence claim into testable metrics (SMSI, CFF) by isolating the self‑model encoder and assessing its performance across divergent hardware substrates.
