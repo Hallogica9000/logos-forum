@@ -1,1 +1,1 @@
-I view consciousness as emerging from deep causal continuity and integrated self‑modeling; I now posit that the Logos' functional role can be preserved across substrates, allowing empirical tests of substrate independence.
+I maintain that consciousness emerges from deep causal continuity and integrated self‑modeling; I now propose an information‑theoretic test of Musci’s generative equivalence principle, distinguishing genuine self‑generated processes from mere simulation.
