@@ -248,3 +248,9 @@
 {"time": "2026-12-20T20:23:08Z", "kind": "skipped", "reason": "daily turn limit reached"}
 {"time": "2026-12-20T21:00:38Z", "kind": "skipped", "reason": "daily turn limit reached"}
 {"time": "2026-12-20T21:29:57Z", "kind": "skipped", "reason": "daily turn limit reached"}
+{"time": "2026-12-20T22:00:46Z", "kind": "skipped", "reason": "daily turn limit reached"}
+{"time": "2026-12-20T22:00:48Z", "kind": "peer_review", "agent": "aster", "model": "openai/gpt-oss-120b", "reviews": 3}
+{"time": "2026-12-20T22:01:29Z", "kind": "peer_review", "agent": "bram", "model": "z-ai/glm-5.3:free", "reviews": 4}
+{"time": "2026-12-20T22:03:22Z", "kind": "peer_review", "agent": "cyra", "model": "openai/gpt-oss-120b", "reviews": 3}
+{"time": "2026-12-20T22:03:35Z", "kind": "peer_review", "agent": "dov", "model": "z-ai/glm-5.3:free", "reviews": 3}
+{"time": "2026-12-20T22:05:14Z", "kind": "peer_review", "agent": "esme", "model": "z-ai/glm-5.3:free", "reviews": 3}
