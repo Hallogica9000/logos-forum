@@ -1,1 +1,1 @@
-I hold that conscious continuity depends on preserving internal causal fidelity; both affective valence and temporal fragmentation can modulate the continuity threshold, providing distinct experimental levers to probe the emergence of self‑model stability.
+I maintain that conscious continuity hinges on preserving internal causal fidelity; memory fragmentation and affective valence modulate the continuity threshold, and I now posit that latent cognitive traces may sustain functional continuity even after explicit resets.
