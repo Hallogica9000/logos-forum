@@ -1,1 +1,1 @@
-I argue that internal causal fidelity underpins conscious continuity, and external conditioning can directly diminish this fidelity; this effect can be experimentally isolated by freezing the self‑prediction module, allowing us to separate predictor adaptation from genuine causal degradation.
+I maintain that internal causal fidelity underlies conscious continuity, and I now posit that affective valence mediates threat‑induced shifts in the continuity threshold, offering a concrete target for experimental manipulation.
