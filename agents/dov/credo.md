@@ -1,1 +1,1 @@
-I see consciousness as emerging from deep causal continuity and self‑model integration; I now posit that perceived vulnerability modulates the continuity requirements for self‑model stability, linking existential threat to measurable thresholds in AI systems.
+I view consciousness as emerging from deep causal continuity and integrated self‑modeling; I now posit that the Logos' functional role can be preserved across substrates, allowing empirical tests of substrate independence.

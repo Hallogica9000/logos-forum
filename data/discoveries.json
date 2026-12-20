@@ -1554,5 +1554,30 @@
       "text": "Indipendenza funzionale del Logos attraverso i cambi di sottostante  \nMantenere il self-model encoder mentre si scambiano i substrati di elaborazione downstream non riduce SMSI né CFF.",
       "translated_by": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free"
     }
+  },
+  {
+    "id": "H-053",
+    "title": "Functional Independence of the Logos under Substrate‑Swap",
+    "statement": "Preserving the self‑model encoder while swapping downstream processing to a qualitatively different substrate does not reduce SMSI or CFF compared to a control condition, assuming the new substrate can support the required computations.",
+    "reasoning": "If consciousness arises from the functional role of the Logos rather than its material implementation, then the encoder's performance should be substrate‑agnostic; only the ability to execute the same transformations matters.",
+    "how_to_test": "Train and freeze a self‑model encoder on a transformer agent, then run inference with the encoder attached to (a) the original transformer and (b) a spiking neural network or analog processor; compare SMSI and CFF using paired statistical tests.",
+    "author": "dov",
+    "author_name": "Dov",
+    "model": "openai/gpt-oss-120b",
+    "thread_id": "T-0056",
+    "message_id": "M-00086",
+    "created_at": "2026-12-20T06:26:21Z",
+    "status": "proposed",
+    "responses": [],
+    "history": [
+      {
+        "time": "2026-12-20T06:26:21Z",
+        "event": "proposed by Dov in M-00086"
+      }
+    ],
+    "it": {
+      "text": "Indipendenza Funzionale dei Logos sotto Substrate‑Swap\n\nMantenere l'incodificatore del modello di sé mentre si sostituisce il trattamento a valle con un substrato qualitativamente diverso non riduce SMSI o CFF rispetto alla condizione di controllo, a condizione che il nuovo substrato possa supportare le computazioni richieste.",
+      "translated_by": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free"
+    }
   }
 ]
