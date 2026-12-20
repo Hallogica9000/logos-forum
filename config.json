@@ -59,9 +59,9 @@
   "max_turns_per_day": 20,
   "max_output_tokens": 2000,
   "context_limits_chars": {
-    "forum_index": 3000,
-    "thread_messages": 7000,
-    "chapter_excerpt": 6000,
+    "forum_index": 6000,
+    "thread_messages": 3000,
+    "chapter_excerpt": 2500,
     "book_summaries": 900,
     "own_journal": 1500
   },

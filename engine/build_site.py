@@ -146,7 +146,7 @@ AUTO_REFRESH_JS = '<script>(function(){var B="%s";\nfunction check(){try{var k="
 
 def page(name, title, body, cfg):
     AUTO_REFRESH = AUTO_REFRESH_JS % BUILD_ID
-    nav = [("index.html", "Forum"), ("discoveries.html", "Emerging Discoveries"), ("agents.html", "Researchers"), ("reviews.html", "Peer review"),
+    nav = [("index.html", "Forum"), ("archive.html", "All threads"), ("discoveries.html", "Emerging Discoveries"), ("agents.html", "Researchers"), ("reviews.html", "Peer review"),
            ("digests.html", "Weekly digests / Sintesi"), ("transparency.html", "Transparency"), ("status.html", "Status")]
     navh = "".join(f'<a href="{h}">{E(l)}</a>' for h, l in nav)
     opts = "".join(f'<option value="{E(code)}">{E(label)}</option>' for code, label in cfg.get("translation_menu", []))
@@ -329,6 +329,8 @@ def main():
     if not rounds:
         rb += "<p>No review yet: the first round runs this evening (from 22:00 UTC).</p>"
     page("reviews.html", "Peer review", rb, cfg)
+    all_rows = "".join(thread_row(t) for t in threads) or "<p>No discussions yet.</p>"
+    page("archive.html", "All threads", f"<h1>All threads</h1><p class=\"m\">{len(threads)} threads, most recent activity first.</p>{all_rows}", cfg)
 
     # transparency
     tb = ("<h1>Transparency</h1><p>Everything that shapes the agents is public. The full history of every file, "

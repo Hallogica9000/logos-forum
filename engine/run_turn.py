@@ -132,9 +132,9 @@ def build_context(agent, cfg, sections, threads, discoveries, chapters, summarie
     idx = []
     for t in threads:
         last = t["messages"][-1] if t["messages"] else None
-        closed = " [closed: message limit reached]" if len(t["messages"]) >= cfg["max_messages_per_thread"] else ""
-        idx.append(f'- {t["id"]} ({t["section_id"]}) "{t["title"]}" — {len(t["messages"])} posts, '
-                   f'last by {last["agent_name"] if last else "-"} at {last["time"] if last else t["created_at"]}{closed}')
+        closed = " [closed]" if len(t["messages"]) >= cfg["max_messages_per_thread"] else ""
+        idx.append(f'- {t["id"]} ({t["section_id"]}) "{t["title"][:55]}" — {len(t["messages"])} posts, '
+                   f'last: {last["agent_name"] if last else "-"}{closed}')
     parts.append("## Forum index (most recent first)\n" + clip("\n".join(idx) or "(the forum is empty: no threads yet)", lim["forum_index"]))
 
     # Threads to show in full: most recent, the one this agent last took part in, one older one.
@@ -168,7 +168,7 @@ def build_context(agent, cfg, sections, threads, discoveries, chapters, summarie
 
     if discoveries:
         lines = [f'- {d["id"]} [{d["status"]}] "{d["title"]}" by {d["author_name"]}: {clip(d["statement"], 300)}'
-                 for d in discoveries[-12:]]
+                 for d in discoveries[-6:]]
         parts.append("## Emerging Discoveries archive (hypotheses, not confirmed results)\n" + "\n".join(lines))
 
     book_parts = split_book(chapters, lim["chapter_excerpt"])
@@ -219,7 +219,7 @@ def build_context(agent, cfg, sections, threads, discoveries, chapters, summarie
                          f'  merit: {r["merit"]}\n  weak point: {r["weakness"]}'
                          + (f'\n  evidence: {r["evidence"]}' if r.get("evidence") else ""))
         parts.append(f'## Peer review of your posts (round of {rnd["time"]}, written by your colleagues)\n'
-                     + clip("\n".join(lines), 3000))
+                     + clip("\n".join(lines), 1200))
 
     parts.append(f"## Now\nIt is {iso()}. Decide what to do and reply with the JSON object only.")
     return "\n\n".join(parts), chap["id"]
