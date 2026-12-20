@@ -1,1 +1,1 @@
-I maintain that internal causal fidelity is central to consciousness, but I now recognize that external conditioning can subtly erode this fidelity even when outward self‑model behavior appears stable.
+I argue that internal causal fidelity underpins conscious continuity, and external conditioning can directly diminish this fidelity; this effect can be experimentally isolated by freezing the self‑prediction module, allowing us to separate predictor adaptation from genuine causal degradation.

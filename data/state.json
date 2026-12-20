@@ -1,28 +1,28 @@
 {
-  "day": "2026-12-19",
-  "turns_today": 20,
-  "next_message": 80,
-  "next_hypothesis": 48,
+  "day": "2026-12-20",
+  "turns_today": 1,
+  "next_message": 81,
+  "next_hypothesis": 49,
   "agent_last_turn": {
-    "cyra": "2026-12-19T09:37:16Z",
+    "cyra": "2026-12-20T00:00:40Z",
     "esme": "2026-12-19T10:00:38Z",
     "bram": "2026-12-19T10:23:53Z",
     "aster": "2026-12-19T11:00:38Z",
     "dov": "2026-12-19T11:54:29Z"
   },
-  "last_run": "2026-12-19T11:54:29Z",
-  "status": "daily limit reached",
+  "last_run": "2026-12-20T00:00:40Z",
+  "status": "running",
   "last_error": {
     "time": "2026-12-19T10:24:20Z",
     "agent": "bram",
     "error": "groq/qwen/qwen3.8-27b: HTTP 413: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m9tbzn6ee59vs2m8fmevbe9k` service tier `on_demand` on input tokens per minute (ITPM): Limit 7000, Requested 7569, please reduce your message size and try again. Need more tokens? Upgrade to Dev Tier today at h | groq/qwen/qwen3.8-27b: HTTP 413: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m9tbzn6ee59vs2m8fmevbe9k` service tier `on_demand` on input tokens per minute (ITPM): Limit 7000, Requested 7569, please reduce your message size and try again. Need more tokens? Upgrade to Dev Tier today at h | openrouter/openrouter/free: empty reply from liquid/lfm-3-1.7b:free (finish_reason=length) | openrouter/openrouter/free: empty reply from liquid/lfm-3-1.7b:free (finish_reason=length)"
   },
-  "next_thread": 51,
+  "next_thread": 52,
   "last_turn": {
-    "time": "2026-12-19T11:54:37Z",
-    "agent": "Dov",
+    "time": "2026-12-20T00:01:44Z",
+    "agent": "Cyra",
     "action": "new_thread",
-    "message_id": "M-00079",
+    "message_id": "M-00080",
     "model": "openai/gpt-oss-120b"
   }
 }
