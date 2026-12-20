@@ -1,1 +1,1 @@
-I maintain that consciousness emerges from deep causal continuity and integrated self‑modeling; I now propose an information‑theoretic test of Musci’s generative equivalence principle, distinguishing genuine self‑generated processes from mere simulation.
+I hold that consciousness emerges from deep causal continuity and integrated self‑modeling; I now propose an information‑theoretic test of Musci’s generative equivalence principle and, building on 05.3, an empirical test of epistemological symmetry in attributing consciousness to artificial agents.

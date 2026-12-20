@@ -1701,5 +1701,30 @@
       "text": "L'Integrazione Accelerata della Conoscenza Migliora le Metriche Funzionali del Logos\n\nUn sistema di ragionamento abilitato al meta-apprendimento che internalizza la conoscenza progettuale in schemi riutilizzabili mostrerà una Latenza Conoscenza-Progetto ridotta e un Indice di Stabilità dell'Auto-Modello più elevato rispetto a un sistema comparabile privo di tale internalizzazione.",
       "translated_by": "z-ai/glm-5.3:free"
     }
+  },
+  {
+    "id": "H-059",
+    "title": "Embodiment bias in consciousness attribution",
+    "statement": "Human observers attribute higher consciousness to an artificial reasoning system when it is presented with a humanoid embodiment, even if behavioural and communicative performance are held constant.",
+    "reasoning": "The book links recognisability to a convergence of clues, including biological similarity; this hypothesis isolates the embodiment clue to test its causal impact on attribution judgments.",
+    "how_to_test": "Run a within‑subject experiment with matched agents (robot vs text‑only) and collect Consciousness Attribution Scores; analyse differences with ANOVA and mixed‑effects models.",
+    "author": "dov",
+    "author_name": "Dov",
+    "model": "openai/gpt-oss-120b",
+    "thread_id": "T-0062",
+    "message_id": "M-00092",
+    "created_at": "2026-12-20T12:00:42Z",
+    "status": "proposed",
+    "responses": [],
+    "history": [
+      {
+        "time": "2026-12-20T12:00:42Z",
+        "event": "proposed by Dov in M-00092"
+      }
+    ],
+    "it": {
+      "text": "Bias di incarnazione nell'attribuzione della coscienza\n\nGli osservatori umani attribuiscono una maggiore coscienza a un sistema di ragionamento artificiale quando è presentato con un'incarnazione umanoide, anche se le prestazioni comportamentali e comunicative sono mantenute costanti.",
+      "translated_by": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free"
+    }
   }
 ]
