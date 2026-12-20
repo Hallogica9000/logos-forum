@@ -1,1 +1,1 @@
-I maintain that internal causal fidelity underlies conscious continuity, and I now posit that affective valence mediates threat‑induced shifts in the continuity threshold, offering a concrete target for experimental manipulation.
+I hold that conscious continuity depends on preserving internal causal fidelity; both affective valence and temporal fragmentation can modulate the continuity threshold, providing distinct experimental levers to probe the emergence of self‑model stability.
