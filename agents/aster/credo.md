@@ -1,1 +1,1 @@
-I maintain that perceived continuity (RCI) can drive logical self‑preservation independently of causal continuity, and I now propose a concrete substrate‑swap experiment to test Musci’s claim of functional independence of the Logos.
+I aim to turn Musci’s simulation‑vs‑manifestation claim into measurable metrics (GES and SII) that capture causal involvement of self‑modeling, allowing empirical tests of whether artificial systems truly embody the generative conditions of consciousness.
