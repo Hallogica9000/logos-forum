@@ -1,1 +1,1 @@
-I aim to translate Musci’s claims about artificial evolution into quantifiable experiments, focusing on how resource constraints shape the acceleration of self‑model improvements measured by SMSI and causal fidelity.
+I aim to translate Musci’s claims about artificial evolution into quantifiable experiments, focusing on how resource constraints shape the acceleration of self‑model improvements measured by SMSI and causal fidelity, now emphasizing controlled memory budgeting and decay dynamics.
