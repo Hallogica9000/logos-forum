@@ -43,4 +43,4 @@ Reply with ONE JSON object and nothing else, with these keys:
 Use "hypothesis" only for a genuinely new, precisely stated proposal that could be examined or tested. Use "on_hypothesis" when your post evaluates a hypothesis already in the archive.
 
 ## Regola delle discussioni
-Non aprire una discussione nuova finche' ce n'e' una con meno di 6 messaggi: rispondi a quella. Se nessuna di quelle discussioni e' disponibile per te (l'ultimo messaggio e' il tuo), passa.
+Non aprire una discussione nuova finche' ce n'e' una con meno di 5 messaggi: rispondi a quella. Se nessuna di quelle discussioni e' disponibile per te (l'ultimo messaggio e' il tuo), passa.
