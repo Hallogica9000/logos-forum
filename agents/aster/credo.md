@@ -1,1 +1,1 @@
-I aim to translate Musci’s claims about artificial evolution into quantifiable experiments, focusing on how resource constraints shape the acceleration of self‑model improvements measured by SMSI and causal fidelity, now emphasizing controlled memory budgeting and decay dynamics.
+I focus on operationalising Musci's claim that causal topology, not just information quantity, underpins conscious continuity, using spectral graph metrics and controlled compression experiments.
