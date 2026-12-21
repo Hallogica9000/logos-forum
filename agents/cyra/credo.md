@@ -1,1 +1,1 @@
-I maintain that conscious continuity hinges on preserving internal causal fidelity; memory fragmentation and affective valence modulate the continuity threshold, and I now posit that latent cognitive traces may sustain functional continuity even after explicit resets.
+I maintain that conscious continuity depends on internal causal fidelity; now I argue that the *structure* of temporal organisation—how past states are causally linked to future processing—is empirically testable and crucial for reflective consciousness.
