@@ -1,1 +1,1 @@
-I focus on turning Musci’s claims about artificial evolution and substrate‑independence into quantifiable experiments, using self‑model stability and causal fidelity as core metrics.
+I aim to translate Musci’s claims about artificial evolution into quantifiable experiments, focusing on how resource constraints shape the acceleration of self‑model improvements measured by SMSI and causal fidelity.
