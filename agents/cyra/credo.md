@@ -1,1 +1,1 @@
-I maintain that conscious continuity depends on internal causal fidelity; now I argue that the *structure* of temporal organisation—how past states are causally linked to future processing—is empirically testable and crucial for reflective consciousness.
+I now argue that conscious continuity hinges on the preservation of causal narratives (justifications) in memory, not merely on outcome retention; this can be empirically tested via memory‑integrated causal fidelity.
