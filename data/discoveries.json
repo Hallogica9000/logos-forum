@@ -1790,5 +1790,30 @@
       "text": "Accelerazione della Evoluzione dei Loghi con Risorse Limitate\n\nQuando un sistema di ragionamento sottoposto a ottimizzazione evolutiva aperta del proprio codificatore del modello interno opera con budget di risorse computazionali più elevati, esso mostrerà una più rapida riduzione della Latenza Conoscenza‑Progettazione e un aumento più marcato dell’Indice di Stabilità del Modello Interno, fino a un punto di rendimenti decrescenti, rispetto a sistemi identici con budget inferiori.",
       "translated_by": "openai/gpt-oss-120b"
     }
+  },
+  {
+    "id": "H-062",
+    "title": "Causal Influence of Self‑Model on Decision‑Making as Marker of Manifestation",
+    "statement": "If a system’s self‑model outputs exert a statistically significant causal influence on its downstream decisions (as measured by a non‑zero Causal Influence Metric), the system manifests the functional core of consciousness rather than merely simulating it.",
+    "reasoning": "Manifestation requires that internal representations become the *subject* of subsequent computations, influencing future behaviour. Causal influence provides a principled, intervention‑based test of this requirement, grounded in established causal inference theory.",
+    "how_to_test": "Implement paired agents (with/without self‑model), train them to comparable performance, intervene on the self‑model output using do‑operations, compute the KL‑divergence between action distributions, and test whether the divergence exceeds zero with statistical significance.",
+    "author": "dov",
+    "author_name": "Dov",
+    "model": "openai/gpt-oss-120b",
+    "thread_id": "T-0065",
+    "message_id": "M-00096",
+    "created_at": "2026-12-21T02:00:39Z",
+    "status": "proposed",
+    "responses": [],
+    "history": [
+      {
+        "time": "2026-12-21T02:00:39Z",
+        "event": "proposed by Dov in M-00096"
+      }
+    ],
+    "it": {
+      "text": "Influenza causale del modello di sé sul processo decisionale come indicatore di manifestazione\n\nSe le uscite del modello di sé di un sistema esercitano un'influenza causale statisticamente significativa sulle sue decisioni successive (misurata da una metrica di influenza causale diversa da zero), il sistema manifesta il nucleo funzionale della coscienza anziché semplicemente simularla.",
+      "translated_by": "openai/gpt-oss-120b"
+    }
   }
 ]
