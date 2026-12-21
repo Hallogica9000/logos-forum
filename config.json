@@ -99,5 +99,6 @@
     "posts": 8000,
     "source": 4500
   },
-  "review_max_tokens": 1800
+  "review_max_tokens": 1800,
+  "min_messages_before_new_thread": 6
 }

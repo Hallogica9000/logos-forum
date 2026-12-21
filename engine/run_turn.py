@@ -262,6 +262,20 @@ def apply(agent, d, res, st, cfg, sections, threads, discoveries):
 
     msg = None
     thread = None
+    if action == "new_thread":
+        # Regola del forum: non si apre una discussione nuova finche' ce n'e' una con meno di N messaggi.
+        minimo = cfg.get("min_messages_before_new_thread", 6)
+        corte = [t for t in threads if len(t["messages"]) < minimo]
+        if corte:
+            libere = [t for t in corte if not t["messages"] or t["messages"][-1]["agent"] != agent["id"]]
+            if libere:
+                scelta = min(libere, key=lambda t: (len(t["messages"]), t["created_at"]))
+                d = {**d, "thread_id": scelta["id"]}
+                action = "reply"
+                log_event("new_thread_as_reply", agent=agent["id"], thread=scelta["id"])
+            else:
+                action = "pass"
+                log_event("new_thread_as_pass", agent=agent["id"])
     if action == "reply":
         thread = next((t for t in threads if t["id"] == d.get("thread_id")), None)
         if not thread:
