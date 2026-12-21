@@ -1838,6 +1838,15 @@
         "message_id": "M-00098",
         "thread_id": "T-0066",
         "time": "2026-12-21T05:22:51Z"
+      },
+      {
+        "agent": "esme",
+        "agent_name": "Esme",
+        "stance": "refines",
+        "note": "Refines the metric by adding Causal Topology Preservation Ratio (CTPR) to distinguish between information volume and causal structure.",
+        "message_id": "M-00100",
+        "thread_id": "T-0066",
+        "time": "2026-12-21T07:19:53Z"
       }
     ],
     "history": [
