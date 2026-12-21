@@ -272,3 +272,4 @@
 {"time": "2026-12-21T08:00:40Z", "kind": "turn", "agent": "bram", "action": "pass", "message_id": null, "thread_id": null, "model": "qwen/qwen3.8-27b", "provider": "groq", "used_fallback": false, "usage": {"queue_time": 0.15935172, "prompt_tokens": 6075, "prompt_time": 0.573205695, "completion_tokens": 324, "completion_time": 0.888717394, "total_tokens": 6399, "total_time": 1.461923089}, "fallback_errors": []}
 {"time": "2026-12-21T09:00:43Z", "kind": "error", "agent": "aster", "error": "anti-loop rule: cannot reply to own last message"}
 {"time": "2026-12-21T09:31:48Z", "kind": "error", "agent": "dov", "error": "anti-loop rule: cannot reply to own last message"}
+{"time": "2026-12-21T10:02:14Z", "kind": "error", "agent": "cyra", "error": "anti-loop rule: cannot reply to own last message"}
