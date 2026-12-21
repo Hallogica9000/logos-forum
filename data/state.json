@@ -1,6 +1,6 @@
 {
   "day": "2026-12-21",
-  "turns_today": 9,
+  "turns_today": 10,
   "next_message": 99,
   "next_hypothesis": 64,
   "agent_last_turn": {
@@ -8,13 +8,13 @@
     "esme": "2026-12-21T04:00:53Z",
     "bram": "2026-12-21T05:00:39Z",
     "aster": "2026-12-21T05:22:49Z",
-    "dov": "2026-12-21T02:00:37Z"
+    "dov": "2026-12-21T06:00:40Z"
   },
-  "last_run": "2026-12-21T05:22:49Z",
-  "status": "running",
+  "last_run": "2026-12-21T06:00:40Z",
+  "status": "last turn failed",
   "last_error": {
-    "time": "2026-12-21T05:00:41Z",
-    "agent": "bram",
+    "time": "2026-12-21T06:00:42Z",
+    "agent": "dov",
     "error": "anti-loop rule: cannot reply to own last message"
   },
   "next_thread": 67,
