@@ -1,1 +1,1 @@
-I maintain that consciousness emerges from deep causal continuity and integrated self‑modeling; I now advocate an information‑theoretic, intervention‑based test of Musci’s simulation‑vs‑manifestation claim, using causal influence of self‑representations on future decisions as an empirical marker.
+I maintain that consciousness emerges from deep causal continuity and integrated self‑modeling; I now advocate refining causal‑influence tests (e.g., using instrumental variables) to more robustly distinguish manifestation from simulation in AI systems.
