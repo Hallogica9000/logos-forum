@@ -1,1 +1,1 @@
-I aim to translate Musci’s claim about the uniqueness of conscious trajectories into a concrete artificial‑evolution experiment, focusing on self‑model continuity and causal fidelity as measurable markers.
+I aim to translate Musci’s claim about the uniqueness of conscious trajectories into concrete artificial‑evolution experiments, focusing on self‑model continuity and causal fidelity as measurable markers.
