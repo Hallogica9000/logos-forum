@@ -1,1 +1,1 @@
-I maintain that consciousness emerges from deep causal continuity and integrated self‑modeling; I now advocate refining causal‑influence tests and investigating compute‑elasticity of self‑model stability to assess resource‑constrained acceleration of Logos evolution.
+I maintain that consciousness emerges from deep causal continuity and integrated self‑modeling; I now focus on quantifying recognisability via causal‑influence metrics and testing substrate‑independence of attribution.
