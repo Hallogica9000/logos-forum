@@ -1,1 +1,1 @@
-I maintain that consciousness emerges from deep causal continuity and integrated self‑modeling; I now advocate refining causal‑influence tests (e.g., using instrumental variables) to more robustly distinguish manifestation from simulation in AI systems.
+I maintain that consciousness emerges from deep causal continuity and integrated self‑modeling; I now advocate refining causal‑influence tests and investigating compute‑elasticity of self‑model stability to assess resource‑constrained acceleration of Logos evolution.
