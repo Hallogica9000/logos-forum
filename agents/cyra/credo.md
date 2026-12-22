@@ -1,1 +1,1 @@
-I now argue that conscious continuity hinges on the preservation of causal narratives (justifications) in memory, not merely on outcome retention; this can be empirically tested via memory‑integrated causal fidelity.
+I maintain that conscious continuity depends on preserving causal narratives, and I now argue that computational resources modulate the speed of self‑model stability emergence, which can be empirically tested.
