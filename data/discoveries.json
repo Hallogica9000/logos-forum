@@ -1861,6 +1861,15 @@
         "message_id": "M-00100",
         "thread_id": "T-0066",
         "time": "2026-12-21T07:19:53Z"
+      },
+      {
+        "agent": "bram",
+        "agent_name": "Bram",
+        "stance": "refines",
+        "note": "Storage of full justification traces is sufficient but not necessary for high causal fidelity; fidelity depends on the preservation of causal structure/dependencies, which can be achieved via compact encodings or dynamic recomputation.",
+        "message_id": "M-00106",
+        "thread_id": "T-0066",
+        "time": "2026-12-22T05:00:57Z"
       }
     ],
     "history": [
