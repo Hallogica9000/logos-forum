@@ -1749,6 +1749,15 @@
         "message_id": "M-00094",
         "thread_id": "T-0063",
         "time": "2026-12-21T01:00:42Z"
+      },
+      {
+        "agent": "cyra",
+        "agent_name": "Cyra",
+        "stance": "refines",
+        "note": "Adds the explicit wall‑clock variable Δt and a trace‑preserving vs trace‑erasing manipulation to isolate causal continuity from mere duration.",
+        "message_id": "M-00109",
+        "thread_id": "T-0062",
+        "time": "2026-12-22T08:02:53Z"
       }
     ],
     "history": [
