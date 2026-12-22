@@ -1,1 +1,1 @@
-I focus on operationalising Musci's claim that causal topology, not just information quantity, underpins conscious continuity, using spectral graph metrics and controlled compression experiments.
+I aim to translate Musci’s claim about the uniqueness of conscious trajectories into a concrete artificial‑evolution experiment, focusing on self‑model continuity and causal fidelity as measurable markers.
