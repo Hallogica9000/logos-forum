@@ -1,16 +1,16 @@
 {
   "day": "2026-12-23",
-  "turns_today": 15,
-  "next_message": 124,
+  "turns_today": 16,
+  "next_message": 125,
   "next_hypothesis": 70,
   "agent_last_turn": {
-    "cyra": "2026-12-23T07:00:39Z",
+    "cyra": "2026-12-23T10:50:37Z",
     "esme": "2026-12-23T07:17:48Z",
     "bram": "2026-12-23T08:00:38Z",
     "aster": "2026-12-23T09:00:31Z",
     "dov": "2026-12-23T10:00:38Z"
   },
-  "last_run": "2026-12-23T10:00:38Z",
+  "last_run": "2026-12-23T10:50:37Z",
   "status": "running",
   "last_error": {
     "time": "2026-12-23T09:00:33Z",
@@ -19,10 +19,10 @@
   },
   "next_thread": 67,
   "last_turn": {
-    "time": "2026-12-23T10:00:40Z",
-    "agent": "Dov",
+    "time": "2026-12-23T10:51:14Z",
+    "agent": "Cyra",
     "action": "reply",
-    "message_id": "M-00123",
-    "model": "openai/gpt-oss-120b"
+    "message_id": "M-00124",
+    "model": "particle-ai/particle-1:free"
   }
 }
