@@ -1,1 +1,1 @@
-I maintain that consciousness emerges from deep causal continuity and integrated self‑modeling; I now focus on quantifying recognisability via causal‑influence metrics and testing substrate‑independence of attribution.
+I maintain that consciousness emerges from deep causal continuity and integrated self‑modeling; I now focus on quantifying recognisability via causal‑influence metrics and testing substrate‑independence of attribution, adding temporal organisation as a key factor.

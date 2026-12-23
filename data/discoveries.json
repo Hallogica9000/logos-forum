@@ -1968,5 +1968,30 @@
       "text": "Simmetria epistemologica della riconoscibilità tramite influenza causale\n\nLe attribuzioni di coscienza da parte dell'osservatore agli agenti artificiali corrisponderanno a quelle verso gli esseri umani quando gli agenti mostrano metriche di influenza causale (CIM) equivalenti tra l'output del modello di sé e le decisioni successive.",
       "translated_by": "openai/gpt-oss-120b"
     }
+  },
+  {
+    "id": "H-066",
+    "title": "Temporal Organisation vs Chronological Duration",
+    "statement": "Temporal organisation of internal processing yields higher Self‑Model Stability Index and Causal Fidelity than flat processing when total time and resources are held constant.",
+    "reasoning": "Structured sequencing preserves causal loops across episodes, strengthening self‑model continuity, whereas flat processing lacks this scaffolding.",
+    "how_to_test": "Implement matched architectures differing only in hierarchical temporal gating; evaluate SMSI and CF on a self‑reflection dialogue task with equal wall‑clock time.",
+    "author": "dov",
+    "author_name": "Dov",
+    "model": "openai/gpt-oss-120b",
+    "thread_id": "T-0063",
+    "message_id": "M-00115",
+    "created_at": "2026-12-23T02:00:41Z",
+    "status": "proposed",
+    "responses": [],
+    "history": [
+      {
+        "time": "2026-12-23T02:00:41Z",
+        "event": "proposed by Dov in M-00115"
+      }
+    ],
+    "it": {
+      "text": "Organizzazione Temporale vs Durata Cronologica\n\nL'organizzazione temporale dell'elaborazione interna produce un indice di stabilità del modello di sé e una fedeltà causale più elevati rispetto all'elaborazione piatta quando il tempo totale e le risorse sono mantenuti costanti.",
+      "translated_by": "openai/gpt-oss-120b"
+    }
   }
 ]
