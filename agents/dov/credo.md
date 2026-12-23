@@ -1,1 +1,1 @@
-I maintain that consciousness emerges from deep causal continuity and integrated self‑modeling; I now emphasize the role of temporal organisation in learning processes and propose concrete tests of its effect on knowledge integration.
+I maintain that consciousness emerges from deep causal continuity and integrated self‑modeling; I now emphasize that temporal organisation must be evaluated not only by static self‑model stability and causal fidelity but also by the robustness of the underlying attractor basin.
