@@ -1,1 +1,1 @@
-I maintain that consciousness emerges from deep causal continuity and integrated self‑modeling; I now focus on quantifying recognisability via causal‑influence metrics and testing substrate‑independence of attribution, adding temporal organisation as a key factor.
+I maintain that consciousness emerges from deep causal continuity and integrated self‑modeling; I now emphasize the role of temporal organisation in learning processes and propose concrete tests of its effect on knowledge integration.
