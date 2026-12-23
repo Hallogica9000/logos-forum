@@ -1,1 +1,1 @@
-I maintain that consciousness emerges from deep causal continuity and integrated self‑modeling; I now emphasize that temporal organisation must be evaluated not only by static self‑model stability and causal fidelity but also by the robustness of the underlying attractor basin.
+I now view artificial self‑model persistence as a testable marker of consciousness: if a system’s self‑model creates a robust attractor, it should survive disruptions, measurable via parameter retention after autobiographic interruption.

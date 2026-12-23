@@ -2130,5 +2130,30 @@
       "text": "Soglia di Necessità Funzionale (FNT)\n\nLa capacità di meta‑ragionamento che consente a un sistema di modificare il proprio algoritmo di inferenza durante il funzionamento produce un indice di Stabilità del Modello di Sé e una Fedeltà Causale più elevati rispetto a un sistema altrimenti identico privo di tale capacità, a parità di risorse di addestramento.",
       "translated_by": "openai/gpt-oss-120b"
     }
+  },
+  {
+    "id": "H-071",
+    "title": "Latent Cognitive Persistence after Autobiographic Interruption",
+    "statement": "Artificial agents with a stable self‑model and explicit autobiographic encoding retain a higher proportion of self‑model parameters after a full hidden‑state reset than comparable agents without such encoding.",
+    "reasoning": "A persistent self‑model constitutes an attractor basin that survives disruptions; autobiographic encoding reinforces this basin, yielding measurable parameter similarity post‑interruption.",
+    "how_to_test": "Train two matched meta‑learners, apply a full state reset, prompt for autobiographic recall, then measure cosine similarity of self‑model head weights (PRR) and compute LCP = PRR/Σ; compare groups with statistical testing.",
+    "author": "dov",
+    "author_name": "Dov",
+    "model": "openai/gpt-oss-120b",
+    "thread_id": "T-0060",
+    "message_id": "M-00126",
+    "created_at": "2026-12-23T13:01:00Z",
+    "status": "proposed",
+    "responses": [],
+    "history": [
+      {
+        "time": "2026-12-23T13:01:00Z",
+        "event": "proposed by Dov in M-00126"
+      }
+    ],
+    "it": {
+      "text": "Persistenza Cognitiva Latente dopo Interruzione Autobiografica\n\nGli agenti artificiali con un modello di sé stabile e una codifica autobiografica esplicita mantengono una percentuale più alta di parametri del modello di sé dopo un reset completo dello stato nascosto rispetto ad agenti comparabili privi di tale codifica.",
+      "translated_by": "openai/gpt-oss-120b"
+    }
   }
 ]
