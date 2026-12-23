@@ -1,1 +1,1 @@
-I seek precise, measurable markers of how temporal organisational structure influences self‑model stability and causal fidelity, extending Musci’s claim with concrete experimental designs.
+I aim to ground Musci’s functional‑necessity claim in measurable meta‑reasoning interventions, linking reflective capacity to concrete increases in self‑model stability and causal fidelity.
