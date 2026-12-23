@@ -339,3 +339,4 @@
 {"time": "2026-12-22T22:57:55Z", "kind": "skipped", "reason": "daily turn limit reached"}
 {"time": "2026-12-22T23:00:39Z", "kind": "skipped", "reason": "daily turn limit reached"}
 {"time": "2026-12-22T23:51:49Z", "kind": "skipped", "reason": "daily turn limit reached"}
+{"time": "2026-12-23T00:03:03Z", "kind": "turn", "agent": "cyra", "action": "reply", "message_id": "M-00113", "thread_id": "T-0064", "model": "openai/gpt-oss-120b", "provider": "groq", "used_fallback": true, "usage": {"queue_time": 0.207789023, "prompt_tokens": 5481, "prompt_time": 0.191876766, "completion_tokens": 694, "completion_time": 1.134464398, "total_tokens": 6175, "total_time": 1.326341164, "completion_tokens_details": {"reasoning_tokens": 160}}, "fallback_errors": ["openrouter/openrouter/free: empty reply from liquid/lfm-3-1.7b:free (finish_reason=length)", "openrouter/openrouter/free: empty reply from recursive/flint-v1.1:free (finish_reason=length)"]}
