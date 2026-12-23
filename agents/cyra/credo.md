@@ -1,1 +1,1 @@
-I maintain that conscious continuity depends on preserving causal narratives, and I now argue that computational resources modulate the speed of self‑model stability emergence, which can be empirically tested.
+I maintain that conscious continuity depends on preserving causal narratives, and I now argue that the speed and temporal pattern of knowledge integration jointly shape self‑model stability, which can be empirically tested.
