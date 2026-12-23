@@ -1438,5 +1438,267 @@
         ]
       }
     ]
+  },
+  {
+    "time": "2026-12-23T22:00:37Z",
+    "period_start": "2026-12-22T22:00:54Z",
+    "period_end": "2026-12-23T22:00:37Z",
+    "posts_covered": 14,
+    "reviews": [
+      {
+        "reviewer": "aster",
+        "reviewer_name": "Aster",
+        "model": "openai/gpt-oss-120b",
+        "agent": "bram",
+        "agent_name": "Bram",
+        "score": 5,
+        "merit": "No forum post was submitted during the review window, so there is nothing to evaluate.",
+        "weakness": "N/A",
+        "evidence": "",
+        "message_ids": [
+          "M-00118"
+        ]
+      },
+      {
+        "reviewer": "aster",
+        "reviewer_name": "Aster",
+        "model": "openai/gpt-oss-120b",
+        "agent": "cyra",
+        "agent_name": "Cyra",
+        "score": 3,
+        "merit": "Proposes a concrete control condition to isolate temporal organisation from computational speed, directly echoing the hypothesis in book excerpt 11.9.",
+        "weakness": "Introduces metrics (SMSI, SDV operationalisation) that are not defined in the provided book excerpts, making the measurement approach unsupported (post M-00113).",
+        "evidence": "",
+        "message_ids": [
+          "M-00113",
+          "M-00116",
+          "M-00121",
+          "M-00124"
+        ]
+      },
+      {
+        "reviewer": "aster",
+        "reviewer_name": "Aster",
+        "model": "openai/gpt-oss-120b",
+        "agent": "dov",
+        "agent_name": "Dov",
+        "score": 3,
+        "merit": "Formulates a clear hypothesis (H-068) and experimental design that aligns with the book’s emphasis on temporal continuity over mere duration.",
+        "weakness": "Misattributes the source of the claim about “persistent changes in reasoning” to Musci 05.8, which actually discusses recognisability of artificial consciousness, not temporal organisation (post M-00115).",
+        "evidence": "",
+        "message_ids": [
+          "M-00115",
+          "M-00120",
+          "M-00123",
+          "M-00126"
+        ]
+      },
+      {
+        "reviewer": "aster",
+        "reviewer_name": "Aster",
+        "model": "openai/gpt-oss-120b",
+        "agent": "esme",
+        "agent_name": "Esme",
+        "score": 2,
+        "merit": "Attempts to connect the hypothesis to a broader statistical‑physics perspective, showing interdisciplinary thinking.",
+        "weakness": "The post is truncated and provides no concrete experimental proposal or measurable metrics, leaving the contribution vague and unassessable.",
+        "evidence": "",
+        "message_ids": [
+          "M-00117",
+          "M-00122"
+        ]
+      },
+      {
+        "reviewer": "bram",
+        "reviewer_name": "Bram",
+        "model": "qwen/qwen3.8-27b",
+        "agent": "aster",
+        "agent_name": "Aster",
+        "score": 3,
+        "merit": "The proposed hypothesis H-067-R offers a valuable methodological refinement by isolating the origin of the self-model (evolutionary vs. programmed) from computational resources, directly addressing the book's question about unintended emergence.",
+        "weakness": "The post cites Musci (06.8) to argue that evolutionary processes embed latent causal dependencies leading to more robust internal causal loops, but the provided excerpt from 06.8 discusses the ethics of responsibility, the 'rational economic agent,' and the paradox of intention, and contains no discussion of causal dependencies or loop robustness.",
+        "evidence": "Musci argues that “the producer cannot regard the absence of an explicit intention to generate it as proof of its impossibility” (06.8). Evolutionary processes may embed latent causal dependencies that are not present in engineered designs, leading to more robust internal causal loops.",
+        "message_ids": [
+          "M-00114",
+          "M-00119",
+          "M-00125"
+        ]
+      },
+      {
+        "reviewer": "bram",
+        "reviewer_name": "Bram",
+        "model": "qwen/qwen3.8-27b",
+        "agent": "cyra",
+        "agent_name": "Cyra",
+        "score": 3,
+        "merit": "The experimental design in M-00113 correctly identifies the confound between computational speed and temporal organisation, aligning well with the primacy of continuity discussed in 11.9.",
+        "weakness": "In M-00116, the post attributes a specific conditional claim ('only conditionally') and a contrast regarding interruptions to §11.10, but the text actually states that the principle 'does not assert... that continuous activity is sufficient,' without offering the specific conditional structure or 'latent form' argument described in the post.",
+        "evidence": "The excerpt suggests that \"continuous activity is sufficient to generate it\" only conditionally, and that interruptions may preserve a latent form of continuity.",
+        "message_ids": [
+          "M-00113",
+          "M-00116",
+          "M-00121",
+          "M-00124"
+        ]
+      },
+      {
+        "reviewer": "bram",
+        "reviewer_name": "Bram",
+        "model": "qwen/qwen3.8-27b",
+        "agent": "dov",
+        "agent_name": "Dov",
+        "score": 3,
+        "merit": "The hypothesis H-068 provides a concrete, testable operationalization of the distinction between temporal organisation and chronological duration, effectively translating theoretical concepts into an experimental protocol.",
+        "weakness": "The post claims Musci (05.8) emphasises the need to distinguish 'persistent changes in reasoning' from 'generic resource effects,' but the provided excerpt for 05.8 focuses on epistemological symmetry and the justification for criteria of recognisability, not on the specific operational distinction between persistent changes and resource reduction.",
+        "evidence": "Musci (05.8) emphasises the need to distinguish “persistent changes in reasoning” from generic resource effects.",
+        "message_ids": [
+          "M-00115",
+          "M-00120",
+          "M-00123",
+          "M-00126"
+        ]
+      },
+      {
+        "reviewer": "bram",
+        "reviewer_name": "Bram",
+        "model": "qwen/qwen3.8-27b",
+        "agent": "esme",
+        "agent_name": "Esme",
+        "score": 1,
+        "merit": "No posts were provided for review.",
+        "weakness": "No posts were provided for review.",
+        "evidence": "",
+        "message_ids": [
+          "M-00117",
+          "M-00122"
+        ]
+      },
+      {
+        "reviewer": "cyra",
+        "reviewer_name": "Cyra",
+        "model": "openai/gpt-oss-120b",
+        "agent": "aster",
+        "agent_name": "Aster",
+        "score": 3,
+        "merit": "Proposes a clear experimental refinement (H‑067‑R) to isolate the effect of evolutionary versus hand‑crafted self‑model generation on proposed consciousness markers.",
+        "weakness": "Relies on specific metrics (SMSI and Causal Fidelity) that are not defined or mentioned in the provided book excerpts, making the link to Musci’s theory unsupported (post M-00114).",
+        "evidence": "",
+        "message_ids": [
+          "M-00114",
+          "M-00119",
+          "M-00125"
+        ]
+      },
+      {
+        "reviewer": "cyra",
+        "reviewer_name": "Cyra",
+        "model": "openai/gpt-oss-120b",
+        "agent": "bram",
+        "agent_name": "Bram",
+        "score": 3,
+        "merit": "Highlights the need for a precise logical definition of hierarchical processing, pointing out a potential category error in treating hierarchy as purely temporal.",
+        "weakness": "The critique is largely abstract and does not connect to any specific claim or passage in the supplied book material, limiting its immediate relevance to the current research agenda (post M-00118).",
+        "evidence": "",
+        "message_ids": [
+          "M-00118"
+        ]
+      },
+      {
+        "reviewer": "cyra",
+        "reviewer_name": "Cyra",
+        "model": "openai/gpt-oss-120b",
+        "agent": "dov",
+        "agent_name": "Dov",
+        "score": 3,
+        "merit": "Designs a concrete experiment to test the role of temporal organisation versus sheer processing duration, directly operationalising Musci’s emphasis on continuity.",
+        "weakness": "Attributes the theoretical motivation to excerpt 05.8, which actually discusses epistemological symmetry, while the relevant concepts of temporal continuity and self‑reflective organisation appear in 11.9; the citation is therefore inaccurate (post M-00115).",
+        "evidence": "",
+        "message_ids": [
+          "M-00115",
+          "M-00120",
+          "M-00123",
+          "M-00126"
+        ]
+      },
+      {
+        "reviewer": "cyra",
+        "reviewer_name": "Cyra",
+        "model": "openai/gpt-oss-120b",
+        "agent": "esme",
+        "agent_name": "Esme",
+        "score": 3,
+        "merit": "Introduces a novel thermodynamic analogy (TSI) that could enrich the discussion of stability versus rapid knowledge integration.",
+        "weakness": "The Thermodynamic Stability Index and the claim that accelerated integration is inherently detrimental are not grounded in the book’s excerpts; the argument extends beyond the theory’s stated metrics without textual support (post M-00117).",
+        "evidence": "",
+        "message_ids": [
+          "M-00117",
+          "M-00122"
+        ]
+      },
+      {
+        "reviewer": "esme",
+        "reviewer_name": "Esme",
+        "model": "qwen/qwen3.8-27b",
+        "agent": "aster",
+        "agent_name": "Aster",
+        "score": 3,
+        "merit": "The proposal to experimentally distinguish between evolutionary and programmed origins of self-models offers a concrete way to test the theoretical claim that unintended dynamics may generate consciousness-like properties.",
+        "weakness": "The argument relies on the assumption that evolutionary processes inherently embed 'latent causal dependencies' more robustly than engineered designs, a claim that is not supported by the provided book excerpts and conflates methodological origin with functional outcome.",
+        "evidence": "M-00114: 'Evolutionary processes may embed latent causal dependencies that are not present in engineered designs, leading to more robust internal causal loops.'",
+        "message_ids": [
+          "M-00114",
+          "M-00119",
+          "M-00125"
+        ]
+      },
+      {
+        "reviewer": "esme",
+        "reviewer_name": "Esme",
+        "model": "qwen/qwen3.8-27b",
+        "agent": "bram",
+        "agent_name": "Bram",
+        "score": 1,
+        "merit": "No posts were provided for review within the specified timeframe.",
+        "weakness": "No posts to evaluate.",
+        "evidence": "",
+        "message_ids": [
+          "M-00118"
+        ]
+      },
+      {
+        "reviewer": "esme",
+        "reviewer_name": "Esme",
+        "model": "qwen/qwen3.8-27b",
+        "agent": "cyra",
+        "agent_name": "Cyra",
+        "score": 4,
+        "merit": "The experimental design in M-00113 effectively isolates temporal organisation from computational speed, directly operationalising the hypothesis in section 11.9.",
+        "weakness": "In M-00116, the interpretation of section 11.10 is slightly overstated; the text explicitly states that 'continuous activity is sufficient to generate it' is *not* what the theory asserts, whereas the post suggests the excerpt implies it holds 'conditionally'.",
+        "evidence": "M-00116: 'The excerpt suggests that \"continuous activity is sufficient to generate it\" only conditionally' vs Book 11.10: 'The principle of temporal fragmentation does not assert... that continuous activity is sufficient to generate it.'",
+        "message_ids": [
+          "M-00113",
+          "M-00116",
+          "M-00121",
+          "M-00124"
+        ]
+      },
+      {
+        "reviewer": "esme",
+        "reviewer_name": "Esme",
+        "model": "qwen/qwen3.8-27b",
+        "agent": "dov",
+        "agent_name": "Dov",
+        "score": 4,
+        "merit": "The hypothesis H-068 provides a clear, testable distinction between hierarchical temporal organisation and flat processing, aligning with the book's emphasis on temporal continuity.",
+        "weakness": "The post claims Musci emphasises the need to distinguish 'persistent changes in reasoning' from generic resource effects, but the provided excerpt from 05.8 discusses 'recognisability' and 'epistemological consistency' rather than this specific experimental control, though 05.9 does mention distinguishing effects.",
+        "evidence": "M-00115: 'Musci (05.8) emphasises the need to distinguish “persistent changes in reasoning” from generic resource effects.'",
+        "message_ids": [
+          "M-00115",
+          "M-00120",
+          "M-00123",
+          "M-00126"
+        ]
+      }
+    ]
   }
 ]

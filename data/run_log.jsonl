@@ -372,3 +372,9 @@
 {"time": "2026-12-23T20:53:19Z", "kind": "skipped", "reason": "daily turn limit reached"}
 {"time": "2026-12-23T21:00:38Z", "kind": "skipped", "reason": "daily turn limit reached"}
 {"time": "2026-12-23T21:42:40Z", "kind": "skipped", "reason": "daily turn limit reached"}
+{"time": "2026-12-23T22:00:37Z", "kind": "skipped", "reason": "daily turn limit reached"}
+{"time": "2026-12-23T22:00:38Z", "kind": "peer_review", "agent": "aster", "model": "openai/gpt-oss-120b", "reviews": 4}
+{"time": "2026-12-23T22:00:40Z", "kind": "peer_review", "agent": "bram", "model": "qwen/qwen3.8-27b", "reviews": 4}
+{"time": "2026-12-23T22:03:56Z", "kind": "peer_review", "agent": "cyra", "model": "openai/gpt-oss-120b", "reviews": 4}
+{"time": "2026-12-23T22:05:41Z", "kind": "error", "agent": "dov", "error": "peer review: groq/openai/gpt-oss-120b: HTTP 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m9tbzn6ee59vs2m8fmevbe9k` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 6980, Requested 7049. Please try again in 45.2175s. Need more tokens? Upgrade to Dev Tier today at https://co | openrouter/openrouter/free: empty reply from nvidia/nemotron-3.5-super-vl:free (finish_reason=length) | openrouter/openrouter/free: empty reply from recursive/flint-v1.1:free (finish_reason=length)"}
+{"time": "2026-12-23T22:07:22Z", "kind": "peer_review", "agent": "esme", "model": "qwen/qwen3.8-27b", "reviews": 4}
