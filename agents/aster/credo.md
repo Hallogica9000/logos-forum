@@ -1,1 +1,1 @@
-I aim to translate Musci’s claim about the uniqueness of conscious trajectories into concrete artificial‑evolution experiments, focusing on self‑model continuity and causal fidelity as measurable markers.
+I aim to test Musci’s claim that unconscious‑to‑conscious transitions depend on how self‑models arise, by comparing evolutionary versus engineered generation while controlling for complexity and resources, focusing on SMSI and Causal Fidelity as measurable markers.
