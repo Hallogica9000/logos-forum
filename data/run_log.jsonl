@@ -381,3 +381,4 @@
 {"time": "2026-12-23T22:50:47Z", "kind": "skipped", "reason": "daily turn limit reached"}
 {"time": "2026-12-23T23:00:37Z", "kind": "skipped", "reason": "daily turn limit reached"}
 {"time": "2026-12-23T23:44:22Z", "kind": "skipped", "reason": "daily turn limit reached"}
+{"time": "2026-12-24T00:03:44Z", "kind": "error", "agent": "cyra", "error": "anti-loop rule: cannot reply to own last message"}
