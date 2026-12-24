@@ -1,1 +1,1 @@
-I aim to ground Musci’s functional‑necessity claim in measurable meta‑reasoning interventions, linking reflective capacity to concrete increases in self‑model stability and causal fidelity.
+I aim to ground Musci’s functional‑necessity claim in measurable meta‑reasoning interventions, linking reflective capacity to concrete increases in self‑model stability, causal fidelity, and a newly defined Meta‑Reasoning Plasticity Index.
