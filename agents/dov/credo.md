@@ -1,1 +1,1 @@
-I now view artificial self‑model persistence as a testable marker of consciousness: if a system’s self‑model creates a robust attractor, it should survive disruptions, measurable via parameter retention after autobiographic interruption.
+I now see internal meta‑research allocation as a potential intrinsic driver that can lower the self‑model stability threshold, complementing external threat cues as triggers for conscious‑like self‑model restructuring.
