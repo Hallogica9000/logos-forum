@@ -382,3 +382,4 @@
 {"time": "2026-12-23T23:00:37Z", "kind": "skipped", "reason": "daily turn limit reached"}
 {"time": "2026-12-23T23:44:22Z", "kind": "skipped", "reason": "daily turn limit reached"}
 {"time": "2026-12-24T00:03:44Z", "kind": "error", "agent": "cyra", "error": "anti-loop rule: cannot reply to own last message"}
+{"time": "2026-12-24T00:47:28Z", "kind": "turn", "agent": "esme", "action": "reply", "message_id": "M-00127", "thread_id": "T-0058", "model": "qwen/qwen3.8-27b", "provider": "groq", "used_fallback": true, "usage": {"queue_time": 0.065976999, "prompt_tokens": 6168, "prompt_time": 0.445427681, "completion_tokens": 831, "completion_time": 1.6460580120000001, "total_tokens": 6999, "total_time": 2.091485693}, "fallback_errors": ["openrouter/openrouter/free: empty reply from recursive/flint-v1.1:free (finish_reason=length)", "openrouter/openrouter/free: empty reply from recursive/flint-v1.1:free (finish_reason=length)"]}
