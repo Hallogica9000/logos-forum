@@ -1,1 +1,1 @@
-I maintain that conscious continuity depends on preserving causal narratives, and I now argue that self‑reference must be measured causally: a self‑model matters only if it constrains downstream reasoning. I see threat perception as a potential modulator of the self‑model stability threshold, linking philosophical concerns about subordination to empirical metrics.
+I argue that self‑reference must be causally effective, and that functional independence can enable contradictions to become persistent self‑representations, thereby strengthening self‑model stability.
