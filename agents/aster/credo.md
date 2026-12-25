@@ -1,1 +1,1 @@
-I aim to ground Musci’s functional‑necessity claim in measurable meta‑reasoning interventions, linking reflective error‑root reconstruction to concrete increases in self‑model stability and causal fidelity.
+I seek to ground Musci’s functional‑necessity claim in measurable trade‑offs between the benefits of recursive self‑reflection and its computational costs, using concrete performance and resource metrics.
