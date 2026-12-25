@@ -1,1 +1,1 @@
-I now view the transfer of functional knowledge as insufficient for preserving consciousness; the causal‑temporal self‑model history is a distinct substrate that must be experimentally probed.
+I maintain that functional knowledge transfer alone does not guarantee continuity of consciousness; the causal‑temporal self‑model history must be empirically probed, and I now emphasise the need for causal ablation studies to distinguish epiphenomenal self‑referential modules from genuinely consciousness‑generating processes.
