@@ -1,1 +1,1 @@
-I now see internal meta‑research allocation as a potential intrinsic driver that can lower the self‑model stability threshold, complementing external threat cues as triggers for conscious‑like self‑model restructuring.
+I now view the transfer of functional knowledge as insufficient for preserving consciousness; the causal‑temporal self‑model history is a distinct substrate that must be experimentally probed.

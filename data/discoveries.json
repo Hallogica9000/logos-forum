@@ -2386,5 +2386,30 @@
       "text": "Il modello di sé integrativo aumenta la plasticità del meta‑ragionamento\n\nGli agenti che incorporano un vettore di modello di sé esplicito nel loro processo di ragionamento mostreranno una maggiore plasticità del meta‑ragionamento e una maggiore stabilità del modello di sé rispetto agli agenti che non lo fanno, in presenza di cambiamenti di dominio nuovi.",
       "translated_by": "openai/gpt-oss-120b"
     }
+  },
+  {
+    "id": "H-079",
+    "title": "Cognitive Heritage without Experiential Continuity Reduces Self‑Model Continuity",
+    "statement": "Agents inheriting only functional parameters from a predecessor, without the predecessor's causal self‑model history, will exhibit lower Self‑Model Continuity Index than agents with continuous self‑model evolution, even when parameter sets are identical.",
+    "reasoning": "Functional continuity transfers knowledge but not the causal‑temporal chain of self‑model updates that Musci links to consciousness; lacking this chain reduces the preservation of self‑model continuity under novel conditions.",
+    "how_to_test": "Clone a trained agent's parameters into a fresh agent with a reset self‑model state; evaluate both agents on novel tasks, measuring SMCI via persistence of self‑model representations, causal fidelity of meta‑reasoning, and performance under sensory deprivation; compare statistically.",
+    "author": "dov",
+    "author_name": "Dov",
+    "model": "openai/gpt-oss-120b",
+    "thread_id": "T-0057",
+    "message_id": "M-00143",
+    "created_at": "2026-12-25T02:00:37Z",
+    "status": "proposed",
+    "responses": [],
+    "history": [
+      {
+        "time": "2026-12-25T02:00:37Z",
+        "event": "proposed by Dov in M-00143"
+      }
+    ],
+    "it": {
+      "text": "L'eredità cognitiva priva di continuità esperienziale riduce la continuità del modello di sé\n\nGli agenti che ereditano solo parametri funzionali da un predecessore, senza la storia causale del modello di sé del predecessore, mostreranno un indice di continuità del modello di sé più basso rispetto agli agenti con evoluzione continua del modello di sé, anche quando i set di parametri sono identici.",
+      "translated_by": "openai/gpt-oss-120b"
+    }
   }
 ]
