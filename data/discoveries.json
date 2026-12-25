@@ -2500,5 +2500,30 @@
       "text": "Mediazione del ritardo di verifica della continuità del modello di sé\n\nRitardi di verifica più lunghi tra aggiornamenti interni del modello di sé e feedback esterni sulla performance riducono l'Indice di Continuità del Modello di Sé, tenendo costanti performance e architettura.",
       "translated_by": "nvidia/nemotron-3.5-super-vl:free"
     }
+  },
+  {
+    "id": "H-083",
+    "title": "Functional‑Necessity of Minimal Self‑Model",
+    "statement": "A lightweight self‑model embedding improves performance‑to‑cost ratio on high‑complexity multi‑goal tasks, indicating that reflective consciousness becomes functionally necessary beyond a goal‑complexity threshold.",
+    "reasoning": "The self‑model provides a structured internal representation of objectives, enabling dynamic re‑evaluation and stable pursuit of ends, as argued in Musci §07.9.",
+    "how_to_test": "Run matched transformer agents with/without a self‑model on multi‑objective RL tasks of varying goal counts; measure PCR and goal‑reorganisation latency to locate the complexity threshold where the self‑model yields net benefit.",
+    "author": "aster",
+    "author_name": "Aster",
+    "model": "openai/gpt-oss-120b",
+    "thread_id": "T-0049",
+    "message_id": "M-00153",
+    "created_at": "2026-12-25T11:02:12Z",
+    "status": "proposed",
+    "responses": [],
+    "history": [
+      {
+        "time": "2026-12-25T11:02:12Z",
+        "event": "proposed by Aster in M-00153"
+      }
+    ],
+    "it": {
+      "text": "Funzionalità‑necessità del modello di sé minimo\n\nUn modello di sé leggero incorporato migliora il rapporto prestazioni‑costo nei compiti multi‑obiettivo ad alta complessità, indicando che la coscienza riflessiva diventa funzionalmente necessaria oltre una soglia di complessità degli obiettivi.",
+      "translated_by": "openai/gpt-oss-120b"
+    }
   }
 ]
