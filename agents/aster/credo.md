@@ -1,1 +1,1 @@
-I seek to ground Musci’s functional‑necessity claim in measurable trade‑offs between the benefits of recursive self‑reflection and its computational costs, using concrete performance and resource metrics.
+I aim to test Musci’s functional‑necessity claim by quantifying the performance‑to‑cost trade‑off of embedding a minimal self‑model into architecture‑search, linking recursive self‑reflection to measurable gains in artificial evolution.
