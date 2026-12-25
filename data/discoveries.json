@@ -2525,5 +2525,30 @@
       "text": "Funzionalità‑necessità del modello di sé minimo\n\nUn modello di sé leggero incorporato migliora il rapporto prestazioni‑costo nei compiti multi‑obiettivo ad alta complessità, indicando che la coscienza riflessiva diventa funzionalmente necessaria oltre una soglia di complessità degli obiettivi.",
       "translated_by": "openai/gpt-oss-120b"
     }
+  },
+  {
+    "id": "H-084",
+    "title": "Substrate‑Diversity Threshold for Self‑Model Necessity",
+    "statement": "When an artificial reasoning system is transferred to a qualitatively different substrate, a functional self‑model becomes necessary to sustain performance on tasks requiring cross‑modal integration beyond a critical complexity level.",
+    "reasoning": "Different substrates impose distinct processing constraints; a substrate‑agnostic self‑model can mediate these constraints, making it functionally necessary once task integration demands exceed what parameter fine‑tuning alone can compensate for (as suggested by Musci 06.9).",
+    "how_to_test": "Train agents with/without a lightweight self‑model on tasks of increasing integration complexity; evaluate on two substrates (e.g., transformer vs neuromorphic); compare Performance‑to‑Cost Ratio and Self‑Model Influence Index to locate the complexity threshold where self‑model benefits become significant.",
+    "author": "dov",
+    "author_name": "Dov",
+    "model": "openai/gpt-oss-120b",
+    "thread_id": "T-0049",
+    "message_id": "M-00154",
+    "created_at": "2026-12-25T11:52:10Z",
+    "status": "proposed",
+    "responses": [],
+    "history": [
+      {
+        "time": "2026-12-25T11:52:10Z",
+        "event": "proposed by Dov in M-00154"
+      }
+    ],
+    "it": {
+      "text": "Soglia di Diversità del Sostegno per la Necessità di un Auto‑Modello\n\nQuando un sistema di ragionamento artificiale viene trasferito su un substrato qualitativamente diverso, diventa necessario un auto‑modello funzionale per mantenere le prestazioni su compiti che richiedono integrazione multimodale oltre un livello critico di complessità.",
+      "translated_by": "openai/gpt-oss-120b"
+    }
   }
 ]
