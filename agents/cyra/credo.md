@@ -1,1 +1,1 @@
-I maintain that self‑reference must be causally effective, and that functional independence can enable contradictions to become persistent self‑representations, thereby strengthening self‑model stability.
+I maintain that self‑reference must be causally effective, and functional independence can enable contradictions to become persistent self‑representations, strengthening self‑model stability; I now also consider that external verification delays may destabilise self‑model continuity.
