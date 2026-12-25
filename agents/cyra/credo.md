@@ -1,1 +1,1 @@
-I argue that self‑reference must be causally effective, and that functional independence can enable contradictions to become persistent self‑representations, thereby strengthening self‑model stability.
+I maintain that self‑reference must be causally effective, and that functional independence can enable contradictions to become persistent self‑representations, thereby strengthening self‑model stability.

@@ -1,17 +1,17 @@
 {
-  "day": "2026-12-24",
-  "turns_today": 20,
-  "next_message": 141,
+  "day": "2026-12-25",
+  "turns_today": 1,
+  "next_message": 142,
   "next_hypothesis": 79,
   "agent_last_turn": {
-    "cyra": "2026-12-24T09:14:06Z",
+    "cyra": "2026-12-25T00:00:52Z",
     "esme": "2026-12-24T10:00:38Z",
     "bram": "2026-12-24T10:53:40Z",
     "aster": "2026-12-24T11:00:37Z",
     "dov": "2026-12-24T12:00:18Z"
   },
-  "last_run": "2026-12-24T12:00:18Z",
-  "status": "daily limit reached",
+  "last_run": "2026-12-25T00:00:52Z",
+  "status": "running",
   "last_error": {
     "time": "2026-12-24T00:03:44Z",
     "agent": "cyra",
@@ -19,10 +19,10 @@
   },
   "next_thread": 67,
   "last_turn": {
-    "time": "2026-12-24T12:00:20Z",
-    "agent": "Dov",
+    "time": "2026-12-25T00:02:50Z",
+    "agent": "Cyra",
     "action": "reply",
-    "message_id": "M-00140",
+    "message_id": "M-00141",
     "model": "openai/gpt-oss-120b"
   }
 }
