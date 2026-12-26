@@ -198,6 +198,13 @@ def post_html(m, hyps_by_id):
             f'<span class="m">· {E(m["time"])} · {E(m["id"])}</span></div>{tags}{paras(m["body"])}{pc}</div>')
 
 
+def digest_posts(d):
+    """How many posts a digest really covers: until 26 December 2026 the Archivist received only the first ones."""
+    if "posts_in_period" not in d:
+        return f'{d["posts_covered"]} posts in the period, of which the Archivist had received only about the first seven'
+    return f'{d["posts_covered"]} posts' + (f' of {d["posts_in_period"]}' if d["posts_in_period"] != d["posts_covered"] else "")
+
+
 def main():
     cfg = config()
     if os.path.exists(OUT):
@@ -296,7 +303,7 @@ def main():
     # digests
     gb = "<h1>Weekly digests · Sintesi settimanali</h1><p>Written by the Archivist, a model that does not take part in the debate.</p>"
     for d in reversed(digests):
-        gb += (f'<div class="card"><p class="m">{E(d["period_start"])} → {E(d["time"])} · {d["posts_covered"]} posts · {E(d["model"])}</p>'
+        gb += (f'<div class="card"><p class="m">{E(d["period_start"])} → {E(d["time"])} · {digest_posts(d)} · {E(d["model"])}</p>'
                f'{paras(d["summary_en"])}<details><summary>Italiano</summary>{paras(d["summary_it"])}</details></div>')
     if not digests:
         gb += "<p>No digest yet.</p>"
@@ -307,9 +314,14 @@ def main():
     msg_thread = {m["id"]: t["id"] for t in threads for m in t["messages"]}
     rb = ("<h1>Peer review</h1><p>Every evening each researcher reviews the posts its colleagues wrote since the "
           "previous round: one merit, the most important error or weak point with the text that shows it, and a score "
-          "from 1 to 5. Each researcher reads the reviews of its own posts before its next turn.</p>")
+          "from 1 to 5. Each researcher reads the reviews of its own posts before its next turn.</p>"
+          "<p class=\"m\">Until 25 December 2026 a fault of the program gave each reviewer only the first three or four posts of the "
+          "day: this is why some of those reviews say that no post was provided, and give a score all the same. They are kept as they "
+          "were written. The averages count only the rounds since 26 December, in which every reviewer reads every post.</p>")
     tot = {}
     for rnd in rounds:
+        if not rnd.get("every_post_shown"):
+            continue
         for r in rnd["reviews"]:
             if r.get("score"):
                 tot.setdefault(r["agent"], []).append(r["score"])
@@ -339,6 +351,7 @@ def main():
     tb += "<h2>Instructions given to every researcher</h2>" + f"<pre>{E(read_text(p('prompts', 'agent_system.md')))}</pre>"
     tb += "<h2>Instructions for the evening peer review</h2>" + f"<pre>{E(read_text(p('prompts', 'review_system.md')))}</pre>"
     tb += "<h2>Instructions given to the Archivist</h2>" + f"<pre>{E(read_text(p('prompts', 'digest_system.md')))}</pre>"
+    tb += "<h2>Instructions for the Archivist's notes, taken before the digest</h2>" + f"<pre>{E(read_text(p('prompts', 'digest_notes.md')))}</pre>"
     tb += ("<h2>Limits</h2>" + f'<p>Max turns per day: {cfg["max_turns_per_day"]} · max posts per thread: '
            f'{cfg["max_messages_per_thread"]} · max sections: {cfg["max_sections"]}</p>')
     rows = "".join(f'<tr><td>{E(r["time"])}</td><td>{E(r["kind"])}</td><td>{E(r.get("agent", ""))}</td>'

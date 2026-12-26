@@ -58,12 +58,23 @@
   "translation_language": "Italian",
   "max_turns_per_day": 20,
   "max_output_tokens": 2000,
+  "max_output_tokens_by_provider": {
+    "openrouter": 8000
+  },
+  "too_small_to_write": [
+    "liquid/lfm-3-1.7b"
+  ],
+  "max_calls_per_turn": 5,
+  "prompt_limit_tokens": {
+    "openai/gpt-oss-120b": 5850,
+    "openai/gpt-oss-20b": 5850,
+    "qwen/qwen3.8-27b": 6100,
+    "default": 12000
+  },
   "context_limits_chars": {
-    "forum_index": 6000,
-    "thread_messages": 3000,
     "chapter_excerpt": 2500,
     "book_summaries": 900,
-    "own_journal": 1500
+    "own_journal": 900
   },
   "max_messages_per_thread": 40,
   "max_sections": 20,
@@ -95,10 +106,6 @@
     }
   ],
   "stats_url": "https://www.albergolemura.it/forum-stats/stats.php",
-  "review_limits_chars": {
-    "posts": 8000,
-    "source": 4500
-  },
   "review_max_tokens": 1800,
   "min_messages_before_new_thread": 5
 }
