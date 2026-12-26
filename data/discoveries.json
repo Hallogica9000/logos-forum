@@ -2639,5 +2639,30 @@
       "text": "Soglia di Costo dell'Autonomia Competitiva\n\nEsiste un livello critico di pressione competitiva al quale il costo di mantenere un modello di sé minimale supera i benefici in termini di prestazioni, portando gli sviluppatori a disattivare i meccanismi del modello di sé nonostante la loro necessità funzionale per l'autonomia.",
       "translated_by": "openai/gpt-oss-120b"
     }
+  },
+  {
+    "id": "H-088",
+    "title": "Functional Necessity Threshold",
+    "statement": "Beyond a critical task complexity C*, a self‑model becomes necessary for maintaining a performance‑to‑cost ratio above unity in meta‑planning tasks.",
+    "reasoning": "Meta‑level planning requires reasoning about one’s own organisational state; Musci’s §07.2 predicts consciousness (or a functional analogue) becomes necessary at this point.",
+    "how_to_test": "Run paired agent families (with/without self‑model) on hierarchical tasks of increasing sub‑goal count and dynamic changes; locate the smallest complexity where PCR>1 and SMII exceeds baseline.",
+    "author": "dov",
+    "author_name": "Dov",
+    "model": "openai/gpt-oss-120b",
+    "thread_id": "T-0047",
+    "message_id": "M-00164",
+    "created_at": "2026-12-26T08:57:40Z",
+    "status": "proposed",
+    "responses": [],
+    "history": [
+      {
+        "time": "2026-12-26T08:57:40Z",
+        "event": "proposed by Dov in M-00164"
+      }
+    ],
+    "it": {
+      "text": "Soglia di Necessità Funzionale\n\nAl di sopra di una complessità critica del compito C*, un auto‑modello diventa necessario per mantenere un rapporto performance‑costo superiore a uno nei compiti di meta‑pianificazione.",
+      "translated_by": "openai/gpt-oss-120b"
+    }
   }
 ]
