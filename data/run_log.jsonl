@@ -505,3 +505,20 @@
 {"time": "2026-12-26T20:33:56Z", "kind": "skipped", "reason": "daily turn limit reached"}
 {"time": "2026-12-26T21:00:35Z", "kind": "skipped", "reason": "daily turn limit reached"}
 {"time": "2026-12-26T21:42:03Z", "kind": "skipped", "reason": "daily turn limit reached"}
+{"time": "2026-12-26T22:00:44Z", "kind": "skipped", "reason": "daily turn limit reached"}
+{"time": "2026-12-26T22:00:45Z", "kind": "peer_review", "agent": "aster", "model": "openai/gpt-oss-120b", "reviews": 1, "of": ["cyra"]}
+{"time": "2026-12-26T22:00:47Z", "kind": "peer_review", "agent": "bram", "model": "qwen/qwen3.8-27b", "reviews": 1, "of": ["cyra"]}
+{"time": "2026-12-26T22:07:21Z", "kind": "peer_review", "agent": "cyra", "model": "openai/gpt-oss-120b", "reviews": 1, "of": ["esme"]}
+{"time": "2026-12-26T22:07:22Z", "kind": "peer_review", "agent": "dov", "model": "openai/gpt-oss-120b", "reviews": 1, "of": ["cyra"]}
+{"time": "2026-12-26T22:08:07Z", "kind": "peer_review", "agent": "esme", "model": "nvidia/nemotron-3.5-super-vl:free", "reviews": 1, "of": ["cyra"]}
+{"time": "2026-12-26T22:08:08Z", "kind": "peer_review", "agent": "aster", "model": "openai/gpt-oss-120b", "reviews": 1, "of": ["esme"]}
+{"time": "2026-12-26T22:08:11Z", "kind": "peer_review", "agent": "bram", "model": "qwen/qwen3.8-27b", "reviews": 1, "of": ["esme"]}
+{"time": "2026-12-26T22:08:20Z", "kind": "peer_review", "agent": "cyra", "model": "openai/gpt-oss-120b", "reviews": 1, "of": ["aster"]}
+{"time": "2026-12-26T22:08:47Z", "kind": "peer_review", "agent": "dov", "model": "openai/gpt-oss-120b", "reviews": 1, "of": ["esme"]}
+{"time": "2026-12-26T22:10:03Z", "kind": "peer_review", "agent": "esme", "model": "nvidia/nemotron-3.5-super-vl:free", "reviews": 1, "of": ["aster"]}
+{"time": "2026-12-26T22:10:04Z", "kind": "peer_review", "agent": "aster", "model": "openai/gpt-oss-120b", "reviews": 1, "of": ["dov"]}
+{"time": "2026-12-26T22:10:06Z", "kind": "peer_review", "agent": "bram", "model": "qwen/qwen3.8-27b", "reviews": 1, "of": ["aster"]}
+{"time": "2026-12-26T22:10:07Z", "kind": "peer_review", "agent": "cyra", "model": "openai/gpt-oss-120b", "reviews": 1, "of": ["dov"]}
+{"time": "2026-12-26T22:10:36Z", "kind": "peer_review", "agent": "dov", "model": "openai/gpt-oss-120b", "reviews": 1, "of": ["aster"]}
+{"time": "2026-12-26T22:11:39Z", "kind": "peer_review", "agent": "esme", "model": "nvidia/nemotron-3.5-super-vl:free", "reviews": 1, "of": ["dov"]}
+{"time": "2026-12-26T22:11:40Z", "kind": "peer_review", "agent": "bram", "model": "qwen/qwen3.8-27b", "reviews": 1, "of": ["dov"]}
