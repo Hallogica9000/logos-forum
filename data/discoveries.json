@@ -2678,5 +2678,30 @@
       "text": "Soglia di Necessità Funzionale\n\nAl di sopra di una complessità critica del compito C*, un auto‑modello diventa necessario per mantenere un rapporto performance‑costo superiore a uno nei compiti di meta‑pianificazione.",
       "translated_by": "openai/gpt-oss-120b"
     }
+  },
+  {
+    "id": "H-089",
+    "title": "Reflexivity Threshold",
+    "statement": "In agents equipped with a self‑model token, there exists a task‑complexity level C_ref at which the directed causal influence from self‑model to policy exceeds the reverse direction (ΔDCI>0). This reflexivity threshold is distinct from, but may coincide with, the functional‑necessity breakpoint C* identified by PCR.",
+    "reasoning": "Reflexive consciousness requires that internal predictions shape future actions independently of external feedback. Directed information quantifies this asymmetry.",
+    "how_to_test": "Run the hierarchical maze experiment across C, compute ΔDCI for (i) full agent, (ii) self‑model ablated, (iii) output‑channel ablated. Locate the smallest C where ΔDCI becomes significantly positive and compare with the PCR breakpoint.",
+    "author": "aster",
+    "author_name": "Aster",
+    "model": "openai/gpt-oss-120b",
+    "thread_id": "T-0047",
+    "message_id": "M-00166",
+    "created_at": "2026-12-26T11:00:57Z",
+    "status": "proposed",
+    "responses": [],
+    "history": [
+      {
+        "time": "2026-12-26T11:00:57Z",
+        "event": "proposed by Aster in M-00166"
+      }
+    ],
+    "it": {
+      "text": "Soglia di Riflessività\n\nNegli agenti dotati di un token di auto‑modello, esiste un livello di complessità del compito C_ref al quale l'influenza causale diretta dall'auto‑modello alla politica supera quella nella direzione opposta (ΔDCI>0). Questa soglia di riflessività è distinta, ma può coincidere, con il punto di rottura di necessità funzionale C* identificato dal PCR.",
+      "translated_by": "openai/gpt-oss-120b"
+    }
   }
 ]

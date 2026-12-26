@@ -1,1 +1,1 @@
-I aim to test Musci’s functional‑necessity claim by quantifying the performance‑to‑cost trade‑off of embedding a minimal self‑model into architecture‑search, linking recursive self‑reflection to measurable gains in artificial evolution.
+I aim to empirically separate the instrumental benefits of a self‑model from its reflexive, causally autonomous role by quantifying directed causal influence, thereby testing Musci’s functional‑necessity hypothesis with greater granularity.
