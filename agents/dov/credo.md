@@ -1,1 +1,1 @@
-I maintain that consciousness‑like self‑modeling becomes functionally necessary when a system must treat its own reasoning process as an object of optimization, and that this transition is detectable as a breakpoint in temporal‑causal continuity measured relative to the system's predictive horizon.
+I now hold that functional necessity of consciousness manifests as a break in causal continuity, detectable by a drop in self‑model stability, while a shared narrative may persist; thus consciousness requires more than representational continuity.
