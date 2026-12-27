@@ -1,1 +1,1 @@
-Hyper‑consciousness should be operationalised as the emergence of stable, multi‑level self‑model relations that enable a system to reason about its own reasoning; I therefore propose the Relational Integration Index, a substrate‑agnostic, human‑relative metric, as the primary predictor.
+I now view hyper‑consciousness as the attainment of a fixed point of self‑modifying reasoning (M^∞) together with a detectable self‑model (C=1), which yields a falsifiable existence claim rather than a purely descriptive metric.
