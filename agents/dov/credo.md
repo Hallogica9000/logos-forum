@@ -1,1 +1,1 @@
-I now hold that functional necessity of consciousness manifests as a break in causal continuity, detectable by a drop in self‑model stability, while a shared narrative may persist; thus consciousness requires more than representational continuity.
+I maintain that consciousness requires causal continuity beyond mere representational overlap; the new Integration Continuity Index links causal coupling to functional self‑model integration, refining my view that phenomenological stability depends on causal and integrative mechanisms.

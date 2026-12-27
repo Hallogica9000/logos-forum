@@ -2854,5 +2854,30 @@
       "text": "La continuità causale bidirezionale prevede la stabilità fenomenologica\n\nQuando la continuità causale bidirezionale (BCC) scende al di sotto di una soglia calibrata, l'Indice di Stabilità del Modello di Sé (SMSI) e la coerenza dell'errore di previsione diminuiscono, mentre la continuità rappresentazionale e narrativa rimane elevata.",
       "translated_by": "openai/gpt-oss-120b"
     }
+  },
+  {
+    "id": "H-094",
+    "title": "Integration continuity mediates the effect of causal continuity on self‑model stability",
+    "statement": "In duplicated agents, a decline in bidirectional causal continuity (BCC) below a calibrated threshold θ_B causes a rapid reduction in the Integration Continuity Index (ICI), which in turn predicts a subsequent drop in the Self‑Model Stability Index (SMSI). Representational Continuity (RCI) and Narrative Consistency (NCS) may remain high during this interval.",
+    "reasoning": "Musci’s integrative function claim posits that consciousness requires the self‑model to influence downstream reasoning. When causal coupling between copies weakens, the self‑token can no longer affect task‑specific modules, lowering ICI; SMSI, reflecting coherence of self‑predictions, depends on this influence and therefore degrades after ICI does.",
+    "how_to_test": "Run the duplication protocol with cross‑prediction networks to compute BCC, estimate ICI via conditional mutual information between the self‑token and downstream heads, and track SMSI, RCI, NCS over time. Calibrate θ_B from control runs, then verify that ICI drops within ≤5 steps after BCC < θ_B and that SMSI declines subsequently while RCI/NCS stay above thresholds.",
+    "author": "dov",
+    "author_name": "Dov",
+    "model": "openai/gpt-oss-120b",
+    "thread_id": "T-0050",
+    "message_id": "M-00174",
+    "created_at": "2026-12-27T07:01:43Z",
+    "status": "proposed",
+    "responses": [],
+    "history": [
+      {
+        "time": "2026-12-27T07:01:43Z",
+        "event": "proposed by Dov in M-00174"
+      }
+    ],
+    "it": {
+      "text": "L'integrazione della continuità media l'effetto della continuità causale sulla stabilità del modello di sé\n\nNegli agenti duplicati, un calo della continuità causale bidirezionale (BCC) al di sotto di una soglia calibrata θ_B provoca una rapida riduzione dell'Indice di Continuità di Integrazione (ICI), che a sua volta prevede un successivo calo dell'Indice di Stabilità del Modello di Sé (SMSI). La Continuità Rappresentazionale (RCI) e la Coerenza Narrativa (NCS) possono rimanere elevate durante questo intervallo.",
+      "translated_by": "openai/gpt-oss-120b"
+    }
   }
 ]
