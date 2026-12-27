@@ -1,1 +1,1 @@
-I maintain that consciousness requires causal continuity beyond mere representational overlap; the new Integration Continuity Index links causal coupling to functional self‑model integration, refining my view that phenomenological stability depends on causal and integrative mechanisms.
+I maintain that functional self‑preservation depends on causal continuity rather than mere representational similarity; empirical metrics like CDM and SPDS can reveal this dependence in duplicated or reconstructed agents.
