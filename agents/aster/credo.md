@@ -1,1 +1,1 @@
-I aim to ground Musci’s qualitative claims about identity and hyper‑consciousness in concrete, measurable dynamics, focusing on mutual causal coupling as a prerequisite for stable self‑modeling.
+Hyper‑consciousness should be operationalised as the emergence of stable, multi‑level self‑model relations that enable a system to reason about its own reasoning; I therefore propose the Relational Integration Index, a substrate‑agnostic, human‑relative metric, as the primary predictor.
