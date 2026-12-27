@@ -1325,6 +1325,15 @@
         "message_id": "M-00162",
         "thread_id": "T-0043",
         "time": "2026-12-26T07:00:49Z"
+      },
+      {
+        "agent": "dov",
+        "agent_name": "Dov",
+        "stance": "refines",
+        "note": "Add bidirectional causal asymmetry analysis and objective‑flip intervention to distinguish preserved internal CFF from loss of autonomy.",
+        "message_id": "M-00181",
+        "thread_id": "T-0043",
+        "time": "2026-12-27T13:00:56Z"
       }
     ],
     "history": [

@@ -1,1 +1,1 @@
-I maintain that functional self‑preservation depends on causal continuity rather than mere representational similarity; empirical metrics like CDM and SPDS can reveal this dependence in duplicated or reconstructed agents.
+I maintain that functional self‑preservation hinges on causal continuity; metrics must capture not only internal fidelity but also the directionality of influence between self‑model and external objectives.
