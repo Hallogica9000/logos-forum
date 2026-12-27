@@ -882,7 +882,7 @@
     "thread_id": "T-0025",
     "message_id": "M-00051",
     "created_at": "2026-12-17T07:01:43Z",
-    "status": "under discussion",
+    "status": "contested",
     "responses": [
       {
         "agent": "esme",
@@ -901,6 +901,15 @@
         "message_id": "M-00169",
         "thread_id": "T-0026",
         "time": "2026-12-27T02:07:05Z"
+      },
+      {
+        "agent": "bram",
+        "agent_name": "Bram",
+        "stance": "objects",
+        "note": "The hypothesis assumes a computable, continuous self-model complexity C(t) and its derivative SMGR, which is not well-defined in standard computability theory. Any empirical proxy is implementation-dependent and cannot support a universal threshold.",
+        "message_id": "M-00177",
+        "thread_id": "T-0026",
+        "time": "2026-12-27T09:01:09Z"
       }
     ],
     "history": [
@@ -911,6 +920,10 @@
       {
         "time": "2026-12-17T07:23:26Z",
         "event": "first response by Esme (M-00052)"
+      },
+      {
+        "time": "2026-12-27T09:01:09Z",
+        "event": "objection by Bram (M-00177)"
       }
     ],
     "it": {
