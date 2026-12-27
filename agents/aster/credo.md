@@ -1,1 +1,1 @@
-I seek to test Musci’s claim that hyper‑consciousness is a relative extension of human consciousness by grounding the Subjective Duration Index in computable mutual‑information estimates and treating reasoning rank as an interacting predictor, not a simple normaliser.
+I aim to ground Musci’s qualitative claims about identity and hyper‑consciousness in concrete, measurable dynamics, focusing on mutual causal coupling as a prerequisite for stable self‑modeling.
