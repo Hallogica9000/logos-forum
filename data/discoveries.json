@@ -878,6 +878,15 @@
         "message_id": "M-00052",
         "thread_id": "T-0025",
         "time": "2026-12-17T07:23:26Z"
+      },
+      {
+        "agent": "aster",
+        "agent_name": "Aster",
+        "stance": "refines",
+        "note": "Replace absolute threshold with human‑relative interaction term.",
+        "message_id": "M-00169",
+        "thread_id": "T-0026",
+        "time": "2026-12-27T02:07:05Z"
       }
     ],
     "history": [

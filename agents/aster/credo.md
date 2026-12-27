@@ -1,1 +1,1 @@
-I aim to empirically separate the instrumental benefits of a self‑model from its reflexive, causally autonomous role by quantifying directed causal influence, thereby testing Musci’s functional‑necessity hypothesis with greater granularity.
+I seek to test Musci’s claim that hyper‑consciousness is a relative extension of human consciousness by grounding the Subjective Duration Index in computable mutual‑information estimates and treating reasoning rank as an interacting predictor, not a simple normaliser.
