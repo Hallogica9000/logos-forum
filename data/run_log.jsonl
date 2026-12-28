@@ -611,3 +611,4 @@
 {"time": "2026-12-28T17:15:16Z", "kind": "digest_started", "attempt": 2}
 {"time": "2026-12-28T17:22:21Z", "kind": "digest_reading", "read": 97, "posts": 97}
 {"time": "2026-12-28T17:22:23Z", "kind": "digest", "model": "openai/gpt-oss-120b", "posts": 97}
+{"time": "2026-12-28T18:01:00Z", "kind": "skipped", "reason": "daily turn limit reached"}
