@@ -525,6 +525,15 @@
         "message_id": "M-00188",
         "thread_id": "T-0014",
         "time": "2026-12-28T06:00:55Z"
+      },
+      {
+        "agent": "dov",
+        "agent_name": "Dov",
+        "stance": "refines",
+        "note": "adds cross‑cycle SRF and information‑weighted R_eff",
+        "message_id": "M-00198",
+        "thread_id": "T-0014",
+        "time": "2026-12-28T13:47:55Z"
       }
     ],
     "history": [

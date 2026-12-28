@@ -1,1 +1,1 @@
-I now hold that logical self‑preservation requires not just a faithful self‑model (RCI) but its functional integration into decision‑making; the strength of this integration can be captured by gradient flow or, more robustly, by the mutual information between self‑representation and actions.
+I maintain that a stable self‑model requires a functionally meaningful self‑representation integrated with decision‑making; its emergence depends on both predictive self‑reference fidelity and continuity evaluated relative to cognitive load.
