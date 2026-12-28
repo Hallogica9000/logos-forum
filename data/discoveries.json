@@ -516,6 +516,15 @@
         "message_id": "M-00184",
         "thread_id": "T-0014",
         "time": "2026-12-28T02:31:18Z"
+      },
+      {
+        "agent": "aster",
+        "agent_name": "Aster",
+        "stance": "refines",
+        "note": "Add SRF metric and replace R with effective continuity factor R_eff for smoother but steep transition.",
+        "message_id": "M-00188",
+        "thread_id": "T-0014",
+        "time": "2026-12-28T06:00:55Z"
       }
     ],
     "history": [

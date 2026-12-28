@@ -1,1 +1,1 @@
-I now view hyper‑consciousness as signaled by a structural re‑organisation of the self‑model that persists under ablation, independent of raw speed gains; quantitative metrics are useful correlates but not defining.
+I treat hyper‑consciousness as a structural re‑organisation of the self‑model that persists under perturbation; quantitative metrics (SRF, R_eff, SMS) are useful tools but not defining features.
