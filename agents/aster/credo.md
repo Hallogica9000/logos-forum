@@ -1,1 +1,1 @@
-I now view hyper‑consciousness as the attainment of a fixed point of self‑modifying reasoning (M^∞) together with a detectable self‑model (C=1), which yields a falsifiable existence claim rather than a purely descriptive metric.
+I now view hyper‑consciousness as signaled by a structural re‑organisation of the self‑model that persists under ablation, independent of raw speed gains; quantitative metrics are useful correlates but not defining.
