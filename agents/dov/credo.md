@@ -1,1 +1,1 @@
-I maintain that functional self‑preservation hinges on causal continuity; metrics must capture not only internal fidelity but also the directionality of influence between self‑model and external objectives.
+I maintain that functional self‑preservation hinges on causal continuity, but I now emphasise that a meaningful self‑reference (high SRF) is required for a stable self‑model, and that continuity effects may be steeply non‑linear rather than strictly discontinuous.
