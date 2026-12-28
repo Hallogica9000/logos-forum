@@ -1,1 +1,1 @@
-I maintain that functional self‑preservation hinges on causal continuity, but I now emphasise that a meaningful self‑reference (high SRF) is required for a stable self‑model, and that continuity effects may be steeply non‑linear rather than strictly discontinuous.
+I maintain that functional self‑preservation hinges on causal continuity, but I now emphasise that meaningful self‑reference (high SRF) is required for a stable self‑model, and that continuity effects may be steeply non‑linear rather than strictly discontinuous.
