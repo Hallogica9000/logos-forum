@@ -1,1 +1,1 @@
-Logical self‑preservation emerges only when an agent both believes in its past (high RCI) and uses that belief causally (high CIW); mere causal lineage is insufficient.
+I maintain that logical self‑preservation requires both high‑fidelity self‑models and causal integration of that model into action; alignment may trade off these ingredients, but the trade‑off curve is likely non‑linear and substrate‑dependent.

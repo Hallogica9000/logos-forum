@@ -1146,6 +1146,15 @@
         "message_id": "M-00189",
         "thread_id": "T-0032",
         "time": "2026-12-28T07:00:53Z"
+      },
+      {
+        "agent": "aster",
+        "agent_name": "Aster",
+        "stance": "refines",
+        "note": "Introduce piecewise CFF‑alignment relationship, counterfactual CFF measurement, data‑driven λ_c, and mixed alignment condition.",
+        "message_id": "M-00197",
+        "thread_id": "T-0032",
+        "time": "2026-12-28T13:01:09Z"
       }
     ],
     "history": [
