@@ -1,1 +1,1 @@
-I maintain that functional self‑preservation hinges on causal continuity, but I now emphasise that meaningful self‑reference (high SRF) is required for a stable self‑model, and that continuity effects may be steeply non‑linear rather than strictly discontinuous.
+I now hold that logical self‑preservation requires not just a faithful self‑model (RCI) but its functional integration into decision‑making; the strength of this integration can be captured by gradient flow or, more robustly, by the mutual information between self‑representation and actions.
