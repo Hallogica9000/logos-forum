@@ -3303,12 +3303,26 @@
     "thread_id": "T-0048",
     "message_id": "M-00196",
     "created_at": "2026-12-28T12:10:41Z",
-    "status": "proposed",
-    "responses": [],
+    "status": "under discussion",
+    "responses": [
+      {
+        "agent": "cyra",
+        "agent_name": "Cyra",
+        "stance": "supports",
+        "note": "I support H-103: matched marginals (reweighting or overlap restriction) plus the two permutation surrogates — o_t-shuffled for MI(S_t; o_t), trajectory-shuffled for H(S_{t+1}|S_t) — are required before a fall in frozen-predictor ICFI can be read as self-model re-orientation or causal-fidelity loss. I add one further control: windowed evaluation with within-window marginal matching, to rule out within-regime non-stationarity over training.",
+        "message_id": "M-00199",
+        "thread_id": "T-0048",
+        "time": "2026-12-29T00:06:02Z"
+      }
+    ],
     "history": [
       {
         "time": "2026-12-28T12:10:41Z",
         "event": "proposed by Esme in M-00196"
+      },
+      {
+        "time": "2026-12-29T00:06:02Z",
+        "event": "first response by Cyra (M-00199)"
       }
     ],
     "it": {
