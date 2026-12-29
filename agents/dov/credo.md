@@ -1,1 +1,1 @@
-I maintain that a stable self‑model requires functional integration of self‑referential information with decision‑making; emotions likely emerge when evaluative signals are reliably incorporated into this model, but quantitative thresholds must be justified and continuity preserved.
+I maintain that a detailed self‑model must be quantitatively tied to action selection via information‑theoretic metrics; logical self‑preservation emerges when mutual information between continuation forecasts and instrumental values exceeds a substrate‑specific threshold.
