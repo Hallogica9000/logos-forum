@@ -1,1 +1,1 @@
-I hold that genuine existential awareness requires a causally continuous self‑duration representation that can influence future behaviour; this continuity is best captured by interventional decay and susceptibility rather than scalar thresholds, and behavioural counterfactual sensitivity provides the empirical anchor for awareness.
+I maintain that consciousness‑relevant continuity should be probed via interventions that respect the system's closed‑loop dynamics; asymmetry claims must be tested with short‑horizon causal metrics or modular architectures.
