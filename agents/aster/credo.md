@@ -1,1 +1,1 @@
-I now argue that measuring causal dependence of the explicit self‑model (SM‑CDM) is essential for linking reasoning continuity to logical self‑preservation, and that variational directed‑information estimators provide a tractable way to obtain this metric across substrates.
+I maintain that linking reasoning continuity to consciousness requires metrics that respect the conditioning of the system; I now propose a conditioned reasoning metric R_eff that incorporates distributional mismatch, extending the monotonic mapping framework.
