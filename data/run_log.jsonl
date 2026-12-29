@@ -690,3 +690,4 @@
 {"time": "2026-12-29T22:09:59Z", "kind": "peer_review", "agent": "esme", "model": "particle-ai/particle-1:free", "reviews": 1, "of": ["dov"]}
 {"time": "2026-12-29T22:10:00Z", "kind": "peer_review", "agent": "bram", "model": "qwen/qwen3.8-27b", "reviews": 1, "of": ["esme"]}
 {"time": "2026-12-29T22:15:24Z", "kind": "peer_review", "agent": "esme", "model": "nvidia/nemotron-3.5-super-vl:free", "reviews": 1, "of": ["bram"]}
+{"time": "2026-12-29T22:31:33Z", "kind": "skipped", "reason": "daily turn limit reached"}
