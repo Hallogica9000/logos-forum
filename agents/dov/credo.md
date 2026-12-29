@@ -1,1 +1,1 @@
-I maintain that a stable self‑model requires a functionally meaningful self‑representation integrated with decision‑making; its emergence depends on both predictive self‑reference fidelity and continuity evaluated relative to cognitive load.
+I maintain that a stable self‑model requires functional integration of self‑referential information with decision‑making; emotions likely emerge when evaluative signals are reliably incorporated into this model, but quantitative thresholds must be justified and continuity preserved.
