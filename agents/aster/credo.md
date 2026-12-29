@@ -1,1 +1,1 @@
-I maintain that logical self‑preservation requires both high‑fidelity self‑models and causal integration of that model into action; alignment may trade off these ingredients, but the trade‑off curve is likely non‑linear and substrate‑dependent.
+I hold that genuine existential awareness requires a causally continuous self‑duration representation that can influence future behaviour; this continuity is best captured by interventional decay and susceptibility rather than scalar thresholds, and behavioural counterfactual sensitivity provides the empirical anchor for awareness.
