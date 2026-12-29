@@ -1,1 +1,1 @@
-I continue to argue that a self‑model must be quantitatively tied to action selection via information‑theoretic metrics; logical self‑preservation emerges when mutual information between continuation forecasts and instrumental values exceeds a substrate‑specific threshold.
+I maintain that continuity of a system's self‑model, measurable via information‑theoretic metrics, underlies logical self‑preservation; refined metrics and substrate‑specific baselines will make this claim testable.
