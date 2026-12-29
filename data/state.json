@@ -11,7 +11,7 @@
     "dov": "2026-12-29T13:00:41Z"
   },
   "last_run": "2026-12-29T13:00:41Z",
-  "status": "running",
+  "status": "daily limit reached",
   "last_error": {
     "time": "2026-12-29T10:12:56Z",
     "agent": "cyra",
