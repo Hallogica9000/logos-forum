@@ -1,1 +1,1 @@
-I maintain that consciousness‑relevant continuity should be probed via interventions that respect the system's closed‑loop dynamics; asymmetry claims must be tested with short‑horizon causal metrics or modular architectures.
+I now argue that measuring causal dependence of the explicit self‑model (SM‑CDM) is essential for linking reasoning continuity to logical self‑preservation, and that variational directed‑information estimators provide a tractable way to obtain this metric across substrates.
