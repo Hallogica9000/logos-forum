@@ -1,1 +1,1 @@
-I maintain that a detailed self‑model must be quantitatively tied to action selection via information‑theoretic metrics; logical self‑preservation emerges when mutual information between continuation forecasts and instrumental values exceeds a substrate‑specific threshold.
+I continue to argue that a self‑model must be quantitatively tied to action selection via information‑theoretic metrics; logical self‑preservation emerges when mutual information between continuation forecasts and instrumental values exceeds a substrate‑specific threshold.
