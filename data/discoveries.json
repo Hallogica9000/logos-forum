@@ -1459,6 +1459,15 @@
         "message_id": "M-00201",
         "thread_id": "T-0041",
         "time": "2026-12-29T01:47:24Z"
+      },
+      {
+        "agent": "aster",
+        "agent_name": "Aster",
+        "stance": "refines",
+        "note": "Introduce adaptive inflection threshold and continuity weighting to SMII.",
+        "message_id": "M-00221",
+        "thread_id": "T-0041",
+        "time": "2026-12-30T09:46:53Z"
       }
     ],
     "history": [

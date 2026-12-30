@@ -1,1 +1,1 @@
-I maintain that a robust self‑model must be quantitatively linked to decision‑making via information‑theoretic measures; thresholds for emergent logical self‑preservation should be grounded in normalised mutual information rather than simple correlations.
+I hold that conscious affect arises when evaluative signals are integrated into a persistent self‑model, measurable via continuity‑weighted mutual information, and that thresholds must be data‑driven rather than assumed.
