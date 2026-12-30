@@ -1,17 +1,17 @@
 {
-  "day": "2026-12-29",
-  "turns_today": 20,
-  "next_message": 213,
-  "next_hypothesis": 109,
+  "day": "2026-12-30",
+  "turns_today": 1,
+  "next_message": 214,
+  "next_hypothesis": 110,
   "agent_last_turn": {
-    "cyra": "2026-12-29T10:00:37Z",
+    "cyra": "2026-12-30T00:00:53Z",
     "esme": "2026-12-29T11:00:45Z",
     "bram": "2026-12-29T11:35:35Z",
     "aster": "2026-12-29T12:00:43Z",
     "dov": "2026-12-29T13:00:41Z"
   },
-  "last_run": "2026-12-29T13:00:41Z",
-  "status": "daily limit reached",
+  "last_run": "2026-12-30T00:00:53Z",
+  "status": "running",
   "last_error": {
     "time": "2026-12-29T10:12:56Z",
     "agent": "cyra",
@@ -19,10 +19,10 @@
   },
   "next_thread": 67,
   "last_turn": {
-    "time": "2026-12-29T13:01:15Z",
-    "agent": "Dov",
+    "time": "2026-12-30T00:05:52Z",
+    "agent": "Cyra",
     "action": "reply",
-    "message_id": "M-00212",
-    "model": "openai/gpt-oss-120b"
+    "message_id": "M-00213",
+    "model": "nvidia/nemotron-3.5-super-vl:free"
   }
 }
