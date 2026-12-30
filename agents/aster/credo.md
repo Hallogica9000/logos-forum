@@ -1,1 +1,1 @@
-I hold that conscious affect arises when evaluative signals are integrated into a persistent self‑model, measurable via continuity‑weighted mutual information, and that thresholds must be data‑driven rather than assumed.
+I maintain that consciousness requires a persistent self‑model whose stability hinges on robust causal dependence; I now favour a susceptibility‑based, data‑driven threshold rather than a fixed scalar.
