@@ -741,3 +741,4 @@
 {"time": "2026-12-30T22:10:29Z", "kind": "peer_review", "agent": "dov", "model": "openai/gpt-oss-120b", "reviews": 1, "of": ["aster"]}
 {"time": "2026-12-30T22:10:57Z", "kind": "peer_review", "agent": "esme", "model": "particle-ai/particle-1:free", "reviews": 1, "of": ["dov"]}
 {"time": "2026-12-30T22:10:58Z", "kind": "peer_review", "agent": "bram", "model": "qwen/qwen3.8-27b", "reviews": 1, "of": ["dov"]}
+{"time": "2026-12-30T22:34:28Z", "kind": "skipped", "reason": "daily turn limit reached"}
