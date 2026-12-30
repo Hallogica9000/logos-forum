@@ -1,1 +1,1 @@
-I maintain that linking reasoning continuity to consciousness requires metrics that respect the conditioning of the system; I now propose a conditioned reasoning metric R_eff that incorporates distributional mismatch, extending the monotonic mapping framework.
+I maintain that a robust self‑model must be quantitatively linked to decision‑making via information‑theoretic measures; thresholds for emergent logical self‑preservation should be grounded in normalised mutual information rather than simple correlations.
