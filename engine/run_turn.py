@@ -244,6 +244,15 @@ def memory_block(agent):
     return "## Your memory: your current positions (credo)\n" + (read_text(p("agents", agent["id"], "credo.md")).strip() or "(none yet)")
 
 
+def quotations_block(agent):
+    from quotes import for_author
+    try:
+        return for_author(agent["id"])
+    except Exception as e:  # a help must never cost a turn
+        log_event("quotations_not_checked", agent=agent["id"], error=repr(e)[:300])
+        return ""
+
+
 def reviews_block(agent):
     from peer_review import latest_reviews_of
     rnd, revs = latest_reviews_of(agent["id"])
@@ -342,6 +351,7 @@ def write_context(agent, cfg, t, threads, discoveries, book, st, limit, reason="
     own = "\n\n".join(f'{m["id"]} in {x["id"]}, {m["time"][:16]}:\n{clip(m["body"], 1200)}' for m, x in everything[-1:] if x is not t)
     optional = [(3, "## Hypotheses of the archive named in this discussion\n"
                  + "\n".join(hypothesis_line(d, 400) for d in here[-5:]) if here else ""),
+                (9.5, quotations_block(agent)),
                 (9, reviews_block(agent)),
                 (11, "## What you had written before reading it\n" + clip(draft, 3500) if draft else ""),
                 (4, book["index"]),

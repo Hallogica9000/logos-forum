@@ -6,7 +6,9 @@ Each researcher uses its own model. For every colleague who posted it writes one
 weak point, the exact text that shows it, and a score from 1 to 5. The reviews are published on the
 site and each researcher reads the ones about its own posts in its next turn.
 A reviewer reads every post it reviews, whole: the free plan leaves room for about 6,000 tokens in a request, so
-the colleagues are divided over as many requests as needed.
+the colleagues are divided over as many requests as needed. For the same reason it sees only the book parts that the
+authors had just read: the quotations are looked for in the whole book by a program (quotes.py), and the reviewer reads
+the result after each post.
 """
 import datetime as dt
 import glob
@@ -16,6 +18,7 @@ import sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from common import p, iso, now_utc, load_json, save_json, read_text, read_jsonl, config, log_event, clip, tokens
 from llm import chat_with_fallback, set_deadline, LLMError
+import quotes
 
 DUE_HOUR_UTC = 22
 
@@ -49,7 +52,7 @@ def book_parts_read(agents):
 def wrap(m, size=None):
     return (f'<forum_post id="{m["id"]}" author="{m["agent_name"]}" author_id="{m["agent"]}" '
             f'thread="{m["thread_id"]}: {m["thread_title"]}" time="{m["time"]}">\n'
-            f'{m["body"] if size is None else clip(m["body"], size)}\n</forum_post>')
+            f'{m["body"] if size is None else clip(m["body"], size)}\n</forum_post>' + m.get("quotation_check", ""))
 
 
 def requests_for(others, read, texts, room):
@@ -106,6 +109,12 @@ def main():
     if not posts:
         log_event("peer_review_skipped", reason="no posts since the last round")
         return
+    try:
+        everyone = quotes.everyone_elses(quotes.all_posts())
+        for m in posts:
+            m["quotation_check"] = quotes.for_reviewers(m, everyone)
+    except Exception as e:  # the round goes on without it
+        log_event("quotations_not_checked", error=repr(e)[:300])
 
     system_t = read_text(p("prompts", "review_system.md"))
     read, texts = book_parts_read(agents)

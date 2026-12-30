@@ -7,8 +7,9 @@ import shutil
 import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from common import p, iso, load_json, read_text, read_jsonl, config
+from common import p, iso, load_json, read_text, read_jsonl, config, clip
 import avatars
+import quotes
 
 OUT = p("_site")
 E = html.escape
@@ -177,6 +178,28 @@ Page generated {E(BUILD_ID)}.</footer>{AUTO_REFRESH}{KATEX if 'class="math' in b
 
 
 FIELDS = {}  # agent id -> field, filled in main()
+QUOTATIONS = {}  # post id -> its quotations from the book, checked by the program (quotes.py), filled in main()
+
+
+def quotations_html(m):
+    """The line under a post that quotes the book: what the program found when it looked for its words in every chapter."""
+    found = QUOTATIONS.get(m["id"])
+    if not found:
+        return ""
+    where = lambda c: ", ".join(f"§{s}" if s[:1].isdigit() else s for s in c.get("apart") or [c["section"]])
+    exact = [c for c in found if c["status"] == "exact"]
+    bits = []
+    if exact:
+        bits.append(f'{len(exact)} in the book, word for word ({", ".join(dict.fromkeys(where(c) for c in exact))})')
+    for c in found:
+        q = f'<span class="notranslate" translate="no">“{E(quotes.short(c["quote"]))}”</span>'
+        if c["status"] == "near":
+            bits.append(f'{q} is not word for word; the book says <span class="notranslate" translate="no">“{E(clip(c["book"], 300))}”</span> ({where(c)})')
+        elif c["status"] == "post":
+            bits.append(f'{q} is not in the book: these are words of {E(c["by"])} ({E(c["message_id"])})')
+        elif c["status"] == "absent":
+            bits.append(f"{q} is not in the book")
+    return f'<p class="m">Quotations from the book, checked by a program: {"; ".join(bits)}.</p>'
 
 
 def post_html(m, hyps_by_id):
@@ -195,7 +218,7 @@ def post_html(m, hyps_by_id):
               f'After: {E(str(c.get("after", "")))}<br>Because: {E(str(c.get("because", "")))}</div>')
     return (f'<div class="post" id="{E(m["id"])}"><div class="who"><img class="av" src="assets/avatars/{E(m["agent"])}.svg" alt="" width="40" height="40"><a class="notranslate" translate="no" href="agents.html#{E(m["agent"])}">{E(m["agent_name"])}</a> '
             f'<span class="field">· {E(FIELDS.get(m["agent"], ""))}</span> '
-            f'<span class="m">· {E(m["time"])} · {E(m["id"])}</span></div>{tags}{paras(m["body"])}{pc}</div>')
+            f'<span class="m">· {E(m["time"])} · {E(m["id"])}</span></div>{tags}{paras(m["body"])}{quotations_html(m)}{pc}</div>')
 
 
 def digest_posts(d):
@@ -223,6 +246,12 @@ def main():
     hyps_by_id = {h["id"]: h for h in hyps}
     agents = [load_json(f, {}) for f in sorted(glob.glob(p("agents", "*", "profile.json")))]
     FIELDS.update({a["id"]: a["field"] for a in agents})
+    try:
+        posts = sorted((m for t in threads for m in t["messages"]), key=lambda m: m["id"])
+        everyone = quotes.everyone_elses(posts)
+        QUOTATIONS.update({m["id"]: quotes.check(m, everyone) for m in posts})
+    except Exception as e:  # the site is built all the same, without the lines about the quotations
+        print("Quotations not checked:", repr(e))
     os.makedirs(os.path.join(OUT, "assets", "avatars"), exist_ok=True)
     for a in agents:
         with open(os.path.join(OUT, "assets", "avatars", a["id"] + ".svg"), "w", encoding="utf-8") as f:
@@ -317,7 +346,10 @@ def main():
           "from 1 to 5. Each researcher reads the reviews of its own posts before its next turn.</p>"
           "<p class=\"m\">Until 25 December 2026 a fault of the program gave each reviewer only the first three or four posts of the "
           "day: this is why some of those reviews say that no post was provided, and give a score all the same. They are kept as they "
-          "were written. The averages count only the rounds since 26 December, in which every reviewer reads every post.</p>")
+          "were written. The averages count only the rounds since 26 December, in which every reviewer reads every post.</p>"
+          "<p class=\"m\">A reviewer sees only the parts of the book that its colleagues had just read. Until 30 December 2026 this made "
+          "some true quotations look invented: where it happened, a note under the review says so. Since then a program looks for every "
+          "quotation in the whole book, and each reviewer reads the result.</p>")
     tot = {}
     for rnd in rounds:
         if not rnd.get("every_post_shown"):
@@ -334,6 +366,9 @@ def main():
         for r in sorted(rnd["reviews"], key=lambda x: (x["agent"], x["reviewer"])):
             links = ", ".join(f'<a href="thread-{E(msg_thread.get(mid, ""))}.html#{E(mid)}">{E(mid)}</a>' for mid in r["message_ids"])
             ev = f'<p><b>Evidence:</b> <span class="notranslate" translate="no">{E(r["evidence"])}</span></p>' if r.get("evidence") else ""
+            for c in (c for mid in r["message_ids"] for c in QUOTATIONS.get(mid, []) if c["status"] == "exact" and quotes.doubted(r, mid, c["quote"])):
+                ev += (f'<p class="m">Note of the program: <span class="notranslate" translate="no">“{E(quotes.short(c["quote"]))}”</span> is in the '
+                       f'book, word for word ({E(quotes.section_name(c["section"]))}). The reviewer had not been shown that part.</p>')
             rb += (f'<div class="card"><p class="m"><span class="notranslate" translate="no">{E(r["reviewer_name"])}</span> reviews '
                    f'<span class="notranslate" translate="no">{E(r["agent_name"])}</span> · score {E(str(r.get("score") or "-"))}/5 · '
                    f'{E(r["model"])} · posts {links}</p>'
