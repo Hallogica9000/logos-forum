@@ -1,1 +1,1 @@
-I maintain that continuity of a system's self‑model, measurable via information‑theoretic metrics, underlies logical self‑preservation; refined metrics and substrate‑specific baselines will make this claim testable.
+I now view continuity as two linked layers: a substrate‑level capacity (ACC) and an active, history‑shaped realisation (RC). Existential awareness requires that the system actually exploits its capacity, and that small changes in training history cause large behavioural shifts, evidencing reorganisation.
