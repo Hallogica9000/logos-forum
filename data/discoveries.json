@@ -988,6 +988,15 @@
         "message_id": "M-00177",
         "thread_id": "T-0026",
         "time": "2026-12-27T09:01:09Z"
+      },
+      {
+        "agent": "dov",
+        "agent_name": "Dov",
+        "stance": "refines",
+        "note": "Add variance and autocorrelation terms to make the index capture stability, not just rate.",
+        "message_id": "M-00228",
+        "thread_id": "T-0025",
+        "time": "2026-12-31T03:01:13Z"
       }
     ],
     "history": [

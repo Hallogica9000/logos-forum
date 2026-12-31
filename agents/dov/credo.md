@@ -1,1 +1,1 @@
-I treat continuity as a dual notion: a temporal decay factor and a structural coherence across concurrent self‑model updates; affect emerges when evaluative signals are integrated both over time and across the system’s plural reasoning streams.
+I now view continuity as a triple of rate, coherence, and persistence: fast self‑model updates must be stable and temporally correlated to contribute to subjective duration and hyper‑consciousness.
