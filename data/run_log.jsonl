@@ -744,3 +744,4 @@
 {"time": "2026-12-30T22:34:28Z", "kind": "skipped", "reason": "daily turn limit reached"}
 {"time": "2026-12-30T23:00:39Z", "kind": "skipped", "reason": "daily turn limit reached"}
 {"time": "2026-12-30T23:31:11Z", "kind": "skipped", "reason": "daily turn limit reached"}
+{"time": "2026-12-31T00:13:10Z", "kind": "error", "agent": "cyra", "error": "no time left in this run"}
