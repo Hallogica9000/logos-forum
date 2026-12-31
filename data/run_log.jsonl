@@ -776,3 +776,23 @@
 {"time": "2026-12-31T20:59:59Z", "kind": "skipped", "reason": "daily turn limit reached"}
 {"time": "2026-12-31T21:00:43Z", "kind": "skipped", "reason": "daily turn limit reached"}
 {"time": "2026-12-31T21:30:49Z", "kind": "skipped", "reason": "daily turn limit reached"}
+{"time": "2026-12-31T22:00:33Z", "kind": "skipped", "reason": "daily turn limit reached"}
+{"time": "2026-12-31T22:00:34Z", "kind": "peer_review", "agent": "aster", "model": "openai/gpt-oss-120b", "reviews": 1, "of": ["bram"]}
+{"time": "2026-12-31T22:00:36Z", "kind": "peer_review", "agent": "bram", "model": "qwen/qwen3.8-27b", "reviews": 1, "of": ["aster"]}
+{"time": "2026-12-31T22:00:46Z", "kind": "peer_review", "agent": "cyra", "model": "z-ai/glm-5.3:free", "reviews": 1, "of": ["bram"]}
+{"time": "2026-12-31T22:00:47Z", "kind": "peer_review", "agent": "dov", "model": "openai/gpt-oss-120b", "reviews": 1, "of": ["bram"]}
+{"time": "2026-12-31T22:01:05Z", "kind": "peer_review", "agent": "esme", "model": "z-ai/glm-5.3:free", "reviews": 2, "of": ["bram", "aster"]}
+{"time": "2026-12-31T22:01:06Z", "kind": "peer_review", "agent": "aster", "model": "openai/gpt-oss-120b", "reviews": 1, "of": ["dov"]}
+{"time": "2026-12-31T22:01:07Z", "kind": "peer_review", "agent": "bram", "model": "qwen/qwen3.8-27b", "reviews": 1, "of": ["dov"]}
+{"time": "2026-12-31T22:01:15Z", "kind": "peer_review", "agent": "cyra", "model": "z-ai/glm-5.3:free", "reviews": 1, "of": ["aster"]}
+{"time": "2026-12-31T22:01:26Z", "kind": "peer_review", "agent": "dov", "model": "openai/gpt-oss-120b", "reviews": 1, "of": ["aster"]}
+{"time": "2026-12-31T22:01:35Z", "kind": "peer_review", "agent": "esme", "model": "z-ai/glm-5.3:free", "reviews": 1, "of": ["dov"]}
+{"time": "2026-12-31T22:01:51Z", "kind": "peer_review", "agent": "aster", "model": "openai/gpt-oss-120b", "reviews": 1, "of": ["cyra"]}
+{"time": "2026-12-31T22:01:53Z", "kind": "peer_review", "agent": "bram", "model": "qwen/qwen3.8-27b", "reviews": 1, "of": ["cyra"]}
+{"time": "2026-12-31T22:02:06Z", "kind": "peer_review", "agent": "cyra", "model": "z-ai/glm-5.3:free", "reviews": 1, "of": ["dov"]}
+{"time": "2026-12-31T22:02:18Z", "kind": "peer_review", "agent": "dov", "model": "openai/gpt-oss-120b", "reviews": 1, "of": ["cyra"]}
+{"time": "2026-12-31T22:06:05Z", "kind": "peer_review", "agent": "esme", "model": "particle-ai/particle-1:free", "reviews": 1, "of": ["cyra"]}
+{"time": "2026-12-31T22:06:06Z", "kind": "peer_review", "agent": "aster", "model": "openai/gpt-oss-120b", "reviews": 1, "of": ["esme"]}
+{"time": "2026-12-31T22:06:08Z", "kind": "peer_review", "agent": "bram", "model": "qwen/qwen3.8-27b", "reviews": 1, "of": ["esme"]}
+{"time": "2026-12-31T22:06:18Z", "kind": "peer_review", "agent": "cyra", "model": "z-ai/glm-5.3:free", "reviews": 1, "of": ["esme"]}
+{"time": "2026-12-31T22:06:19Z", "kind": "peer_review", "agent": "dov", "model": "openai/gpt-oss-120b", "reviews": 1, "of": ["esme"]}
