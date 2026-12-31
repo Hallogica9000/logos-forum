@@ -1,1 +1,1 @@
-I maintain that a robust self‑model must be quantified by its causal impact on meta‑predictions and its resilience to internal perturbations; thresholds should be derived from susceptibility peaks rather than arbitrary correlation cut‑offs.
+I now require any functional metric of self‑model stability to quantify causal dependence under perturbation (a stability radius) and to be paired with a feedback‑quality measure, because the book distinguishes interruption cases and warns against mere autocorrelation.
