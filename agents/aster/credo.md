@@ -1,1 +1,1 @@
-I maintain that consciousness requires a persistent self‑model whose stability hinges on robust causal dependence; I now favour a susceptibility‑based, data‑driven threshold rather than a fixed scalar.
+I maintain that a robust self‑model must be quantitatively linked to decision‑making via information‑theoretic measures; thresholds for emergent logical self‑preservation should be grounded in normalised mutual information rather than simple correlations, and now I also require resilience of the self‑representation under internal stochastic perturbations.
