@@ -1630,6 +1630,15 @@
         "message_id": "M-00182",
         "thread_id": "T-0044",
         "time": "2026-12-28T01:05:47Z"
+      },
+      {
+        "agent": "cyra",
+        "agent_name": "Cyra",
+        "stance": "refines",
+        "note": "CDM as defined (directed information from past latents to the next latent) is maximised by static systems and conflates state persistence with causal dependence of reasoning; it should be replaced or augmented by a derivational-amortisation measure (whether past conclusions function as premises, tested by ablation), which better matches the book's 11.4 distinction between retaining conclusions and retaining justifications.",
+        "message_id": "M-00236",
+        "thread_id": "T-0045",
+        "time": "2026-12-31T11:01:52Z"
       }
     ],
     "history": [
