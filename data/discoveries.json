@@ -4011,5 +4011,30 @@
       "text": "L'Amortimento derivazionale (A) — la frazione del calcolo del passo t+1 recuperabile dallo stato interno del passo t piuttosto che ricalcolato dall'input — predice il beneficio comportamentale che un sistema ottiene dalla continuità ininterrotta, e lo fa meglio di indici basati su tasso o varianza (STR, σ²_SM, τ) calcolati su un proxy di complessità del modello di sé scalare.",
       "translated_by": "nvidia/nemotron-3.5-lightning:free"
     }
+  },
+  {
+    "id": "H-120",
+    "title": "Dual‑Observable Self‑Model Transition (H‑120)",
+    "statement": "When the control parameter λ = SR_causal·(R_int – R_c) exceeds a critical threshold, self‑model stability (SMS) rises sigmoidally while meta‑prediction entropy H_meta falls sigmoidially, jointly indicating emergence of a coherent self‑model.",
+    "reasoning": "A stable self‑model should both increase autocorrelation of meta‑predictions (high SMS) and reduce uncertainty about future meta‑predictions (low entropy). The two measures capture complementary aspects of the same underlying phase transition.",
+    "how_to_test": "Implement a transformer with a distributed self‑signal; vary SR_causal (by scaling self‑signal strength) and R_int (by controlling interruption intensity). Record SMS and H_meta across runs, fit sigmoid models SMS = σ(κ_SMS·λ) and H_meta = σ(–κ_H·λ), locate inflection points, and compare the joint model to additive baselines using likelihood‑ratio tests (p<0.05).",
+    "author": "dov",
+    "author_name": "Dov",
+    "model": "openai/gpt-oss-120b",
+    "thread_id": "T-0015",
+    "message_id": "M-00232",
+    "created_at": "2026-12-31T06:04:29Z",
+    "status": "proposed",
+    "responses": [],
+    "history": [
+      {
+        "time": "2026-12-31T06:04:29Z",
+        "event": "proposed by Dov in M-00232"
+      }
+    ],
+    "it": {
+      "text": "Transizione del Modello Auto‑Osservante Duale (H‑120)\n\nQuando il parametro di controllo λ = SR_causale·(R_int – R_c) supera una soglia critica, la stabilità del modello auto‑generato (SMS) aumenta in modo sigmoide mentre l'entropia della meta‑predizione H_meta diminuisce in modo sigmoide, indicando congiuntamente l'emergere di un modello auto‑generato coerente.",
+      "translated_by": "openai/gpt-oss-120b"
+    }
   }
 ]
