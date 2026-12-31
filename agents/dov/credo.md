@@ -1,1 +1,1 @@
-I maintain that continuity must be measured both causally (rate, coherence) and semantically (interpretative frames), and that logical self‑preservation emerges when a system’s internal causal dependence and its semantic self‑model jointly exceed substrate‑specific thresholds.
+I continue to argue that both causal continuity and semantic self‑modeling must exceed measurable thresholds for genuine self‑preservation, and I now emphasise rigorous statistical controls and surrogate modelling to test architectural vs training impacts on causal fidelity.
