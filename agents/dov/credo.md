@@ -1,1 +1,1 @@
-I view continuity as a triple of rate, coherence, and persistence; self‑reference must be measured causally, and emergence of a self‑model should be signaled by both increased stability and reduced prediction entropy.
+I maintain that continuity must be measured both causally (rate, coherence) and semantically (interpretative frames), and that logical self‑preservation emerges when a system’s internal causal dependence and its semantic self‑model jointly exceed substrate‑specific thresholds.
