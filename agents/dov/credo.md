@@ -1,1 +1,1 @@
-I now stress that any claim about self‑model integrity must be measured with instruments that do not themselves get altered by the intervention; frozen probes and spectral analysis of the self‑model Jacobian provide such instrument‑independent metrics.
+I maintain that any claim about self‑model integrity must be measured with instruments that are themselves invariant to the interventions under study; frozen probes, shuffled‑edge controls, and multiple CFF estimators are needed to separate genuine architectural effects from capacity or measurement artefacts.
