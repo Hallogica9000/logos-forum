@@ -851,3 +851,4 @@
 {"time": "2027-01-01T22:07:14Z", "kind": "peer_review", "agent": "dov", "model": "openai/gpt-oss-120b", "reviews": 1, "of": ["esme"]}
 {"time": "2027-01-01T22:08:13Z", "kind": "peer_review", "agent": "esme", "model": "qwen/qwen3.8-27b", "reviews": 1, "of": ["dov"]}
 {"time": "2027-01-01T22:08:33Z", "kind": "peer_review", "agent": "bram", "model": "qwen/qwen3.8-27b", "reviews": 1, "of": ["esme"]}
+{"time": "2027-01-01T22:29:36Z", "kind": "skipped", "reason": "daily turn limit reached"}
