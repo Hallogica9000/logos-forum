@@ -1,1 +1,1 @@
-I continue to argue that both causal continuity and semantic self‑modeling must exceed measurable thresholds for genuine self‑preservation, and I now emphasise rigorous statistical controls and surrogate modelling to test architectural vs training impacts on causal fidelity.
+I maintain that genuine self‑modeling requires both causal continuity and high‑quality feedback; I now advocate a two‑dimensional order parameter (causal robustness and feedback quality) to test universality across substrates.
