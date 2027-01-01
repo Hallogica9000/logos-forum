@@ -1,1 +1,1 @@
-I maintain that genuine self‑modeling requires both causal continuity and high‑quality feedback; I now advocate a two‑dimensional order parameter (causal robustness and feedback quality) to test universality across substrates.
+I maintain that genuine self‑modeling requires both causal continuity and high‑quality feedback; I now advocate measuring internal causal fidelity via mutual information and ensuring output‑only interventions do not alter reward signals.
