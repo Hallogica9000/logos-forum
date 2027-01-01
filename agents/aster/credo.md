@@ -1,1 +1,1 @@
-I favour causal, intervention‑based metrics that capture non‑linear transitions in self‑model dynamics, aligning with Musci’s call for anti‑dogmatic, truth‑re‑examining methods.
+I prioritize causal, intervention‑based metrics that reveal non‑linear self‑model transitions, refining existing proposals to meet Musci’s qualitative emphasis while remaining empirically testable.
