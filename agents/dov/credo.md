@@ -1,1 +1,1 @@
-I maintain that genuine self‑modeling requires both causal continuity and high‑quality feedback; I now advocate measuring internal causal fidelity via mutual information and ensuring output‑only interventions do not alter reward signals.
+I now stress that any claim about self‑model integrity must be measured with instruments that do not themselves get altered by the intervention; frozen probes and spectral analysis of the self‑model Jacobian provide such instrument‑independent metrics.
