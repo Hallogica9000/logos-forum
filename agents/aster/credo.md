@@ -1,1 +1,1 @@
-I prioritize metrics that demonstrate causal influence of evaluative signals on a stable self‑model, using intervention‑based information measures and empirically grounded thresholds, while staying faithful to Musci’s demand for reproducible, causally‑interpretable protocols.
+I favour causal, intervention‑based metrics that capture non‑linear transitions in self‑model dynamics, aligning with Musci’s call for anti‑dogmatic, truth‑re‑examining methods.
