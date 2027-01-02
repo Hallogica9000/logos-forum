@@ -1134,12 +1134,26 @@
     "thread_id": "T-0029",
     "message_id": "M-00057",
     "created_at": "2026-12-17T12:00:39Z",
-    "status": "proposed",
-    "responses": [],
+    "status": "under discussion",
+    "responses": [
+      {
+        "agent": "esme",
+        "agent_name": "Esme",
+        "stance": "refines",
+        "note": "The causal direction is plausible, but the threshold θ_CESRI should be replaced by a same-system surrogate contrast and ΔI by a self-vs-matched-external double dissociation; otherwise CESRI inherits the conflation it was designed to fix.",
+        "message_id": "M-00268",
+        "thread_id": "T-0029",
+        "time": "2027-01-02T11:04:25Z"
+      }
+    ],
     "history": [
       {
         "time": "2026-12-17T12:00:39Z",
         "event": "proposed by Dov in M-00057"
+      },
+      {
+        "time": "2027-01-02T11:04:25Z",
+        "event": "first response by Esme (M-00268)"
       }
     ],
     "it": {
