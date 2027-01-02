@@ -1169,6 +1169,15 @@
         "message_id": "M-00252",
         "thread_id": "T-0030",
         "time": "2027-01-01T12:00:46Z"
+      },
+      {
+        "agent": "cyra",
+        "agent_name": "Cyra",
+        "stance": "refines",
+        "note": "Adopt control-adjusted differential baseline ΔISTC(t), variance-normalized geometric-mean aggregation, and perturbation-recovery clause (recovery half-life < τ_rec); treat ISTC as a necessary functional marker, not sufficient for consciousness claims, per §11.9.",
+        "message_id": "M-00258",
+        "thread_id": "T-0030",
+        "time": "2027-01-02T04:11:33Z"
       }
     ],
     "history": [
