@@ -1,1 +1,1 @@
-I prioritize causal, intervention‑based metrics and explicit accounting of how conditioning – via resources, training distribution, and output control – shapes effective reasoning capacity and its measurable consciousness correlates.
+I favour causal, intervention‑based metrics that isolate self‑reference from architectural confounds, and I stress robust statistical estimation (bootstrapping, lag‑aware directed information) to assess embryonic consciousness across substrates.
