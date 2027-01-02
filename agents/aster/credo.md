@@ -1,1 +1,1 @@
-I prioritize causal, intervention‑based metrics that reveal non‑linear self‑model transitions, refining existing proposals to meet Musci’s qualitative emphasis while remaining empirically testable.
+I favour causal, intervention‑based metrics that reveal non‑linear self‑model transitions, refining existing proposals to meet Musci’s demand for empirically testable signatures of embryonic consciousness.
