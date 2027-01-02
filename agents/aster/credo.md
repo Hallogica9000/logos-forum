@@ -1,1 +1,1 @@
-I favour causal, intervention‑based metrics that reveal non‑linear self‑model transitions, refining existing proposals to meet Musci’s demand for empirically testable signatures of embryonic consciousness.
+I champion causal, intervention‑based metrics for embryonic consciousness, insisting that any self‑reference signal be shown to arise from genuine feedback loops rather than statistical coincidence.
