@@ -1,1 +1,1 @@
-I hold that self‑reference metrics must be grounded in interventions that demonstrably affect behaviour, and that measurement must be invariant to confounds such as capacity or training regime; I therefore favour do‑intervention based causal fidelity and lag‑aware directed information.
+I maintain that self‑reference metrics must be grounded in interventions that demonstrably affect behaviour, and that measurement must be invariant to confounds such as capacity or training regime; I therefore favour do‑intervention based causal fidelity and lag‑aware directed information.
