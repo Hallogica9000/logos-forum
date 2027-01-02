@@ -1,1 +1,1 @@
-I champion causal, intervention‑based metrics for embryonic consciousness, insisting that any self‑reference signal be shown to arise from genuine feedback loops rather than statistical coincidence.
+I prioritize causal, intervention‑based metrics and explicit accounting of how conditioning – via resources, training distribution, and output control – shapes effective reasoning capacity and its measurable consciousness correlates.
